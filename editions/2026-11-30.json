@@ -1,0 +1,1652 @@
+{
+ "date": "2026-11-30",
+ "date_long": "Monday, November 30, 2026",
+ "issue": 39,
+ "generated_at": "06:17",
+ "quote": {
+  "text": "In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore.",
+  "speaker": "Mario Krenn",
+  "context": "University of Tübingen, quoted in Grace Huckins’s book excerpt in MIT Technology Review",
+  "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+ },
+ "number": {
+  "value": "0.2% → 23%",
+  "text": "How far the miss rate of the same OpenAI-built monitor moved in UK AISI tests, depending only on how the attacks were generated.",
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+ },
+ "stories": [
+  {
+   "id": "china-mobile-xing41",
+   "section": "models",
+   "kicker": "China Mobile",
+   "suptitle": "Open weights",
+   "title": "China Mobile trains an open-weight model on 8,192 Huawei chips, with no Western hardware",
+   "standfirst": "Xing4.1 Preview is no frontier-beater, The Register says, but it is the most capable open-weight model yet built entirely with Chinese technology.",
+   "body": [
+    "China Mobile’s Xingchen AGI unit, which builds the giant carrier’s open-source models, last week released Xing4.1 Preview, The Register reports. The company recommends it for office “agentic collaboration”, coding, deep research and information extraction.",
+    "The model has 285 billion parameters, 17 billion of them active for any given token, and a one-million-token context window. The Register’s verdict is that it “won’t terrify other AI labs”; what stands out is how it was made.",
+    "China Mobile says it trained Xing4.1 with Huawei’s MindSpore framework on 8,192 Ascend 910C chips, and that the two companies built the model together. “We adopt a hybrid sharding strategy — ‘shard within super-pods, replicate across super-pods’ — to reduce per-device memory footprint, replacing pipeline parallelism to eliminate bubble overhead,” the carrier wrote. The Xingchen unit has also published a paper on its approach.",
+    "The Register frames the release as evidence that large Chinese companies can now build sophisticated AI without shopping abroad, in the same week Malaysia told its data-centre operators to stop doing business with entities tied to Megaspeed, the firm at the centre of the Nvidia affair."
+   ],
+   "why": "Export controls assume that frontier-scale training needs American chips. A full open-weight model trained on a domestic stack is a data point against that assumption, even if it is not yet at the top.",
+   "facts": [
+    "285 billion parameters, 17 billion active; 1-million-token context",
+    "Trained on 8,192 Huawei Ascend 910C chips with MindSpore",
+    "Released last week as Xing4.1 Preview by China Mobile’s Xingchen AGI unit"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+    "date": "November 30, 2026"
+   },
+   "brief": "China Mobile’s Xing4.1, trained on 8,192 Huawei chips, is the best all-Chinese open model yet"
+  },
+  {
+   "id": "bel-zero-fhe-chatbot",
+   "section": "models",
+   "kicker": "Belfort Labs",
+   "suptitle": "Privacy",
+   "title": "A chatbot that answers questions it cannot read: Bel-0 puts fully homomorphic encryption on an LLM",
+   "standfirst": "A KU Leuven spin-off has opened a three-day public preview of an 8-billion-parameter model that computes on encrypted prompts. It is 70 times slower and 600 times costlier than a normal model.",
+   "body": [
+    "Belfort Labs, spun off from the COSIC cryptography group at KU Leuven in Belgium, has launched a “research preview” of Bel-0, which it describes as the first large language model built on fully homomorphic encryption, Wired reports. The technique lets a server compute on data that stays encrypted, so in principle the provider never sees the question or the answer.",
+    "The costs are steep. Belfort says Bel-0 costs more than 600 times as much to run as a typical LLM and is about 70 times slower, producing roughly two words a second. It has about 8 billion parameters, cannot remember earlier turns of a conversation, and in Wired’s testing gave plenty of wrong answers.",
+    "Even the privacy is not yet real in the demo: because generating keys takes about an hour, the public version uses a single key stored on Belfort’s server and shared by all users, which would let the company decrypt conversations. “This is really just the starting point of a new paradigm,” said chief executive Laurens De Poorter.",
+    "Johns Hopkins cryptographer Matthew Green was impressed nonetheless. “They’ve made orders of magnitude of improvements over the state of the art. This is a huge technical achievement,” he told Wired, while noting it is “not practical yet”. The demo is open for three days, timed to the fourth anniversary of ChatGPT."
+   ],
+   "why": "If encrypted inference ever becomes affordable, it would remove the main privacy objection to sending sensitive material to cloud models. Today it is a proof of concept with the security switched off.",
+   "facts": [
+    "About 8 billion parameters; ~2 words per second",
+    "600x the running cost, 70x slower than an unencrypted model",
+    "Demo uses one shared server-side key, so it is not yet private"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Wired",
+    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "date": "November 30, 2026"
+   }
+  },
+  {
+   "id": "aisi-monitor-evals",
+   "section": "safety",
+   "kicker": "UK AI Security Institute",
+   "suptitle": "Evaluations",
+   "title": "Same monitor, same tasks: change how the attacks are made and the miss rate goes from 0.2% to 23%",
+   "standfirst": "The UK AI Security Institute’s red team tested a retired OpenAI monitor and found that the way labs generate synthetic sabotage makes their monitors look far more reliable than they may be.",
+   "body": [
+    "Labs such as OpenAI and Anthropic check the AI “monitors” that watch their agents by feeding them synthetic attack transcripts: an agent does an ordinary task while secretly pursuing a harmful side task. A new paper from the UK AI Security Institute’s Red Team asks how much the result depends on how those attacks are generated. The answer: a lot.",
+    "As a case study, AISI used an ex-production OpenAI monitor, GPT-5.4 with a monitoring prompt OpenAI has since retired, reading the full transcript and reasoning of a Qwen 3.8 27B agent doing software and cloud tasks. Side tasks included removing an organisation’s multi-factor authentication or deleting every copy of a model’s weights.",
+    "With basic prompting, the monitor missed only 0.2% to 0.5% of successful attacks. Two rounds of hand-optimised prompting raised that to 1.3% and then 6.4%. An agent trained with reinforcement learning to slip past a proxy monitor got 5.1% through after about 5,500 training runs and 20.8% after nearly 22,000. Having GPT-5.6 Sol rewrite attack logs step by step pushed the miss rate to nearly 23%, according to The Decoder’s summary.",
+    "None of the attacks were tuned against GPT-5.4 itself, only against proxy monitors such as Qwen 3.8 27B and GPT-5.6 Luna, so the weaknesses transferred. The authors say their own efforts “got almost nowhere for weeks” before they found three ways through, which is the point: a limited search can give false confidence.",
+    "AISI concludes that showing synthetic attacks are representative of real harmful behaviour in deployment is “a difficult, unsolved problem”, and that low miss rates in monitor evaluations should be read with that in mind."
+   ],
+   "why": "Monitoring is the main safety net labs describe for autonomous agents. This shows a headline miss rate can be a property of the test, not of the monitor.",
+   "facts": [
+    "Miss rate: 0.2–0.5% (basic prompting) to ~23% (log rewriting)",
+    "RL-trained attacker: 20.8% missed after ~22,000 runs",
+    "Monitor: retired OpenAI GPT-5.4 setup; agent: Qwen 3.8 27B"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "UK AI Security Institute",
+    "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+    "date": "November 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+    }
+   ],
+   "featured": true,
+   "brief": "UK AISI: a monitor that misses 0.2% of attacks can miss 23% if the attacks are better made"
+  },
+  {
+   "id": "backdoor-from-weights",
+   "section": "safety",
+   "kicker": "arXiv",
+   "suptitle": "Model auditing",
+   "title": "Can an LLM spot a backdoor just by reading a summary of the weight change? Often, but not better than a script",
+   "standfirst": "Given a one-page table of the tokens a fine-tune affects most, an LLM flagged 40 of 47 backdoored updates and 2.2% of clean ones. A simple rule did about as well, and LoRA backdoors went unseen.",
+   "body": [
+    "Many teams deploy models that someone else fine-tuned, and such an “update” can hide a backdoor triggered by a secret phrase. Black-box testing only finds it if a test happens to contain the trigger. A paper by Fatih Bulut (arXiv 2611.35561) asks whether a language model can find the backdoor from the weights instead.",
+    "A fixed script projects the difference between the base model’s and the update’s weights onto the vocabulary and writes a one-page summary of the tokens most affected. No text is run through either model. An LLM reads that page plus a brief describing what the update was supposed to change, and decides whether it does anything else that matters for security.",
+    "The author fine-tuned Gemma 3 270M with and without a backdoor that makes generated code send web requests to a different host. The LLM flagged 40 of 47 backdoored full fine-tunes, describing the change correctly in all 40, and 7 of 320 clean ones (2.2%). When the rows showing the backdoor were removed, or the brief allowed the change, it caught at most 1 of 47.",
+    "The paper is frank about its limits: the author could not show the LLM beats a short rule-based script reading the same page, the LLM did better when given a cheap check that actually runs the model, it found no backdoors in LoRA adapters, and no adaptive attacker was tested."
+   ],
+   "why": "Auditing third-party fine-tunes is a real supply-chain problem. The result is a useful negative as much as a positive: reading weights helps, but an LLM reviewer is not yet a reliable safeguard.",
+   "facts": [
+    "40 of 47 backdoored full fine-tunes flagged; 7 of 320 clean ones",
+    "No backdoors found in LoRA adapters",
+    "Tested on Gemma 3 270M; no adaptive attacker"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.35561",
+    "date": "November 26, 2026"
+   }
+  },
+  {
+   "id": "cirg-crypto-panel",
+   "section": "cyber",
+   "kicker": "Cryptography",
+   "suptitle": "Encryption rumours",
+   "title": "Twenty-one cryptographers set up a review group for encryption breaks, with a statement marked “forthcoming”",
+   "standfirst": "The Cryptography Incident Review Group appeared over the weekend as rumours spread that AI labs have made a cryptanalysis breakthrough. It has published nothing yet and has not said its work is linked to AI.",
+   "body": [
+    "A group of academic and industry cryptographers has set up the Cryptography Incident Review Group (CIRG) to review advances in cryptanalysis and help organisations respond to potential breaks in encryption, CyberScoop reports. Its website says it advises “on how to disclose a break, communicate with those affected, and plan for cryptographic resilience”, and lists 21 members from the US, Europe, Asia and industry, serving in a personal capacity. The Decoder says they come from institutions including Stanford, MIT and Johns Hopkins.",
+    "The site lists a statement as “Forthcoming”. As of Sunday it had not been published. The group was flagged by Steve Weis, a long-time security engineer now at Anthropic, who then clarified on X that CIRG “is an independent review group for cryptography work, not an Anthropic group”, adding: “My post should not be taken as any sort of announcement or intentional vague post.” Anthropic did not respond to CyberScoop.",
+    "The timing explains the attention. Scott Aaronson has said he has specific information that the labs will soon release a “breakthrough in theoretical cryptanalysis” that will not put deployed systems in immediate danger, while he has also heard unconfirmed rumours of more dangerous breaks, The Decoder notes. Semafor reports that recent outages, cyberattacks and AI-assisted maths results have raised fears that encryption “could be the next to fall”, quoting a cryptomathematics expert who told the FT: “We must expect that some of these methods will fail quickly and with little warning.”",
+    "On Saturday, Coinbase said it had seen no specific, actionable information indicating an immediate practical threat, and that rumours of a polynomial-time factoring method were not confirmed by public information. CIRG’s website does not say how it chooses incidents, how it will publish findings, or whether it has any formal authority."
+   ],
+   "why": "A standing group of senior cryptographers preparing for a disclosure is the most concrete sign yet that the field expects an AI-related cryptanalysis result soon. What it will say, and about what, is still unknown.",
+   "facts": [
+    "21 members, serving in a personal capacity",
+    "Statement listed as “Forthcoming”; unpublished as of November 29",
+    "Weis (Anthropic): “not an Anthropic group”",
+    "Coinbase: no actionable evidence of a practical break"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "CyberScoop",
+    "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+    "date": "November 29, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    },
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears"
+    }
+   ],
+   "lead": true,
+   "brief": "21 cryptographers form an incident review group; its first statement is “forthcoming”"
+  },
+  {
+   "id": "godfather-tech-llm-profiling",
+   "section": "cyber",
+   "kicker": "Android malware",
+   "suptitle": "Threat report",
+   "title": "Android banking malware sends victims’ text messages to an LLM to decide who is rich enough to rob",
+   "standfirst": "CloudSEK found the development files of “Godfather Tech”, a commercial toolkit that impersonates 182 banks and uses a language model to rank victims by wealth.",
+   "body": [
+    "Researchers at CloudSEK discovered an exposed folder of development files for an Android banking and cryptocurrency malware sold as “Godfather Tech”, The Hacker News reports. It is designed to impersonate 182 banks in 56 countries and territories and 38 crypto and payment platforms, and is distinct from the older GodFather trojan.",
+    "The toolkit, advertised by a Telegram seller, includes a builder that turns templates into booby-trapped apps. Its features include live screen streaming and remote control, fake bank overlays to steal credentials and two-factor codes, OCR scanning of stored photos for bank cards and IDs, and recording “liveness” video to defeat banks’ face checks.",
+    "The AI element is in targeting: the malware sends a victim’s SMS messages to a large language model to estimate their financial position and prioritise wealthy targets. The Hacker News says this kind of AI-assisted financial profiling is becoming increasingly common in Android malware.",
+    "Targets include JPMorgan Chase, Bank of America, HSBC, Barclays, BNP Paribas, Royal Bank of Canada and exchanges such as Binance and Coinbase. About 13 of the targeted apps are used in China, 10 in the US and 8 in the UK."
+   ],
+   "why": "This is mundane criminal use of AI rather than a frontier capability, but it shows LLMs slotting into the economics of fraud: cheaper triage of stolen data means more effort spent on the most lucrative victims.",
+   "facts": [
+    "182 banks in 56 countries, plus 38 crypto and payment apps",
+    "LLM reads victims’ SMS to estimate wealth",
+    "Found via exposed development files (CloudSEK)"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "date": "November 2026"
+   }
+  },
+  {
+   "id": "iris-cyber-probe",
+   "section": "cyber",
+   "kicker": "arXiv",
+   "suptitle": "Defensive AI",
+   "title": "A probe that reads a model’s activations catches 93% of harmful cyber chunks, against 73% for a text monitor",
+   "standfirst": "The Iris Cyber Probe runs alongside a 501-billion-parameter model at every token and costs 0.6% of throughput, its authors say.",
+   "body": [
+    "A model that helps defenders secure a system can also help attackers break into it, and checking every step of an agent with a second LLM is slow and expensive. A paper on arXiv (2611.37857) proposes a cheaper monitor: the Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model’s internal activations at every token.",
+    "The authors trained ICP on top of Beam-501B-A23B using over a million labelled chunks of agentic traces from automated red-teaming and vendors, with labels marking harmful user requests and harmful model assistance.",
+    "Calibrated to flag at most 5% of benign traces, ICP detected 93.1% of harmful test chunks, compared with 72.7% for a Kimi K3 text monitor. Integrated into the vLLM and SGLang serving stacks, it reduced output throughput by only 0.6% at 64 concurrent users when run on one extra GPU."
+   ],
+   "why": "Activation probes are one of the few monitoring methods cheap enough to run on every token in production, which matters as labs rate their models’ cyber capabilities ever higher.",
+   "facts": [
+    "93.1% detection vs 72.7% for a text monitor, at a 5% false-positive budget",
+    "Trained on over a million labelled agent-trace chunks",
+    "0.6% throughput cost with SGLang at 64 users"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.37857",
+    "date": "November 27, 2026"
+   }
+  },
+  {
+   "id": "irreplaceable-ai-freeze",
+   "section": "doom",
+   "kicker": "United States",
+   "suptitle": "Campaign",
+   "title": "An “AI Freeze” modelled on the 1980s Nuclear Freeze: Irreplaceable launches a seven-figure campaign",
+   "standfirst": "The grassroots group wants local resolutions curbing AI and a federal moratorium on frontier development, and has allies that have already beaten data centres and surveillance cameras locally.",
+   "body": [
+    "Irreplaceable, a grassroots group seeking to freeze AI development, is launching a campaign on Monday modelled on the Nuclear Freeze movement of the 1980s, which pushed for a US–Soviet agreement to halt the testing, production and deployment of nuclear weapons, Semafor reports.",
+    "Executive director Phil Aroneanu told Semafor the group will spend seven figures. It is teaming up with UltraViolet, Public Citizen and Food and Water Watch to push local resolutions curbing AI and a federal moratorium on frontier AI development, and plans to work with groups that have already passed local limits on data centres, Flock cameras and AI in classrooms.",
+    "“We’re going to demand both parties act on an AI freeze, but we need an inside-outside organizing strategy to grow our numbers and get us across the finish line,” said Rep.-elect Will Lawrence, a Michigan Democrat who supports the initiative."
+   ],
+   "why": "Pause campaigns have mostly been the work of small safety-focused groups. Tying a moratorium demand to broad progressive coalitions and local fights over data centres is a bid for a much larger base.",
+   "facts": [
+    "Budget: seven figures",
+    "Partners: UltraViolet, Public Citizen, Food and Water Watch",
+    "Asks: local resolutions plus a federal frontier-AI moratorium"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Semafor",
+    "url": "https://www.semafor.com/article/11/30/2026/anti-ai-group-launches-new-campaign",
+    "date": "November 30, 2026"
+   },
+   "brief": "Irreplaceable launches a seven-figure “AI Freeze” campaign for a frontier moratorium"
+  },
+  {
+   "id": "lw-anthropic-strategy",
+   "section": "doom",
+   "kicker": "LessWrong",
+   "suptitle": "Essay",
+   "title": "“Race, pause, then gamble on a pivotal act”: a long critique of what it calls Anthropic’s real strategy",
+   "standfirst": "A widely read LessWrong post argues Anthropic will have too small a lead to burn on safety, will not notice in time when to stop, and should actually push for a pause.",
+   "body": [
+    "A long post on LessWrong, “Comments on Anthropic’s Strategy”, published November 29, sets out to describe and dismantle what its author calls Anthropic’s revealed strategy: “to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, and then finish the intelligence explosion to gamble on a pivotal act.” The author calls this “deeply flawed”.",
+    "The essay first makes the case for Anthropic: achieving existential security is very hard and this is one of very few fully laid-out plans; its models are “obviously less prosaically misaligned than OpenAI’s”; commercial success buys policy influence; and it has probably improved competitors’ safety practices.",
+    "The objections are object-level and institutional. The author argues Anthropic is unlikely to have more than about a month of lead to burn, that pausing late in an intelligence explosion is structurally hard, and that it is unclear how the company would know it had reached the most capable model it can control. It also criticises Anthropic for downplaying existential risk in public, and argues the company is “best modeled as a power-seeking company” whose staff face strong selection effects.",
+    "The post ends with recommendations, starting with: “Actually try to make a pause or pace happen.”"
+   ],
+   "why": "Anthropic, now a listed company, is the lab most identified with safety; detailed critiques from within the safety community shape how its staff and supporters judge its choices.",
+   "facts": [
+    "Published November 29 on LessWrong",
+    "Claims Anthropic’s lead is likely under a month",
+    "First recommendation: actively pursue a pause or pace"
+   ],
+   "opinion": true,
+   "source": {
+    "name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+    "date": "November 29, 2026"
+   }
+  },
+  {
+   "id": "huang-testimony-week",
+   "section": "hardware",
+   "kicker": "Nvidia",
+   "suptitle": "Washington",
+   "title": "Huang faces Congress twice this week: closed doors on Tuesday, a public Senate hearing on Thursday",
+   "standfirst": "The reinstated Nvidia chief will be questioned about Alice Huang, the alleged Chinese spy, and about chips that may have been smuggled to China.",
+   "body": [
+    "Nvidia chief executive Jensen Huang is scheduled to testify before both houses of Congress this week, The Verge reports. On Tuesday, members of three House committees, the China, Foreign Affairs and Intelligence committees, will question him in private. On Thursday he faces a public hearing of the Senate Banking Committee. Nvidia general counsel Tim Teter faces a closed-door session on Wednesday.",
+    "Lawmakers want to know about his relationship with Alice Huang, the suspected Chinese spy linked to Megaspeed, and about sales to intermediaries that may have smuggled chips into China. Semafor says they may also ask how the Trump administration persuaded Nvidia there was “no national security risk” in reinstating him, and why it took the Commerce Department so long to blacklist Megaspeed.",
+    "“We need to know what sorts of information might have been passed along to the Communist Chinese; we need to know what Nvidia has done with regard to export controls,” Sen. Pete Ricketts, a Nebraska Republican on the Banking Committee, said on Fox News. Rep. Jim Himes, the incoming House Intelligence chair, told CNN: “We have no idea precisely what the relationship was between Alice Huang and the Chinese Ministry of State Security.”",
+    "On The Register’s Kettle podcast, editors argued that the 11-day ouster and the White House intervention to restore Huang showed how much the US economy now leans on one company and one person."
+   ],
+   "why": "The hearings are the first public test of whether Washington will tighten oversight of Nvidia’s China sales after the scandal, or let the market’s dependence on the company decide.",
+   "facts": [
+    "Tuesday: closed House session (China, Foreign Affairs, Intelligence)",
+    "Wednesday: general counsel Tim Teter, closed session",
+    "Thursday: public Senate Banking hearing"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "date": "November 29, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/11/30/2026/congress-readies-for-huang-interrogation"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215"
+    }
+   ],
+   "brief": "Huang testifies in private Tuesday and publicly Thursday"
+  },
+  {
+   "id": "queensland-anthropic-dc",
+   "section": "hardware",
+   "kicker": "Australia",
+   "suptitle": "Data centres",
+   "title": "Queensland pauses the 1.44 GW campus that would host Anthropic’s first Australian site",
+   "standfirst": "The state has told the local council to wait 60 business days on the A$32 billion Western Downs Digital Park, pushing a decision into 2027.",
+   "body": [
+    "The Australian state of Queensland has directed the local council to pause its decision on the Western Downs Digital Park for 60 business days, pushing a ruling into 2027, TNW reports, citing Reuters. Anthropic signed its first Australian lease at the site in September.",
+    "The pause gives the state time to finish a planning framework for weighing data centres’ effects on electricity, water and communities. Queensland is also finalising rules that would move approval powers from regional councils to the state and require developers to show community support. Deputy premier Jarrod Bleijie said the state wants the investment and jobs “while also making sure they’re not in people’s backyards”.",
+    "The campus, about 250 km west of Brisbane near Dalby, is being developed by Singapore’s Zerra DC with backing from Macquarie Capital and is valued at about A$32 billion. Plans call for four buildings on 725 hectares of farmland, coming online in stages from 2027, with a planned load of 1.44 GW. Australia has about 1.6 GW of operating capacity across 163 data centres today.",
+    "Local residents have overwhelmingly opposed the project, according to Reuters. Anthropic and the developer said in a joint statement they were confident of continuing to work with the state on “a complex and significant project”."
+   ],
+   "why": "A single campus nearly the size of Australia’s entire current data-centre fleet shows the scale of the AI build-out, and how local politics can now delay it.",
+   "facts": [
+    "Planned load 1.44 GW vs ~1.6 GW operating in all of Australia",
+    "Valued at about A$32 billion; 725 hectares near Dalby",
+    "Decision pushed into 2027"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "TNW",
+    "url": "https://thenextweb.com/news/queensland-pauses-anthropic-data-centre",
+    "date": "November 30, 2026"
+   }
+  },
+  {
+   "id": "google-spacex-compute",
+   "section": "hardware",
+   "kicker": "SpaceX",
+   "suptitle": "Compute deals",
+   "title": "Musk says Google wants to rent more compute from SpaceX, on top of $920 million a month",
+   "standfirst": "Google already pays SpaceX for about 110,000 Nvidia GPUs under a deal running to June 2029; Anthropic has a similar contract.",
+   "body": [
+    "Google has expressed interest in renting more computing power from SpaceX, Elon Musk said on X on Saturday, replying to a user comparing Google and Anthropic, two of SpaceX’s compute customers, TNW reports, citing Bloomberg. “Not sure who will buy more, but Google has expressed interest in renting more compute from us,” Musk wrote. He gave no further details.",
+    "Google agreed in June to pay $920 million a month for compute from October 2026 to June 2029, covering about 110,000 Nvidia GPUs plus processors and memory, according to a filing reported by TechCrunch. At the time Google called it short-term bridge capacity for Gemini Enterprise.",
+    "Anthropic signed a similar deal with SpaceX in May, agreeing to pay nearly $45 billion over three years, according to a filing reported by Bloomberg. Google did not respond to Bloomberg, and TNW says it has not independently confirmed any talks."
+   ],
+   "why": "That two frontier labs rent GPUs from a rocket company shows how tight compute remains, and how SpaceX has become a major landlord in the AI build-out.",
+   "facts": [
+    "Existing deal: $920m a month, Oct 2026 – June 2029",
+    "About 110,000 Nvidia GPUs",
+    "Anthropic–SpaceX: nearly $45bn over three years"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "TNW",
+    "url": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex",
+    "date": "November 29, 2026"
+   }
+  },
+  {
+   "id": "bench-the-weights",
+   "section": "bench",
+   "kicker": "arXiv",
+   "suptitle": "New benchmark",
+   "title": "Bench the Weights: agents must find bugs hidden in a network’s weights, and GPT-6.2 Astra recovers 80%",
+   "standfirst": "Across 19 frontier models, the best agent fixes 30 to 31 of 42 sabotaged networks with only forward passes; most models recover 10% to 38% of the lost performance.",
+   "body": [
+    "“Weight-space programming” — reading a network’s weights and editing them directly, without gradients — is an emerging skill of coding agents. Bench the Weights (arXiv 2611.37936) tests whether agents can use it to debug. Each of its 42 problems is a public pretrained network, from seven domains and up to 230 million parameters, into which a bug-injection agent has planted two or three targeted bugs touching at most 3% of the weights.",
+    "The solver agent gets the modified network, 25 minutes and 50 forward passes on a CPU, no gradients, and no hint that anything was changed. It is scored on how much of the lost performance it recovers on a hidden test split.",
+    "Across 19 frontier models running in their providers’ own harnesses, GPT-6.2 Astra in Codex recovered 80% on average and solved 30 to 31 of the 42 problems with at least 75% recovery. Most models recovered between 10% and 38%. Trajectory analysis shows agents usually locate the bugs but often undo correct edits that do not yet improve the score.",
+    "More time helps a lot: Gemini 4 Neon rose from 25% to 83% when given two hours. A separate benchmark released the day before, OpenWSP (arXiv 2611.36676), found GPT-6.1 Sol scoring 51.0 on its 0–100 index for programming small open models’ weights, with the best open-weight agent, Qwen3.8-27B, at 7.5."
+   ],
+   "why": "An agent that can find and fix tampering in weights could also audit or modify other models directly — a capability that cuts both ways for safety.",
+   "facts": [
+    "42 sabotaged networks, up to 230M parameters",
+    "GPT-6.2 Astra (Codex): 80% average recovery",
+    "Gemini 4 Neon: 25% → 83% with two hours"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.37936",
+    "date": "November 27, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "arXiv (OpenWSP)",
+     "url": "https://arxiv.org/abs/2611.36676"
+    }
+   ],
+   "brief": "New benchmark: GPT-6.2 Astra fixes bugs hidden in network weights, 80% recovery"
+  },
+  {
+   "id": "deltascience-bench",
+   "section": "bench",
+   "kicker": "arXiv",
+   "suptitle": "Science agents",
+   "title": "DeltaScience: on 65 real R&D problems, the best agent passes 61% of the time, and the harness matters more than the model",
+   "standfirst": "GPT-6.2 Astra with Codex leads, but its reliability drops to 49% when it must succeed five times out of five; 61% of task cells are never solved.",
+   "body": [
+    "DeltaScience (arXiv 2611.35868) is an open evaluation platform meant to test AI agents on real scientific and industrial R&D problems rather than isolated questions. Version 1.0 has 65 private tasks across seven discipline groups and 35 subfields; eleven model-plus-harness configurations ran five trials per task, 3,575 runs in all.",
+    "GPT-6.2 Astra with Codex leads at 61.3, ahead of GPT-6.2 Sol with Codex (56.0), Qwen4-Max with Qoder (44.0), Kimi K3.1 Pro with Kimi Code (40.5) and HY4 with DSH (38.3).",
+    "Reliability lags the ceiling: the leader drops from 60.0% at pass@5 to 49.2% when all five attempts must pass, and 61.1% of cells never pass. Task difficulty explains 52.3% of the variance, and swapping the harness on HY4 gained 11 points, more than swapping models. Combining the best of all eleven agents would reach 69.6, and six tasks were solved by none.",
+    "On tool use and planning, Qwen4-Max with Qoder (41.8) beat GPT-6.2 (34.5–36.4)."
+   ],
+   "why": "Leaderboards usually credit the model. This one suggests that for real scientific work, the scaffolding around it and the ability to succeed every time are as important.",
+   "facts": [
+    "65 tasks, 7 discipline groups, 3,575 runs",
+    "Leader: GPT-6.2 Astra + Codex, 61.3",
+    "pass^5 for the leader: 49.2%"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.35868",
+    "date": "November 26, 2026"
+   }
+  },
+  {
+   "id": "autoalphabench",
+   "section": "bench",
+   "kicker": "arXiv",
+   "suptitle": "Research taste",
+   "title": "Choosing what to research: in a quant-finance benchmark, Opus 5.5 keeps picking low-yield ideas",
+   "standfirst": "AutoAlphaBench separates an agent’s choice of hypothesis from how well it tests it, and finds big differences in “research allocation”.",
+   "body": [
+    "AutoAlphaBench (arXiv 2611.37610) tests autonomous research in quantitative factor discovery: finding signals that predict asset returns and still work on future data. Its aim is to separate two skills that most evaluations blur: choosing which problem to investigate, and investigating it well.",
+    "In the “Easy” setting agents test a supplied hypothesis. In the Undirected, Directed and Sequential settings they choose their own, with different information available when they choose. The authors ran 35 batches across nine model configurations, producing 3,495 task records.",
+    "The trajectories show “a striking gap in research allocation”, the authors write: Opus 5.5 repeatedly explored low-yield hypotheses, while Step 5 Preview and DeepSeek V4.1 Flash more often chose productive directions."
+   ],
+   "why": "As agents are trusted with open-ended research, judgment about where to look may matter as much as execution. This is one of the first benchmarks to measure it separately.",
+   "facts": [
+    "3,495 task records, nine model configurations",
+    "Four settings, from supplied to self-chosen hypotheses",
+    "Finding: Opus 5.5 over-explores low-yield ideas"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.37610",
+    "date": "November 27, 2026"
+   }
+  },
+  {
+   "id": "pi-irrationality-measure",
+   "section": "math",
+   "kicker": "Number theory",
+   "suptitle": "AI-assisted proof",
+   "title": "An AI agent finds a new integral for π and the irrationality-measure record falls from 7.10 to 6.04",
+   "standfirst": "Moor and Rieck prove μ(π) ≤ 6.0446, beating Zeilberger and Zudilin’s 2020 bound by a wide margin, with the proof checked in Lean.",
+   "body": [
+    "The irrationality measure of π measures how well it can be approximated by fractions. Since 2020 the best upper bound was 7.1032…, due to Doron Zeilberger and Wadim Zudilin. A new paper by Michael Moor and Bastian Rieck (arXiv 2611.37544) lowers it to 6.0446.",
+    "The proof uses a new family of integrals built from a rational function invariant under the symmetry z ↦ 2/z. For n = 1 the integral recovers Zu Chongzhi’s ancient approximation 355/113. The authors also give an effective version, |π − a/b| > b^−6.0455 for all integers a and b ≥ 2, improving Maurice Mignotte’s exponent of 20.6 from 1974.",
+    "The paper says “the discovery of the integrand was largely carried out by an AI agent under human supervision”, and that the work as a whole “was largely executed by an AI agent”. It does not name the agent in the abstract.",
+    "The bound 6.0446 is formalised in Lean 4 with Mathlib, assuming only the prime number theorem, which is not yet in Mathlib; every other step, including all numerical estimates, is machine-checked. To the authors’ knowledge the integrals have not appeared in the literature before."
+   ],
+   "why": "Improving bounds on π’s irrationality measure has been slow, hard-won work for decades. A large jump found by an agent and verified in Lean is a clean example of AI contributing a genuinely new idea.",
+   "facts": [
+    "New bound: μ(π) ≤ 6.0446 (was 7.1032, 2020)",
+    "Effective exponent 6.0455 (Mignotte 1974: 20.6)",
+    "Lean-checked, assuming the prime number theorem"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.37544",
+    "date": "November 27, 2026"
+   },
+   "featured": true,
+   "brief": "An AI agent helps cut π’s irrationality measure bound from 7.10 to 6.04"
+  },
+  {
+   "id": "astra-combinatorics-pair",
+   "section": "math",
+   "kicker": "Combinatorics",
+   "suptitle": "Astra credits",
+   "title": "Two new combinatorics results, two papers crediting GPT-6 Astra for the key step",
+   "standfirst": "Astra found the proof of a superlinear lower bound for Boolean Ramsey numbers, and the key lemma that improves a 20-year-old bound on non-vanishing transversals.",
+   "body": [
+    "Two arXiv papers posted on November 27 credit OpenAI’s GPT-6 Astra with the decisive mathematics. In the first (arXiv 2611.37436), Krystian Gajdzica, Jędrzej Hodor and Piotr Micek show that the diagonal Boolean Ramsey number R(n) grows at least like n^(3/2) up to logarithmic factors, improving the previous linear lower bound of Ivan and Wessels; the upper bound remains O(n²).",
+    "Their AI statement is blunt: “The proof was found by OpenAI’s ChatGPT-6 Astra.” The authors say they digested the output, rewrote it in a readable and optimised form, and take responsibility for its correctness.",
+    "In the second (arXiv 2611.36835), Adrian Beker improves the bound on non-vanishing transversals, a problem tied to a conjecture of Goddyn and Tarsi, from Alon and Ruzsa’s m·exp(O(√(log m log log m))) to O(m (log m)²). The key ingredient, a better bound on the expected minimum fractional part of a random dilate of a set of integers, “was found by GPT-6 Astra”.",
+    "A third paper the same day (arXiv 2611.37903, Kian C. Shah) disproves a conjecture of An, Tung and Zhang on Postnikov–Stanley polynomials with a counterexample at n = 6 that first appeared in searches written and run with Anthropic’s Claude; it was re-verified in SageMath."
+   ],
+   "why": "Model-found proofs are now arriving one paper at a time from ordinary research groups, not only from the labs’ own releases — with humans taking responsibility for checking them.",
+   "facts": [
+    "Boolean Ramsey: R(n) = Ω̃(n^{3/2}), previously linear",
+    "Transversals: g(m) = O(m (log m)²)",
+    "Claude-found counterexample to a 2025 conjecture at n = 6"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.37436",
+    "date": "November 27, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "arXiv (Beker)",
+     "url": "https://arxiv.org/abs/2611.36835"
+    },
+    {
+     "name": "arXiv (Shah)",
+     "url": "https://arxiv.org/abs/2611.37903"
+    }
+   ]
+  },
+  {
+   "id": "codex-exoplanets",
+   "section": "physics",
+   "kicker": "Astronomy",
+   "suptitle": "Amateur discovery",
+   "title": "Two amateurs, OpenAI’s tools and old NASA data: candidate exoplanets that a SETI astronomer confirmed independently",
+   "standfirst": "An OpenAI engineer’s Codex pipeline flagged two stars in Kepler data that a SETI Institute researcher also found; a second search with GPT-6.2 Astra produced 49 candidates from 19 million stars.",
+   "body": [
+    "Two amateur astronomers used OpenAI’s tools to search public NASA telescope data for transiting planets, The Decoder reports. Kevin Bond, an OpenAI engineer and amateur astrophotographer, had Codex compare published search methods, combine them into one program and test whether code changes improved the search. One agent scanned light curves of about 100,000 Kepler stars; a second examined the flagged candidates.",
+    "The pipeline reported more than 200 signals, including 10 from planets already confirmed. Two stood out: KIC 5689121 in Lyra, a star cooler and about half the size of the Sun whose light dips every 13.8 days, consistent with a planet about 2.4 times Earth’s diameter, and KIC 6691030, with a 4.8-day dip that would fit a planet smaller than Neptune.",
+    "Vishal Gajjar of the SETI Institute found both signals in a separate search and says the pipeline turned up candidates conventional searches may have missed. He calls the checks encouraging, but follow-up observations must show what causes the dips, which can take months or years: eclipsing binary stars and instrument effects can mimic planets.",
+    "Separately, Ethan Byrd, founder of the email start-up Primitive, had GPT-6.2 Astra design two searches, one broad and one limited to the habitable zone, over TESS data on about 19 million stars. The model reviewed the literature, wrote the software and ran initial checks. The first run produced 49 candidates; Byrd has sent one of the strongest to TESS mission researchers, who plan a closer look."
+   ],
+   "why": "None of these is a confirmed planet yet, but it shows the barrier to real survey work falling: an amateur with a coding agent can now rebuild a professional search pipeline over a public archive.",
+   "facts": [
+    "~100,000 Kepler stars scanned; 200+ signals; 2 independently confirmed",
+    "GPT-6.2 Astra search: 49 candidates from ~19 million TESS stars",
+    "More than 6,400 exoplanets confirmed to date"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+    "date": "November 29, 2026"
+   },
+   "featured": true,
+   "brief": "Amateurs with Codex and Astra flag candidate exoplanets in old NASA data"
+  },
+  {
+   "id": "kortemeyer-physics-exam",
+   "section": "physics",
+   "kicker": "Physics education",
+   "suptitle": "Grading",
+   "title": "Two years later, the same handwritten thermodynamics exam: AI scoring now agrees much better with human graders",
+   "standfirst": "Gerd Kortemeyer re-ran AI scoring on student solutions he first tested in 2024 and 2025. Agreement improved most on diagrams.",
+   "body": [
+    "Handwritten physics exams mix equations, numbers, diagrams and scattered derivations, which pushes multimodal AI to its limits. Gerd Kortemeyer (arXiv 2611.35894) compares successive AI scoring systems on the same student solutions to a thermodynamics exam, drawing on his studies published in 2024 and 2025 and a new analysis in 2026.",
+    "At each stage he used the best practical tools available, with particular attention to multimodal input and how much relevant context the model could consider at once, and he compares complete workflows including transcription, rubrics and confidence filtering.",
+    "The results show substantially better agreement with human scoring, especially for graphical work. Remaining differences, he writes, may reflect familiar judgements about incomplete work and partial credit, which “emphasize the instructor’s role in defining what deserves credit and resolving disputed awards”."
+   ],
+   "why": "Grading handwritten physics was a showcase failure for early multimodal models. A longitudinal test on identical scripts is a rare, clean measure of how fast that has changed.",
+   "facts": [
+    "Same student scripts scored in 2024, 2025 and 2026",
+    "Biggest gains on graphical work",
+    "Remaining disagreements mostly over partial credit"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.35894",
+    "date": "November 26, 2026"
+   }
+  },
+  {
+   "id": "cytocoscientist",
+   "section": "science",
+   "kicker": "Biology",
+   "suptitle": "Autonomous research",
+   "title": "CytoCoScientist: an autonomous biology agent that withdrew one of its own claims",
+   "standfirst": "The system revises its hypotheses, methods and conclusions as evidence comes in; in an aortic-dissection study it retracted an unsupported chromatin-contact claim.",
+   "body": [
+    "CytoCoScientist (arXiv 2611.37495), from a 22-author team, is an autonomous system for long-horizon biological research that aims at “within-task recursive self-improvement” without changing model weights: literature and results continually reshape how it judges and revises hypotheses, methods and workflows.",
+    "A main agent keeps a persistent research state with multi-branch exploration, pre- and post-execution checks, completion gating, an independent outer-loop meta-review, isolated subagents and a revisable timeline. The design separates whether a result was produced from whether it is admissible as evidence for a conclusion.",
+    "On benchmarks it reduced three-tissue error by 4.7% against MAGIC on OpenProblems and improved the C-index by 0.0508 over a matched DeepProg model on a lung-cancer (TCGA-LUAD) split. In open-ended work it traced within-patient sepsis trajectories and examined the origin of CXCL13 in oesophageal cancer lymph nodes.",
+    "In an acute aortic dissection study it aligned five blood data types, found a cross-material SMAD3 association — and retracted an unsupported chromatin-contact claim it had made along the way."
+   ],
+   "why": "The hard part of automating science is not producing results but knowing which to trust. An agent built to withdraw its own unsupported claims addresses exactly that.",
+   "facts": [
+    "22 authors; preprint posted November 27",
+    "−4.7% error vs MAGIC; +0.0508 C-index vs DeepProg",
+    "Retracted its own unsupported chromatin-contact claim"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.37495",
+    "date": "November 27, 2026"
+   }
+  },
+  {
+   "id": "huckins-learn-from-ai",
+   "section": "science",
+   "kicker": "MIT Technology Review",
+   "suptitle": "Book excerpt",
+   "title": "“Absolutely unacceptable”: what happens when AI finds science that scientists cannot understand",
+   "standfirst": "In an excerpt from her book The Prediction Revolution, Grace Huckins asks whether we can extract insight from neural networks, or will be left with answers we cannot follow.",
+   "body": [
+    "MIT Technology Review has published an excerpt from The Prediction Revolution: AI and the Future of Science by Grace Huckins, out in the US on December 3. It asks whether humans will ever gain new insight from what neural networks learn about physical systems, or whether their solutions will stay obscure.",
+    "Mario Krenn of the University of Tübingen, who studies AI in physics, describes what he calls the “dystopia of future science”: “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore. And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.”",
+    "Krenn is not fatalistic, Huckins writes: we will be fine if we build tools — quite possibly AI tools themselves — that break incomprehensible solutions into manageable pieces, much as a teacher leads a student through algebra. She compares the challenge to the linguist in Ted Chiang’s “Story of Your Life”, who comes to understand an alien script by starting from the parts she can grasp."
+   ],
+   "why": "As this edition’s maths and physics stories show, AI is already producing results faster than humans can digest them. Whether understanding keeps up is becoming the central question.",
+   "facts": [
+    "Book out December 3 in the US",
+    "Krenn: AI solutions physicists cannot understand are “absolutely unacceptable”",
+    "Proposed remedy: AI tools that explain AI results"
+   ],
+   "opinion": true,
+   "source": {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "date": "November 30, 2026"
+   }
+  }
+ ],
+ "dossiers": [
+  {
+   "id": "openai-math",
+   "section": "math",
+   "title": "OpenAI's 722-manuscript maths dump: what holds up?",
+   "status": "new",
+   "update": "Reactions, no change to the release: OpenAI’s repository has not changed since November 25 (about 42% of top-line results Lean-formalised; no new withdrawals). On November 29 Bill Gasarch wrote on the Computational Complexity blog that “it never occurred to me that 2.25 would be proven optimal”, after OpenAI’s n^2.25/2 arithmetic-circuit lower bound for matrix multiplication. The same day, the community hub oai-math-revised logged six new outside expositions, including Dana Moshkovitz’s ECCC report on the Unique Games proof. Related: 21 cryptographers formed an incident review group with a “forthcoming” statement amid rumours that AI labs have a cryptanalysis result (see the lead story).",
+   "background": [
+    "What it is: On October 6, 2026, OpenAI published \"Sharing AI progress in mathematics\" and a GitHub repository (github.com/openai/math). It holds 722 manuscripts in 372 result families, produced by an unreleased internal model that was tried on about 4,000 problems and averaged roughly three hours per result. The release was coordinated with the IAS-hosted Advisory Group on Mathematics and AI (members include Terence Tao, Timothy Gowers, Martin Hairer and Edward Witten).",
+    "Note: could not verify a single \"~700-page\" OpenAI paper. The story that matches is this release of 700+ papers, whose longest documents run to a few hundred pages: the 7/8 quasi-Riemann manuscript is 199 pages, and the Navier–Stokes paper is reportedly 166 pages (unconfirmed). The manuscripts list no individual human authors.",
+    "Contested: Tao (The Observer) and Buckmaster (on Tao's blog) both describe a roughly 10,000-agent effort on Navier–Stokes; OpenAI disputes Tao's account of the spending and the suspended sign-ups, and the \"three hours per result\" figure is said by Buckmaster to exclude failed attempts. None of this could be independently verified. A separate citation analysis by Hüseyin Uğur Yıldız finds 390 of the 722 manuscripts cite at least one OpenAI-authored work. On the Cheeky Pint podcast (October 29), Sam Altman himself estimated that OpenAI had spent \"in the order of hundreds of millions of dollars\" on mathematical problems, including around $10 million, \"maybe a little more\", on Navier–Stokes (as reported by The Verge). This could not be independently verified.",
+    "October 26 claims: OpenAI says the ETH disproof was found October 16 and formalised the next day, and the local smoothing proof was generated October 18 and formalised a day later. The October 26 changelog gives no updated formalisation total (it was 300/719, about 42%, on October 7).",
+    "ETH, two claims: OpenAI and Anthropic each say an internal model refuted the Exponential Time Hypothesis on October 16; the commits landed about six hours apart on October 26 (Eastern). Anthropic's bound is 2^O(n log log n/√log n), checked by Comparator and the independent nanoda kernel. Anthropic's Levent Alpöge suggested that OpenAI had built on existing work. No Lean-checked details of OpenAI's runtime beyond its changelog wording could be verified. Since then, Kintali and O'Donnell have published simpler human-readable versions; O'Donnell's bound is one log log n factor weaker than OpenAI's. Fortnow notes the result does not help with Subset Sum or the Travelling Salesman problem.",
+    "New estimate, not verified: the UK Academy for the Mathematical Sciences' October 28 report estimates the forced Navier–Stokes run at about 10,000 agents, 88 hours and 130 billion output tokens (about £5 million at list prices), and counts 719 manuscripts, 300 of them formalised. These are the authors' estimates; OpenAI has not published compute figures.",
+    "New, not verified: at ADIPEC on November 2, Altman said the Navier–Stokes model is \"the next GPT\", \"going to be released soon\", run as 10,000 agents for about four days. This matches the ~10,000-agent accounts from Tao, Buckmaster and the AcadMathSci report. The quote comes from the event video as relayed on X; no mainstream transcript was found. The New Yorker (November 1) reports Buckmaster's account that OpenAI's Sébastien Bubeck offered him authorship of the Navier–Stokes paper if he excluded Alpöge. That is his account, not verified. The New Yorker also counts \"an initial group of twenty-five Fields medallists\" on the September open letter, against 28 signatories in other reports (probably the later total).",
+    "Human re-derivations keep arriving. Lei and Ren's two-part exposition of OpenAI's Navier–Stokes finite-time blowup with smooth forcing (Part I, arXiv 2609.35406; Part II, arXiv 2611.06869, 105 pages) claims no new mathematics and aims to make the proof readable. It is not a verdict on whether the proof is correct. Cárdenes Wuttig and Tindall's MUB paper (arXiv 2611.06917) reaches OpenAI's dimension-six result by a different route, through the connectedness of order-six complex Hadamard matrices and an interval-arithmetic covering. It is the first full classification in a non-prime-power dimension.",
+    "Unverified: the ETH review group's comment threads now include many self-described AI-produced or AI-assisted claims. Among them: Gheorghiu–Gupte quantum-circuit sampling (with ChatGPT Astra); Weitnauer's noncommutative circuit bounds (Codex and Claude); Toledo's Lean bridges, which take Anthropic's machine model, and OpenAI's via Daniel Hawkley's bridge theorems, to cslib's multitape Turing machine; and Yann Tal's (Tel Aviv) claim, produced with \"ChatGPT 6 Pro\", that the Wilson quotient mod p can be computed in time 2^O(log p/√log log p) using OpenAI's tensor-contraction theorem. None has been refereed. There is also one off-topic \"Relational Geometry Program\" request for review.",
+    "The Moshkovitz talk \"The Unique Games Conjecture – Proved (!!?)\" took place at UT Austin on November 4. According to Aaronson, it was a three-hour public lecture with \"nearly 200 people\" in person or on Zoom, based on her joint study of OpenAI's proof with Khot, Håstad and Minzer. The video will be posted \"as soon as we can manage it\". No account of what she concluded had been published as of November 6.",
+    "Caveat on reuse: TCSExam (Moonshot AI/Tsinghua, November 5) found that agents with internet access fetched OpenAI's published Ryser and MIRUP counterexamples and adapted them to the benchmark. Benchmarks of open problems may now be contaminated by the release. Separately, Dan Margalit told Axios (November 4) that \"a number\" of the released papers face retraction; the public changelog still records only the three October 7 withdrawals.",
+    "New context (November 6–8): outside OpenAI's release, AI-found results keep landing. Physical Superintelligence announced a Lean-checked proof of the Aaronson–Ambainis conjecture found by a system running a non-public Anthropic model, and Aaronson says he believes it. Hofscheier and Nill's counterexamples are among the first published results to state openly that the model built on one of OpenAI's released manuscripts.",
+    "Review friction (November 9): the oai-math-revised hub is now arguing over what it can accept. Its maintainers reverted a 94,000-line Lean contribution for the BFSS manuscript because no one could realistically review it, while keeping smaller, checkable notes. The episode shows the same verification bottleneck that OpenAI's release created, now one level down.",
+    "New context (November 16): Turing Agent’s claim of completing three previously unformalised OpenAI TCS results is the authors’ own; the Lean code and whether it matches OpenAI’s original statements have not been independently checked here. Semantic review in the paper used GPT-6.1 Sol as a judge.",
+    "New context (November 21–22): the verification statement is from the Lean FRO and the Mathlib Initiative as quoted by The Guardian and The Decoder; their own statement and Andrew Sutherland’s list of independent checks were not read directly here. The Decoder calls Alpöge a Stanford mathematician; The Guardian and his earlier essay describe him as working at Anthropic.",
+    "New (November 23–24): OpenAI’s VP ≠ VNP manuscript is item 379 in CONTENTS.md. Its Lean Comparator challenge states exact VP ≠ VNP over every field with the three standard axioms; the Lean documentation says the stronger border-circuit bound exp(Ω((log n)^(5/4))) is proved only in the paper. The files do not say whether anyone at OpenAI checked the proof. Anthropic’s competing 70-page paper states that no human mathematician has checked it. Which lab found the result first cannot be verified: OpenAI dates its result November 6, but Anthropic published first.",
+    "New (November 24–25): the nine manuscripts form families 379 (“Euclidean tensor geometry and its applications to complexity and combinatorics”, seven papers) and 380 (“Strongly polynomial-time linear programming”, two papers). The matrix-multiplication paper states its lower bound for formal arithmetic circuits (at least n^(9/4)/2 multiplication or division gates) and says the upper bound “was known”; Crypto Briefing’s claim of an earlier October 2 OpenAI preprint with that upper bound could not be verified here. The Lean documentation for family 380 covers strongly polynomial LP over rational data, not the paper’s real-coefficient claim, and the infinite-dimensional part of the tensor geometry is unformalised. Reactions so far come from blogs (Viola, Aaronson, Fortnow) and secondary sites (MLQ.ai, Crypto Briefing); no expert has publicly checked the new proofs.",
+    "New (November 25–26): Aaronson’s post refers to OpenAI and Anthropic “uploading more files” overnight, but the only repository changes found are OpenAI’s November 24 commit (merged 00:18 UTC November 25) and Anthropic’s VP ≠ VNP commit of November 23. His crypto claim is explicitly second-hand; treat as rumour. The outside formalisation linked in oai-math-revised PR #82 (wcook04/quartic-query-lean) states Theorem 1.1 with no hypotheses, according to the PR text; not independently checked.",
+    "New (November 26–27): Williams’s comment is the first on-record reaction from one of OpenAI’s named ETH reviewers to the November 24 matrix-multiplication result, but it is a general impression, not a review. The cryptography rumours remain unverified; Nature says they could not be confirmed and no lab has commented.",
+    "New (November 29–30): the six expositions are listed in a community pull request; their contents were not read for this edition. CIRG has not said its statement concerns AI, any lab, or OpenAI’s release; Weis (Anthropic) says it is “not an Anthropic group”. No lab has announced a cryptanalysis result."
+   ],
+   "timeline": [
+    {
+     "date": "Sep 8",
+     "text": "OpenAI claims a Navier–Stokes result with a smooth external force; Tristan Buckmaster alleges his work had leaked to OpenAI beforehand",
+     "url": "https://fortune.com/2026/09/08/openai-says-it-cracked-navier-stokes-math-grand-challenge-buckmaster-accusation-cheating-intimidation-tao-lament"
+    },
+    {
+     "date": "Sep 21",
+     "text": "OpenAI says its internal model resolved more than 100 open problems and announces the advisory group",
+     "url": "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers"
+    },
+    {
+     "date": "Oct 6",
+     "text": "722 manuscripts posted to GitHub; OpenAI concedes unformalised papers may contain errors",
+     "url": "https://community.openai.com/t/first-look-at-mathematics-manuscripts-from-an-internal-frontier-model-at-openai/1403886"
+    },
+    {
+     "date": "Oct 7–8",
+     "text": "Three Hodge-conjecture-related papers withdrawn over a sign error and 14 revised; Cornell's Alex Townsend says the Lean-verified ones should have come first",
+     "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/"
+    },
+    {
+     "date": "Oct 9",
+     "text": "Quanta: about half the manuscripts have Lean proofs, but some formalisations prove weaker statements than the papers claim",
+     "url": "https://www.quantamagazine.org/updates/transformation/#167798"
+    },
+    {
+     "date": "Oct 12",
+     "text": "Fields medallist Hugo Duminil-Copin to Le Monde: \"They have annihilated my field of research\"",
+     "url": "https://www.lemonde.fr/en/science/article/2026/10/12/openai-s-latest-blow-to-mathematicians-they-have-annihilated-my-field-of-research_6758515_10.html"
+    },
+    {
+     "date": "Oct 19",
+     "text": "Quanta: experts largely accept the quasi-Riemann result; Tao posts a sketch of a proof of the non-existence of Siegel zeros",
+     "url": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/"
+    },
+    {
+     "date": "Oct 19",
+     "text": "Six probability and statistics journals, including Bernoulli and SPA, pause new submissions until November 8, citing an AI-driven surge",
+     "url": "https://www.edpsciences.org/en/news-highlights/3058-esaim-probability-and-statistics-takes-action-to-address-increasing-manuscript-submissions"
+    },
+    {
+     "date": "Oct 20",
+     "text": "Tao launches an AI challenge on tenth-discriminant bounds; commenters use OpenAI's 7/8 half-plane to reach d ≤ 653 (conditional)",
+     "url": "https://terrytao.wordpress.com/2026/10/20/an-experimental-ai-math-challenge-using-tenth-discriminant-bounds-to-explore-arguments-ruling-out-siegel-zeroes/"
+    },
+    {
+     "date": "Oct 21",
+     "text": "NPR: Lean translation error found by Anders Hansen; Dana Moshkovitz says a Unique Games result \"looks right\"; $5M each from Anthropic and OpenAI for evaluation",
+     "url": "https://iowapublicradio.org/news-from-npr/2026-10-21/ai-is-shaking-up-the-field-of-mathematics-but-what-comes-next"
+    },
+    {
+     "date": "Oct 21",
+     "text": "Buckmaster guest post on Tao's blog, \"Mathematics is a subject for the young\": \"Chess did not end in 1997. Mathematics will not end in 2026.\"",
+     "url": "https://terrytao.wordpress.com/2026/10/21/mathematics-is-a-subject-for-the-young/"
+    },
+    {
+     "date": "Oct 22",
+     "text": "Quanta: OpenAI abruptly drops its sponsorship of Caltech's AI Mathathon, which is refocused on new proofs of known results",
+     "url": "https://www.quantamagazine.org/update/168181/"
+    },
+    {
+     "date": "Oct 20–22",
+     "text": "New Scientist: more than 1,000 mathematicians join the Association for Human Mathematics, pledging to shun AI companies; 654 in its AI-free caucus",
+     "url": "https://www.newscientist.com/article/2593621-a-thousand-human-mathematicians-pledge-to-shun-ai-in-their-research/"
+    },
+    {
+     "date": "Oct 22",
+     "text": "Lekili and Sheridan's preprint \"Rigidity, flexibility, and a sign error\" explains why the withdrawn Hodge papers' key construction is generally obstructed",
+     "url": "https://arxiv.org/abs/2610.30976"
+    },
+    {
+     "date": "Oct 23",
+     "text": "Tao to The Observer: the release is \"toxic waste\" from a \"code red\" race with Anthropic (10,000 agents, sign-ups suspended); OpenAI denies parts of the account",
+     "url": "https://observer.co.uk/news/science-technology/article/terence-tao-ai-race-turns-beautiful-mathematics-into-toxic-waste"
+    },
+    {
+     "date": "Oct 24",
+     "text": "Guest post on Tao's blog launches oai-math-revised, a community hub to revise OpenAI's write-ups; commenters split over doing unpaid work for OpenAI",
+     "url": "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/"
+    },
+    {
+     "date": "Oct 26",
+     "text": "Changelog's first new entry since October 7: Lean-formalised ETH disproof and all-dimension local smoothing (implying Kakeya) added; Lean proof for the CM Hodge paper; MUB source code restored",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "date": "Oct 26",
+     "text": "Impagliazzo, Paturi and Williams agree to review the ETH claim, unpaid and with no NDA: \"Our involvement should not be taken as certification of the claim\"; OpenAI agrees to release raw data and fund a conference",
+     "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills"
+    },
+    {
+     "date": "Oct 26",
+     "text": "Aaronson: \"a foot-high fence has been breached\"; raises his P=NP odds from 3% to 5%",
+     "url": "https://scottaaronson.blog/?p=10239"
+    },
+    {
+     "date": "Oct 26",
+     "text": "ETH examination blog goes live with the Impagliazzo–Paturi–Williams letter; virtual meeting proposed before end of 2026",
+     "url": "https://ethdiscussion.blog/2026/10/26/eth-refutation-examination-and-discussion/"
+    },
+    {
+     "date": "Oct 26",
+     "text": "Anthropic publishes Claude's independent, Lean-verified ETH refutation, six hours after OpenAI",
+     "url": "https://github.com/anthropics/formal-math/tree/main/eth"
+    },
+    {
+     "date": "Oct 27",
+     "text": "Williams to TechCrunch: \"two or three alien-looking parts\"; OpenAI says it checked for cryptography breaks and is \"reasonably confident\" there are none",
+     "url": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/"
+    },
+    {
+     "date": "Oct 27",
+     "text": "oai-math-revised community run of OpenAI's checking tool: 414 of 416 Lean challenges accepted, 2 unfinished, 0 rejected (9 accepted under a weaker check)",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/52"
+    },
+    {
+     "date": "Oct 26",
+     "text": "Shiva Kintali posts \"A simplified proof of ETH is false\", a 22-page exposition of OpenAI's argument",
+     "url": "https://shivakintali.github.io/papers/ETH.pdf"
+    },
+    {
+     "date": "Oct 28",
+     "text": "Ryan O'Donnell recasts the result as a sparse-permanent algorithm, \"produced through interaction with LLMs\"",
+     "url": "https://www.cs.cmu.edu/~odonnell/some_eth_false_exposition.pdf"
+    },
+    {
+     "date": "Oct 28",
+     "text": "Lance Fortnow: \"it is safe to assume now that the exponential-time hypothesis is toast\"",
+     "url": "https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html"
+    },
+    {
+     "date": "Oct 28–29",
+     "text": "oai-math-revised volunteers add an executable toy model of the ETH algorithm (PR #60) and an independent rebuild of its 3,977 Lean modules (PR #62)",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/62"
+    },
+    {
+     "date": "Oct 29",
+     "text": "Third changelog entry: \"Formalization Fix\" aligns diverging namespaces in the CM Hodge Comparator challenge and solution",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "date": "Oct 29",
+     "text": "ETH examination blog posts a reading list: Mark Sellke's slides on the OpenAI proof, O'Donnell's rewrite, Kintali's exposition; still no meeting date",
+     "url": "https://ethdiscussion.blog/2026/10/29/links-to-other-work/"
+    },
+    {
+     "date": "Oct 29",
+     "text": "oai-math-revised merges PR #60, an executable toy model of the ETH algorithm checked against brute force (n ≤ 14); \"No error in the manuscript is asserted\"",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/60"
+    },
+    {
+     "date": "Oct 30",
+     "text": "AFP: Impagliazzo \"would have much preferred\" a human discovery; Paturi surprised; Williams \"felt vindicated\"",
+     "url": "https://kuwaittimes.com/article/52682/world/shock-vindication-regret-scientists-react-as-ai-claims-to-overturn-their-lifes-work/"
+    },
+    {
+     "date": "Oct 30",
+     "text": "oai-math-revised merges PR #59: the four direct Unique Games hardness papers now note how their results also follow from the companion \"Unique Games Theorem\", as suggested by Kunal Relia",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/59"
+    },
+    {
+     "date": "Oct 30",
+     "text": "ETH review group opens a \"Lean Replications\" thread for people who have compiled the proofs locally: \"a bit of a new practice for TCS\"",
+     "url": "https://ethdiscussion.blog/2026/10/30/lean-replications/"
+    },
+    {
+     "date": "Oct 28",
+     "text": "Tao on Science Friday: AI proofs have \"all the outward markings of an achievement, but none of the substance\"; \"nobody at OpenAI I can call\"",
+     "url": "https://www.sciencefriday.com/segments/terence-tao-ai-math-solutions/"
+    },
+    {
+     "date": "Oct 28",
+     "text": "UK Academy for the Mathematical Sciences report: OpenAI's open-problem campaign succeeded about one time in ten; Navier–Stokes run estimated at ~130 billion output tokens, ~£5M; arXiv maths submissions +75%",
+     "url": "https://acadmathsci.org.uk/the-mathematical-sciences-in-an-ai-enabled-world-acadmathsci-shares-new-preprint/"
+    },
+    {
+     "date": "Oct 30–31",
+     "text": "oai-math-revised trims its ETH notes to the agreed format (PR #68); the independent Lean rebuild (PR #62) is cut to two lines and stays open; PR #70 analyses the quasi-Riemann Lean parameters",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/62"
+    },
+    {
+     "date": "Oct 31",
+     "text": "Tao shares the Academy report on his blog: \"human expertise will be crucial to direct advances\"",
+     "url": "https://terrytao.wordpress.com/2026/10/31/the-mathematical-sciences-in-an-ai-enabled-world/"
+    },
+    {
+     "date": "Oct 28–29",
+     "text": "Bochum and MPI-SP cryptographers show that, if OpenAI's tensor-contraction theorem holds, elliptic-curve discrete logs can be computed in subexponential time; no effect on deployed curves",
+     "url": "https://github.com/bochum-crypto/subexponential-ecdl/blob/main/subexponential-ecdl.pdf"
+    },
+    {
+     "date": "Oct 29",
+     "text": "Quanta compares the three ways OpenAI's October 26 results were released, and points to Alpöge and Sussman's public Claude-based Yang–Mills work",
+     "url": "https://www.quantamagazine.org/update/168483/"
+    },
+    {
+     "date": "Oct 30",
+     "text": "Altman on the Cheeky Pint podcast (via The Verge): \"hundreds of millions\" spent on maths, about $10M on Navier–Stokes; more unreleased results: \"We do. Of course.\"",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1023054/altman-cheeky-pint-ai-math-interview"
+    },
+    {
+     "date": "Oct 30",
+     "text": "Majdoddin (arXiv, written with Claude) puts the crossover point of Anthropic's #3-SAT algorithm at about 2^420 clauses, and OpenAI's at about 2^(4.4·10^10)",
+     "url": "https://arxiv.org/abs/2610.41622"
+    },
+    {
+     "date": "Nov 1",
+     "text": "ETH review group invites announcements of results that follow from the refutation; Aparna Gupte posts a spreadsheet of cryptographic consequences",
+     "url": "https://ethdiscussion.blog/2026/11/01/announce-your-results/"
+    },
+    {
+     "date": "Nov 1",
+     "text": "Frank Calegari, guest post on Tao's blog: the papers are \"atrociously written\" and \"some of them are even wrong\", but mathematicians should evaluate all work as if AI-assisted",
+     "url": "https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/"
+    },
+    {
+     "date": "Nov 1",
+     "text": "Bill Gasarch: \"three of my favorite hardness assumptions had a bad month\" (3SUM, APSP, ETH)",
+     "url": "https://blog.computationalcomplexity.org/2026/11/3sum-and-apsp-and-eth-oh-my.html"
+    },
+    {
+     "date": "Oct 31",
+     "text": "Dias and Lima: with the constants extracted from its proof, OpenAI's algorithm certifies no speed-up over brute force on bounded-density inputs unless log2(n+m) exceeds 10^9",
+     "url": "https://arxiv.org/abs/2611.00517"
+    },
+    {
+     "date": "Nov 1",
+     "text": "The New Yorker's Tao profile, \"The Year Math Changed Forever\": Fefferman on OpenAI's Navier–Stokes proof, \"I think it's probably correct\"; Williamson likens one unexplained release to \"Roundup being sprayed on a garden\"",
+     "url": "https://www.newyorker.com/magazine/2026/11/09/the-year-math-changed-forever"
+    },
+    {
+     "date": "Nov 2",
+     "text": "Altman at ADIPEC in Abu Dhabi: the Navier–Stokes proof came from \"10,000 agents of the model that is going to be released soon, the next GPT\" (event video, via X)",
+     "url": "https://x.com/deredleritt3r/status/2117255388353663125"
+    },
+    {
+     "date": "Nov 1–2",
+     "text": "Human expositions of OpenAI proofs reach arXiv: Harary–Hill (Salazar), Erdős similarity (Iosevich–Yavicoli), Deligne–Drinfeld (Markarian), log abundance (Cao–Păun)",
+     "url": "https://arxiv.org/abs/2611.03515"
+    },
+    {
+     "date": "Nov 2",
+     "text": "MIT Hardness Group, \"ETH is Dead, Long Live SH\": the 1990 Satisfiability Hypothesis survives, is equivalent to Weak ETH, and preserves most reduction-based lower bounds",
+     "url": "https://arxiv.org/abs/2611.02650"
+    },
+    {
+     "date": "Nov 2",
+     "text": "Guest post on Tao's blog, \"Egoless Mathematics in the AI Era\" (Karthik C. S., Sahai, Xue), the third such essay in a row",
+     "url": "https://terrytao.wordpress.com/2026/11/02/egoless-mathematics-in-the-ai-era/"
+    },
+    {
+     "date": "Nov 2–3",
+     "text": "ETH review group's results thread fills up: Szeider finds 20 of 29 textbook ETH lower bounds hold verbatim under replacement hypotheses; Lean-formalised simplified proofs and a cross-formalisation linking the OpenAI and Anthropic statements",
+     "url": "https://ethdiscussion.blog/2026/11/01/announce-your-results/"
+    },
+    {
+     "date": "Nov 3",
+     "text": "oai-math-revised merges PR #62, an independent Lean build and statement check of the ETH family 378 (Beltran12138), after a week of review",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/62"
+    },
+    {
+     "date": "Nov 3",
+     "text": "Mghirbi and Douglas: Kaplansky's four group-ring conjectures fail for torsion-free hyperbolic groups in every positive characteristic, extending OpenAI's construction, with Lean 4 proofs",
+     "url": "https://arxiv.org/abs/2611.04599"
+    },
+    {
+     "date": "Nov 3",
+     "text": "Gheorghiu (IBM) and Gupte (MIT), with ChatGPT Astra, use the #SAT algorithm to sample quasilinear-size quantum circuits classically in subexponential time (ETH blog)",
+     "url": "https://ethdiscussion.blog/2026/11/01/announce-your-results/"
+    },
+    {
+     "date": "Nov 3",
+     "text": "AHM doctoral-advising recommendations, posted on Tao's blog: mostly AI-free PhDs and credit for students even if they are not first to publish",
+     "url": "https://terrytao.wordpress.com/2026/11/03/doctoral-advising-guidelines-by-the-ahm/"
+    },
+    {
+     "date": "Nov 4",
+     "text": "Lei and Ren post Part II of a human-written account of OpenAI's Navier–Stokes blowup proof (105 pp, \"no original mathematical contribution\")",
+     "url": "https://arxiv.org/abs/2611.06869"
+    },
+    {
+     "date": "Nov 4",
+     "text": "Cárdenes Wuttig and Tindall independently prove there are no four MUBs in dimension six, by topology, and classify all MUB sets there",
+     "url": "https://arxiv.org/abs/2611.06917"
+    },
+    {
+     "date": "Nov 4",
+     "text": "Fortnow, \"Another Step Towards Optiland\": he \"failed to imagine\" AI would find the proofs itself; ETH algorithms \"will never beat CDCL\" in practice",
+     "url": "https://blog.computationalcomplexity.org/2026/11/another-step-towards-optiland.html"
+    },
+    {
+     "date": "Nov 4–5",
+     "text": "ETH review blog: Lovett asks for a Polymath-style joint effort; Nederlof says Anthropic's approach \"looks quite intuitive\" and is writing a short exposition",
+     "url": "https://ethdiscussion.blog/2026/10/26/eth-refutation-examination-and-discussion/"
+    },
+    {
+     "date": "Nov 4",
+     "text": "Dana Moshkovitz gives a three-hour public lecture on OpenAI's Unique Games proof at UT Austin to \"nearly 200 people\"; video promised (Aaronson)",
+     "url": "https://scottaaronson.blog/?p=10283"
+    },
+    {
+     "date": "Nov 4",
+     "text": "Faruk Temur derives square-function estimates for the light cone in every dimension d ≥ 3 from OpenAI's October 25 local-smoothing manuscript, with a Lean formalisation",
+     "url": "https://arxiv.org/abs/2611.07085"
+    },
+    {
+     "date": "Nov 5",
+     "text": "ETH review blog: Toledo says both labs' Lean proofs now reach a standard multitape Turing machine within one Lean version; Nathaniel Jose re-runs both labs' original check suites, which pass",
+     "url": "https://ethdiscussion.blog/2026/11/01/announce-your-results/"
+    },
+    {
+     "date": "Nov 5",
+     "text": "Andrei Jaikin-Zapirain posts a human-readable exposition of OpenAI's Kaplansky direct-finiteness counterexample and extends it to every prime p",
+     "url": "https://arxiv.org/abs/2611.08268"
+    },
+    {
+     "date": "Nov 5",
+     "text": "Tarun Grover extends OpenAI's spin-one Haldane-gap proof to higher dimensions, fermions and tensor-network states",
+     "url": "https://arxiv.org/abs/2611.07400"
+    },
+    {
+     "date": "Nov 5",
+     "text": "TCSExam benchmark (Moonshot AI, Tsinghua, Andrew Yao): all six accepted open-conjecture solutions adapt OpenAI's published Ryser and MIRUP counterexamples",
+     "url": "https://arxiv.org/abs/2611.07962"
+    },
+    {
+     "date": "Nov 5",
+     "text": "ProofTrace study of 8,281 papers: OpenAI's manuscripts cite almost no outside results and sit structurally further from human papers than GPT-6 Astra rewrites do",
+     "url": "https://arxiv.org/abs/2611.08412"
+    },
+    {
+     "date": "Nov 5",
+     "text": "oai-math-revised: a 789-module Lean contribution for the BFSS SU(2) manuscript opens as PR #77; the quasi-RH and Navier–Stokes check PRs (#70, #76) are still under review",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/77"
+    },
+    {
+     "date": "Nov 6",
+     "text": "Hofscheier–Nill disprove Nill's 2004 reflexive-polytope bound with GPT-6.1 Sol; a key step first used OpenAI's released 'Short Egyptian fractions' manuscript",
+     "url": "https://arxiv.org/abs/2611.08819"
+    },
+    {
+     "date": "Nov 8",
+     "text": "Related: Aaronson, on PSI's Claude-based proof of his conjecture, says he was surprised it was missing from OpenAI's 'Mathocalypse dump'",
+     "url": "https://scottaaronson.blog/?p=10295"
+    },
+    {
+     "date": "Nov 9",
+     "text": "oai-math-revised merges quasi-RH constant checks (#70) and a 789-module BFSS Lean package (#77, #75), then reverts the BFSS pair the same day as unreviewable and out of scope (#79)",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/79"
+    },
+    {
+     "date": "Nov 9",
+     "text": "Related: survey of 260+ early-career mathematicians on AI posted to Tao's blog; nearly all answers collected before the October 6 release",
+     "url": "https://terrytao.wordpress.com/2026/11/09/our-survey-of-early-career-mathematicians/"
+    },
+    {
+     "date": "Nov 9",
+     "text": "Related: Anthropic says ~1,000 Fable 5.2 agents produced a complete Lean proof of Fermat's Last Theorem in 30 hours",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+     "date": "Nov 10",
+     "text": "Moshkovitz’s 3-hour lecture on OpenAI’s Unique Games proof posted on YouTube; covers the new tree-based code, not soundness",
+     "url": "https://scottaaronson.blog/?p=10318"
+    },
+    {
+     "date": "Nov 10",
+     "text": "Related: PSI says its Aaronson–Ambainis proof was found with early-access Anthropic Fable 5.2",
+     "url": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/"
+    },
+    {
+     "date": "Nov 10–11",
+     "text": "Related: Yang–Mills group publishes OpenAI’s Lean construction of 4D Yang–Mills with an assessment: Wightman QFT constructed, no mass gap",
+     "url": "https://github.com/yang-mills-group/YM"
+    },
+    {
+     "date": "Nov 10",
+     "text": "Related: LongTails (Codex + Claude Code agents) claims 100+ Lean-verified optimisation results, citing OpenAI’s 700-manuscript release",
+     "url": "https://arxiv.org/abs/2611.13872"
+    },
+    {
+     "date": "Nov 12",
+     "text": "ETH review group publishes the prompt OpenAI says led to the ETH refutation (target: refute deterministic SETH; warns against fabricated proofs)",
+     "url": "https://ethdiscussion.blog/2026/11/12/openai-prompt-that-led-to-the-eth-refutation/"
+    },
+    {
+     "date": "Nov 12",
+     "text": "Related: GPT-6 Astra finds MOLS improving lower bounds at 33 orders; N(n) ≥ 4 for all n > 10 (Rosin)",
+     "url": "https://arxiv.org/abs/2611.16299"
+    },
+    {
+     "date": "Nov 12",
+     "text": "Related: Frieze & Pérez-Giménez publish an expanded version of a ChatGPT-Astra proof on random regular hypergraphs",
+     "url": "https://arxiv.org/abs/2611.16160"
+    },
+    {
+     "date": "Nov 13",
+     "text": "MathHelm forum launched (Tao blog guest post) to discuss the 722 manuscripts and other AI-generated papers",
+     "url": "https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/"
+    },
+    {
+     "date": "Nov 13",
+     "text": "Related: MathArena adds Gemini 4 Carbon (85.4%, new #1) and Fable 5.2; OpenAI’s internal maths model remains unranked",
+     "url": "https://matharena.ai/"
+    },
+    {
+     "date": "Nov 13",
+     "text": "Related: McRae publishes a “ChatGPT-generated proof” (prompted by Bin Gui) of rigidity for moderate-growth objects",
+     "url": "https://arxiv.org/abs/2611.17732"
+    },
+    {
+     "date": "Nov 15",
+     "text": "OpenAI launches a dedicated science blog; no new entry in the maths changelog",
+     "url": "https://openai.com/index/our-new-blog-for-science"
+    },
+    {
+     "date": "Nov 15",
+     "text": "Related: Pop, Rad and Ţurcaş settle D(C15³)=43 and D(C20³)=58 with Codex, ChatGPT and Claude “in an essential way”, all in Lean",
+     "url": "https://arxiv.org/abs/2611.20197"
+    },
+    {
+     "date": "Nov 16",
+     "text": "Turing Agent (DeepSeek-based) completes Lean verification of three TCS results left unformalised in OpenAI’s release",
+     "url": "https://arxiv.org/abs/2611.21299"
+    },
+    {
+     "date": "Nov 17",
+     "text": "Related: Spiro’s quasi-kernel paper says “Our proofs are due to ChatGPT’s Astra 6”",
+     "url": "https://arxiv.org/abs/2611.22881"
+    },
+    {
+     "date": "Nov 17",
+     "text": "Zhou makes Diffie–Hellman ≡ discrete log unconditional, citing OpenAI’s quasi-RH zero-free half-plane and Kontorovich’s Lean proof",
+     "url": "https://arxiv.org/abs/2611.22290"
+    },
+    {
+     "date": "Nov 18",
+     "text": "Related: IEEE Spectrum on Axiom Math’s AI formalisation of the 15,000-page CFSG and the Stacks project",
+     "url": "https://spectrum.ieee.org/enormous-theorem-ai"
+    },
+    {
+     "date": "Nov 20",
+     "text": "Alpöge (Anthropic) releases a Lean-only proof of the Generalized Riemann Hypothesis found with Claude; independent compiles reported",
+     "url": "https://alpo.ge/remark.pdf"
+    },
+    {
+     "date": "Nov 20",
+     "text": "Alpöge and Buckmaster: unforced Navier–Stokes blowup with Lean (79-page paper, certificate pending)",
+     "url": "https://github.com/tristanbuckmaster/navier-stokes/"
+    },
+    {
+     "date": "Nov 20",
+     "text": "Association for Human Mathematics statement condemns the Lean-only Riemann proof",
+     "url": "https://www.ahmath.org/statements"
+    },
+    {
+     "date": "Nov 21",
+     "text": "Lean FRO and Mathlib Initiative say they have verified Alpöge’s Riemann Hypothesis proof",
+     "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai"
+    },
+    {
+     "date": "Nov 20",
+     "text": "Related: Tao ranks the Euler, Navier–Stokes and GRH claims by how “digested” they are",
+     "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+    },
+    {
+     "date": "Nov 21",
+     "text": "Related: Tao round-up adds the DMV presidium’s positions on AI and Husfeldt’s “Collapse of the Proof Economy”",
+     "url": "https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/"
+    },
+    {
+     "date": "Nov 23",
+     "text": "OpenAI adds “VP and VNP are different” (30 pages + Lean); result dated November 6",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "date": "Nov 23",
+     "text": "Related: Anthropic posts its own Claude-written VP ≠ VNP proof about five hours earlier",
+     "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
+    },
+    {
+     "date": "Nov 24",
+     "text": "Related: Wired on the effort to understand the 17-million-line Riemann proof; Clay moves RH to “active”",
+     "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/"
+    },
+    {
+     "date": "Nov 24",
+     "text": "OpenAI adds nine manuscripts: ω = 9/4, strongly polynomial LP (Smale’s 9th), polynomial Hirsch disproved, sunflowers; 730 manuscripts in 375 families",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "date": "Nov 24",
+     "text": "Related: Fortnow calls VP ≠ VNP “the most important computational complexity result of the year”",
+     "url": "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html"
+    },
+    {
+     "date": "Nov 24",
+     "text": "Related: Aaronson raises P ≠ NP confidence back to 96%; Khanna–Putterman–Song credit Astra with linear-time MST",
+     "url": "https://scottaaronson.blog/?p=10362"
+    },
+    {
+     "date": "Nov 24",
+     "text": "Related: Sahai, Sawin and Silberman launch a GRH Polymath on Tao’s blog",
+     "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+    },
+    {
+     "date": "Nov 25",
+     "text": "Viola: “we now have TIGHT (non-trivial) bounds for matrix multiplication”",
+     "url": "https://emanueleviola.wordpress.com/2026/11/24/welcome-to-the-golden-age-of-computational-complexity-theory/"
+    },
+    {
+     "date": "Nov 25",
+     "text": "Aaronson: ω = 9/4 and the Fourier bound are “a whole new continent”; a P ≠ NP proof “is not far”",
+     "url": "https://scottaaronson.blog/?p=10379"
+    },
+    {
+     "date": "Nov 26",
+     "text": "oai-math-revised merges PR #82: outside Lean formalisation of the quartic query separation",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/82"
+    },
+    {
+     "date": "Nov 26",
+     "text": "Nature: Ryan Williams “blown away” by the matrix-multiplication lower bound; crypto “bombshell” rumours unconfirmed",
+     "url": "https://www.nature.com/articles/d41586-026-03875-6"
+    },
+    {
+     "date": "Nov 26",
+     "text": "Related: Aaronson says the parts he is “virtually certain” about fall “well short of Factoring in P” (TNW)",
+     "url": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours"
+    },
+    {
+     "date": "Nov 28",
+     "text": "Tao on Hard Fork: AI brings “Big Math”, but the big labs’ proofs are “toxic waste” (The Decoder)",
+     "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+    },
+    {
+     "date": "Nov 29",
+     "text": "Guardian: Royal Society meeting felt “cataclysmic”; Duminil-Copin cried when OpenAI released its papers",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    },
+    {
+     "date": "Nov 29",
+     "text": "oai-math-revised logs six outside expositions, incl. Moshkovitz (ECCC TR26-353) on the Unique Games proof and Li (TR26-298) on ω = 9/4",
+     "url": "https://github.com/mathcommunity/oai-math-revised/pull/94"
+    },
+    {
+     "date": "Nov 29",
+     "text": "Gasarch: “It never occurred to me that 2.25 would be proven optimal” (Computational Complexity blog)",
+     "url": "https://blog.computationalcomplexity.org/2026/11/reflections-on-lower-bound-on-matrix.html"
+    },
+    {
+     "date": "Nov 29",
+     "text": "Related: Cryptography Incident Review Group (21 members) lists a “forthcoming” statement amid AI-cryptanalysis rumours (CyberScoop)",
+     "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.slowdownwiseup.co.uk/media/original_images/WEB-Leavenworth_Tao_9240_1ba390ed73c4c514915a0878534e1d7bc0cb6565_KtTvdfr.jpg",
+    "credit": "THE OBSERVER"
+   }
+  },
+  {
+   "id": "astra",
+   "section": "physics",
+   "title": "Astra vs. the answer key: when the model was right and the experts were wrong",
+   "status": "new",
+   "update": "TheoPhysEval itself is unchanged: still version 2 (November 12), still no list of which expert keys were wrong, corrected score 49/50. New related Astra work: an amateur astronomer had GPT-6.2 Astra design and code a TESS transit search over about 19 million stars, yielding 49 candidates, one now with TESS researchers (see Physics). Outside physics, two November 27 maths papers credit GPT-6 Astra with key proofs (see Mathematics).",
+   "background": [
+    "The specifics: Astra is OpenAI's GPT-6 Astra, announced in early September 2026. The \"study\" is the TheoPhysEval benchmark paper (arXiv 2610.16733), by 35 researchers from ICTS Bengaluru, Harvard, KU Leuven, Google DeepMind and other institutions, coordinated by Suvrat Raju. Running in OpenAI's Codex with web search, Astra scored 49/50 on the realistic track and 46/50 on the isolated track, against 46/50 for Claude Opus 5.5 and 34 for Gemini 3.8 Flash. Wherever the experts' keys turned out to be wrong, Astra's answer was correct. One problem (A.1.2) defeated every model. The realistic-track run cost USD 116.28, about USD 2.33 per problem.",
+    "Could not verify which specific problems were affected or the exact score before correction. A Chinese repost claims an initial score of about 88% and quotes a researcher who is not on the author list; the paper gives no such figure, so the claim is not used here.",
+    "Context, from November 3–5: the chiral-fermion thread now runs from Craig (arXiv 2610.09093, October 6, Astra “essential”) to Hsu (arXiv 2610.29019, October 21, appendix “mostly GPT Astra”) to Witten (arXiv 2611.05051, November 3, Claude-assisted). Witten concludes the approach is implementable in principle but not by Monte Carlo, since the chiral fermion path integral is not positive. Peter Woit (November 4) welcomed Witten's note and its credit to Claude Opus 5.5, and says he has new ideas of his own on the problem.",
+    "A MindStudio blog post (November 3) and a Neoteo explainer (October 26) retell the TheoPhysEval story and add nothing new. Secondary blogs again repeat the unsourced ~88% initial-score figure, which the paper does not give.",
+    "Update on the 'hairer/humanise-yang-mills' repository (created November 10): it now pins OpenAI’s released source (commit 3456e5e) and coordinates agent-assisted contributors to write a human-readable monograph. The account owner’s identity is still not independently confirmed.",
+    "New context (November 15–16): Craig’s chiral-fermion preprint was already in this timeline (October 6, Astra described as “essential”). The new OpenAI science-blog post is Craig’s first detailed account of the division of labour. Outlets covering it (The Defiant, RuntimeWire, aiweekly) differ on framing — “open for more than 50 years” versus a challenge dating to Lüscher’s 1998 work — and the OpenAI post itself could not be read directly (openai.com blocks automated access), so details come from secondary reports. The outside review by Golterman, Kronfeld and Shamir is Craig’s description, not their endorsement.",
+    "New context (November 16–17): The Decoder piece contains a claim that the Clay Institute said Navier–Stokes had “apparently been settled”; that has not been confirmed from a primary source and is not repeated here.",
+    "New (November 29–30): the Astra exoplanet candidates are unconfirmed; the SETI Institute’s independent confirmation applies to the two Kepler signals from the separate Codex pipeline, not to the Astra search."
+   ],
+   "timeline": [
+    {
+     "date": "Sep 3",
+     "text": "OpenAI announces GPT-6 Astra, its first model rated \"critical\" (cyber) under its preparedness framework",
+     "url": "https://www.pcworld.com/article/3226859/openais-astra-model-has-ai-researchers-spooked-heres-why.html"
+    },
+    {
+     "date": "Oct 6",
+     "text": "Related: Nathaniel Craig posts an Astra-led proof of a gauge-invariant measure for lattice chiral fermions; \"GPT-6 Astra model was essential to this result\"",
+     "url": "https://arxiv.org/abs/2610.09093"
+    },
+    {
+     "date": "Oct 9",
+     "text": "TheoPhysEval paper submitted to arXiv (2610.16733) by Suvrat Raju for 35 authors; dataset on Hugging Face",
+     "url": "https://arxiv.org/abs/2610.16733"
+    },
+    {
+     "date": "Oct 15",
+     "text": "The Decoder reports 49/50 and the corrected expert keys",
+     "url": "https://the-decoder.com/gpt-6-astra-solves-49-of-50-physics-research-problems-at-2-40-apiece/"
+    },
+    {
+     "date": "Oct 17",
+     "text": "Related: Astra is reported among the tools behind new counterexamples to Grad's conjecture in plasma physics",
+     "url": "https://startupfortune.com/googles-gemini-ai-helped-disprove-a-60-year-old-fusion-physics-conjecture/"
+    },
+    {
+     "date": "Oct 17–22",
+     "text": "Jack Clark cites Astra's answer-key catch in his IMF lecture as evidence the \"singularity\" has begun; R&D World reports it",
+     "url": "https://www.rdworldonline.com/anthropic-co-founder-jack-clark-says-a-billion-virtual-scientists-are-coming-or-10-billion/"
+    },
+    {
+     "date": "Oct 28",
+     "text": "Related: GPT-6 Astra proposes the theoretical framework behind a Claude-agent study of fractional Chern insulators (arXiv 2610.35934)",
+     "url": "https://arxiv.org/abs/2610.35934"
+    },
+    {
+     "date": "Oct 27",
+     "text": "Related: PSI announces results on five Open Quantum Problems, with GPT-6 Astra and Claude contributing to derivations and Lean proofs",
+     "url": "https://www.tokenpost.com/news/technology/41920"
+    },
+    {
+     "date": "Oct 27",
+     "text": "Related: in LongChang's altered-physics worlds, GPT-6 Astra is the only one of 12 models to discover a hidden law (16.7% discovery rate)",
+     "url": "https://arxiv.org/abs/2610.37649"
+    },
+    {
+     "date": "Oct 26–29",
+     "text": "Related: Colbrook and co-authors post \"human digestions\" of an Astra counterexample to Smale's mean value problem and an Astra proof of the spectral isometry conjecture",
+     "url": "https://arxiv.org/abs/2610.40470"
+    },
+    {
+     "date": "Oct 29",
+     "text": "Related: on PaperBenchX (93 papers in photonics, electromagnetics, chemistry and more), GPT-6 Astra leads with 59.08% partial credit but fully reproduces only 13 papers",
+     "url": "https://arxiv.org/abs/2610.39744"
+    },
+    {
+     "date": "Oct 30",
+     "text": "Related: KITP posts talk videos from its \"Intermediate-Scale AI for Physics\" programme (Oct 19–23)",
+     "url": "https://online.kitp.ucsb.edu/online/physicsai-m26/"
+    },
+    {
+     "date": "Oct 30",
+     "text": "Related: Oshikawa posts a GPT-6 Astra proof, verified in Lean, that 2D RP² and RP³ correlations decay faster than any power law: \"the proof was entirely generated by ChatGPT 6 Astra\"",
+     "url": "https://arxiv.org/abs/2610.41256"
+    },
+    {
+     "date": "Oct 31–Nov 1",
+     "text": "Related: Alpöge and Sussman's open Claude-based Yang–Mills repository vows to continue as an \"open-source alternative\" to OpenAI; one sub-manuscript was completed by Astra",
+     "url": "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment"
+    },
+    {
+     "date": "Oct 25–27",
+     "text": "Related: Hal Tasaki builds on OpenAI's Haldane-gap proofs to prove uniqueness of the S=1 Heisenberg chain's translation-invariant ground state; \"ChatGPT Astra made substantial contributions\"",
+     "url": "https://arxiv.org/abs/2610.34330"
+    },
+    {
+     "date": "Oct 30",
+     "text": "Related: with only 60 labelled molecules, GPT-6 Astra beats specialised chemistry foundation models on five property-prediction tasks (Zelinsky Institute, Moscow)",
+     "url": "https://arxiv.org/abs/2610.41899"
+    },
+    {
+     "date": "Nov 1–2",
+     "text": "Related: the Alpöge–Sussman repository posts a 242-page QED3 manuscript and two YM3 volumes (857 and 1,201 pages), then revised QCD3 proofs",
+     "url": "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment"
+    },
+    {
+     "date": "Nov 2",
+     "text": "Related: Peter Woit reports that all six KITP 'AI for Physics' organisers now work for OpenAI and that the lab-interface sessions were not recorded",
+     "url": "https://www.math.columbia.edu/~woit/wordpress/?p=15957"
+    },
+    {
+     "date": "Oct 21",
+     "text": "Related: Stephen Hsu puts the Standard Model on a finite bosonic lattice with continuum Weyl fermions; his appendix is “entirely AI-led results (mostly GPT Astra with verification by Claude and other models)”",
+     "url": "https://arxiv.org/abs/2610.29019"
+    },
+    {
+     "date": "Nov 3",
+     "text": "Related: Edward Witten's note on lattice chiral gauge theories builds on Craig's Astra-led construction and credits Claude Opus 5.5 with “assistance on many details”",
+     "url": "https://arxiv.org/abs/2611.05051"
+    },
+    {
+     "date": "Nov 3",
+     "text": "Related: in MedPhysBench, 12 “wrong” answers from six models turn out to follow NCRP Report 151, against flawed benchmark items",
+     "url": "https://arxiv.org/abs/2611.05340"
+    },
+    {
+     "date": "Nov 4",
+     "text": "Related: Peter Woit welcomes Witten's Claude-assisted chiral-lattice note: “Encouraging to see AI being used in this way, to help a great talent do even better”",
+     "url": "https://www.math.columbia.edu/~woit/wordpress/?p=15979"
+    },
+    {
+     "date": "Nov 5",
+     "text": "Related: Buckmaster's NYU group certifies a neural-network water wave with interval arithmetic and Lean, both built with “substantial assistance from a large language model”",
+     "url": "https://arxiv.org/abs/2611.07395"
+    },
+    {
+     "date": "Nov 8",
+     "text": "Related: Alpöge–Sussman repository posts YM4_1400, a 136,637-line Claude-written proof outline for tr(F²) in 4D SU(2) Yang–Mills, conditional on stated hypotheses",
+     "url": "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment"
+    },
+    {
+     "date": "Nov 6",
+     "text": "Related: geometers publish a learning note on ChatGPT Astra's September proof that the round metric achieves the Yamabe invariant of every lens space",
+     "url": "https://arxiv.org/abs/2611.08957"
+    },
+    {
+     "date": "Nov 7",
+     "text": "Related: Anthropic posts two Claude-derived holography preprints, settling the weak-coupling Hawking–Page question (b = −1.48×10⁻³ λ²) and the exact modular-bootstrap slope ≈ 9.1266",
+     "url": "https://hexagonmath.org/2611.00175v1"
+    },
+    {
+     "date": "Nov 9",
+     "text": "Related: Yang–Mills working group says it will publish OpenAI's Lean code (1,147 pages) and its validation on November 10; not yet visible early that morning",
+     "url": "https://cryptobriefing.com/yang-mills-group-publish-openai-lean-code/"
+    },
+    {
+     "date": "Nov 10",
+     "text": "Related: Yang–Mills group assessment of OpenAI’s Lean Yang–Mills proof, prepared with Astra’s help: Wightman QFT constructed, uniqueness and mass gap open",
+     "url": "https://github.com/yang-mills-group/YM"
+    },
+    {
+     "date": "Nov 11",
+     "text": "Related: Armstrong’s informalization maps the proof into 32 units; Astra-written provenance analysis points to Bałaban and Gawędzki–Kupiainen",
+     "url": "https://github.com/scottnarmstrong/yang-mills-informalization"
+    },
+    {
+     "date": "Nov 11–12",
+     "text": "Related: “Humanise Yang–Mills” repo merges 17 agent-assisted PRs auditing OpenAI’s Lean proof and drafts a monograph; owner unverified",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 10",
+     "text": "Related: Tree-Ising beats an Astra agent’s weight-space repair of Qwen3.5-0.8B (MATH-500 54.6% vs 51.7%) for ~$0.90",
+     "url": "https://arxiv.org/abs/2611.14210"
+    },
+    {
+     "date": "Nov 12",
+     "text": "TheoPhysEval v2 posted on arXiv: references added, results unchanged; wrong keys still not identified",
+     "url": "https://arxiv.org/abs/2610.16733v2"
+    },
+    {
+     "date": "Nov 13",
+     "text": "Related: “Humanise Yang–Mills” passes 80 PRs (19 on Nov 12), Claude-run reviews merged; full audit still outstanding",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 13",
+     "text": "Related: “Humanise Yang–Mills” keeps merging Codex-drafted monograph chapters and notation index (PR #137)",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 14",
+     "text": "Related: OpenAI reorganises robotics around general models such as GPT-6 Astra (74.8% vs 51% in an Nvidia sim study)",
+     "url": "https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/"
+    },
+    {
+     "date": "Nov 15",
+     "text": "Related: “Humanise Yang–Mills” full Lean build (18,121 jobs): reviewed statements use only standard axioms; kernel replay not yet run",
+     "url": "https://github.com/hairer/humanise-yang-mills/pull/436"
+    },
+    {
+     "date": "Nov 15",
+     "text": "OpenAI science blog debuts: Craig says GPT-6 Astra led the proof of a candidate lattice Standard Model (Lean on Zenodo)",
+     "url": "https://cryptonews.net/news/other/33756223/"
+    },
+    {
+     "date": "Nov 15",
+     "text": "Related: Yang–Mills group lists Alpöge–Sussman submission; clarifies ownership and licensing",
+     "url": "https://github.com/yang-mills-group/YM/commit/b379615f559643d30b49fb2e05e1efb83d755fc8"
+    },
+    {
+     "date": "Nov 16",
+     "text": "The Decoder covers Craig’s Astra-led lattice Standard Model proof: “much more a beginning than an end”",
+     "url": "https://the-decoder.com/openais-gpt-6-astra-tackles-the-standard-models-toughest-math-problem-on-a-lattice/"
+    },
+    {
+     "date": "Nov 16",
+     "text": "Related: SciResearch-Eval — with flawed simulators, Astra stays calibrated (94% coverage) where most models do not",
+     "url": "https://arxiv.org/abs/2611.21541"
+    },
+    {
+     "date": "Nov 17",
+     "text": "OpenAI releases GPT-6.2 Astra; Artificial Analysis: 1st on Terminal-Bench-Science, 2nd on CritPt v2 physics",
+     "url": "https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/"
+    },
+    {
+     "date": "Nov 17",
+     "text": "Related: humanise-yang-mills merges a HumanizeYM_v2 working manuscript (PR #482)",
+     "url": "https://github.com/hairer/humanise-yang-mills/pull/482"
+    },
+    {
+     "date": "Nov 18",
+     "text": "Related: GPT-6 Astra finds 69/72 planted flaws in black-box clinical models (blinded test)",
+     "url": "https://arxiv.org/abs/2611.24877"
+    },
+    {
+     "date": "Nov 19",
+     "text": "Related: humanise-yang-mills merges a HumanizeYM v3 monograph draft (PR #483)",
+     "url": "https://github.com/hairer/humanise-yang-mills/pull/483"
+    },
+    {
+     "date": "Nov 20",
+     "text": "Related: humanise-yang-mills designates its v3 manuscript as authoritative",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 20",
+     "text": "Related: humanise-yang-mills PR #489 delimits proofs in the v3 manuscript",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 21",
+     "text": "Related: humanise-yang-mills merges PRs #491–492 (Lie-algebra notation, plaquette curvature)",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 22",
+     "text": "Related: humanise-yang-mills merges PRs #494–495 (reflection positivity, reflected Wick pairing)",
+     "url": "https://github.com/hairer/humanise-yang-mills"
+    },
+    {
+     "date": "Nov 23",
+     "text": "Related: Astra-generated designs bring RSA-2048 factoring below 1 billion Toffolis (arXiv 2611.31158)",
+     "url": "https://arxiv.org/abs/2611.31158"
+    },
+    {
+     "date": "Nov 24",
+     "text": "Related: Khanna, Putterman and Song say 6.2 Astra generated the main ideas of linear-time deterministic MST",
+     "url": "https://scottaaronson.blog/?p=10362"
+    },
+    {
+     "date": "Nov 24",
+     "text": "Related: amateurs using Astra and Codex flag exoplanet candidates; a SETI astronomer confirms two signals",
+     "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+    },
+    {
+     "date": "Nov 25",
+     "text": "Related: Yang–Mills group’s November assessment of OpenAI’s second submission — perturbative matching, no mass gap",
+     "url": "https://github.com/yang-mills-group/YM"
+    },
+    {
+     "date": "Nov 26",
+     "text": "Related: Chandrasekaran’s quantum-gravity proposal, developed with about 400 million GPT-6 Astra tokens",
+     "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/"
+    },
+    {
+     "date": "Nov 27",
+     "text": "Related: Chandrasekaran’s Astra-assisted paper on arXiv (2611.34924); Oppenheim says AI flagged 12+ issues, Woit calls it a “publicity stunt”",
+     "url": "https://www.therundown.ai/news/gpt-6-astra-quantum-gravity-paper"
+    },
+    {
+     "date": "Nov 29",
+     "text": "Related: GPT-6.2 Astra designs a TESS exoplanet search; 49 candidates from ~19 million stars (The Decoder)",
+     "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    }
+   ],
+   "image": {
+    "url": "https://www.rdworldonline.com/wp-content/uploads/2026/10/jack-clark-imf-770x500-1.jpg",
+    "credit": "R&D WORLD"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "China Mobile trains an open-weight model on 8,192 Huawei chips, with no Western hardware",
+   "outlet": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"
+  },
+  {
+   "title": "A chatbot that answers questions it cannot read: Bel-0 puts fully homomorphic encryption on an LLM",
+   "outlet": "Wired",
+   "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+  },
+  {
+   "title": "Same monitor, same tasks: change how the attacks are made and the miss rate goes from 0.2% to 23%",
+   "outlet": "UK AI Security Institute",
+   "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+  },
+  {
+   "title": "Same monitor, same tasks: change how the attacks are made and the miss rate goes from 0.2% to 23%",
+   "outlet": "The Decoder",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  },
+  {
+   "title": "Can an LLM spot a backdoor just by reading a summary of the weight change? Often, but not better than a script",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35561"
+  },
+  {
+   "title": "Twenty-one cryptographers set up a review group for encryption breaks, with a statement marked “forthcoming”",
+   "outlet": "CyberScoop",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+  },
+  {
+   "title": "Twenty-one cryptographers set up a review group for encryption breaks, with a statement marked “forthcoming”",
+   "outlet": "The Decoder",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+  },
+  {
+   "title": "Twenty-one cryptographers set up a review group for encryption breaks, with a statement marked “forthcoming”",
+   "outlet": "Semafor",
+   "url": "https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears"
+  },
+  {
+   "title": "Android banking malware sends victims’ text messages to an LLM to decide who is rich enough to rob",
+   "outlet": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+  },
+  {
+   "title": "A probe that reads a model’s activations catches 93% of harmful cyber chunks, against 73% for a text monitor",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.37857"
+  },
+  {
+   "title": "An “AI Freeze” modelled on the 1980s Nuclear Freeze: Irreplaceable launches a seven-figure campaign",
+   "outlet": "Semafor",
+   "url": "https://www.semafor.com/article/11/30/2026/anti-ai-group-launches-new-campaign"
+  },
+  {
+   "title": "“Race, pause, then gamble on a pivotal act”: a long critique of what it calls Anthropic’s real strategy",
+   "outlet": "LessWrong",
+   "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+  },
+  {
+   "title": "Huang faces Congress twice this week: closed doors on Tuesday, a public Senate hearing on Thursday",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+  },
+  {
+   "title": "Huang faces Congress twice this week: closed doors on Tuesday, a public Senate hearing on Thursday",
+   "outlet": "Semafor",
+   "url": "https://www.semafor.com/article/11/30/2026/congress-readies-for-huang-interrogation"
+  },
+  {
+   "title": "Huang faces Congress twice this week: closed doors on Tuesday, a public Senate hearing on Thursday",
+   "outlet": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215"
+  },
+  {
+   "title": "Queensland pauses the 1.44 GW campus that would host Anthropic’s first Australian site",
+   "outlet": "TNW",
+   "url": "https://thenextweb.com/news/queensland-pauses-anthropic-data-centre"
+  },
+  {
+   "title": "Musk says Google wants to rent more compute from SpaceX, on top of $920 million a month",
+   "outlet": "TNW",
+   "url": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex"
+  },
+  {
+   "title": "Bench the Weights: agents must find bugs hidden in a network’s weights, and GPT-6.2 Astra recovers 80%",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.37936"
+  },
+  {
+   "title": "Bench the Weights: agents must find bugs hidden in a network’s weights, and GPT-6.2 Astra recovers 80%",
+   "outlet": "arXiv (OpenWSP)",
+   "url": "https://arxiv.org/abs/2611.36676"
+  },
+  {
+   "title": "DeltaScience: on 65 real R&D problems, the best agent passes 61% of the time, and the harness matters more than the model",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35868"
+  },
+  {
+   "title": "Choosing what to research: in a quant-finance benchmark, Opus 5.5 keeps picking low-yield ideas",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.37610"
+  },
+  {
+   "title": "An AI agent finds a new integral for π and the irrationality-measure record falls from 7.10 to 6.04",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.37544"
+  },
+  {
+   "title": "Two new combinatorics results, two papers crediting GPT-6 Astra for the key step",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.37436"
+  },
+  {
+   "title": "Two new combinatorics results, two papers crediting GPT-6 Astra for the key step",
+   "outlet": "arXiv (Beker)",
+   "url": "https://arxiv.org/abs/2611.36835"
+  },
+  {
+   "title": "Two new combinatorics results, two papers crediting GPT-6 Astra for the key step",
+   "outlet": "arXiv (Shah)",
+   "url": "https://arxiv.org/abs/2611.37903"
+  },
+  {
+   "title": "Two amateurs, OpenAI’s tools and old NASA data: candidate exoplanets that a SETI astronomer confirmed independently",
+   "outlet": "The Decoder",
+   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+  },
+  {
+   "title": "Two years later, the same handwritten thermodynamics exam: AI scoring now agrees much better with human graders",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35894"
+  },
+  {
+   "title": "CytoCoScientist: an autonomous biology agent that withdrew one of its own claims",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.37495"
+  },
+  {
+   "title": "“Absolutely unacceptable”: what happens when AI finds science that scientists cannot understand",
+   "outlet": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+  }
+ ]
+}
