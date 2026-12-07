@@ -1,0 +1,84 @@
+{"stories": [
+  {
+    "id": "minimax-m4-ascend",
+    "featured": true,
+    "brief": "MiniMax says M4 on Huawei’s Ascend 950DT matches Nvidia GB300 throughput per chip",
+    "kicker": "Huawei",
+    "suptitle": "Chinese silicon",
+    "title": "MiniMax says its 2.74-trillion-parameter M4 runs as fast per chip on Huawei’s Ascend as rivals do on Nvidia’s GB300",
+    "standfirst": "With half the memory and a fraction of the compute, the 950DT reportedly hits 1,589 tokens per second per chip, helped by a much smaller cache pushed onto SSDs. The numbers are unverified.",
+    "body": [
+      "Chinese lab MiniMax says its new M4 model reaches 1,589 tokens per second per chip at 100 tokens per second per user on Huawei’s Ascend 950DT accelerator, matching rivals on Nvidia’s GB300 and beating all GB200 baselines, Tom’s Hardware reports. The 950DT has about half the high-bandwidth memory capacity and bandwidth of a GB300 and about 13% of its FP4 peak compute.",
+      "The trick is largely memory. M4 is a mixture-of-experts model with 2.74 trillion parameters but only 66 billion active per token and a million-token context. It stores a quarter as much key-value cache per token as its predecessor and offloads “the vast majority” of it to SSDs, keeping only the hottest blocks in HBM, which is scarce in China.",
+      "At 100 tokens per second per user, M4’s 1,589 almost exactly matches DeepSeek V4-Pro’s 1,626 on GB300 and is about three times Kimi K3.1 Pro’s 517. But its throughput falls steeply at higher per-user speeds, to about a tenth at 150 tokens per second, by Tom’s Hardware’s reading of MiniMax’s chart.",
+      "The comparison is shaky: the Ascend figures come from MiniMax with no test setup described, while the GB300 numbers come from SemiAnalysis’s public InferenceX benchmark, and chip counts are missing. MiniMax calls M4 open-weight and hopes to release the weights in the coming weeks, after which independent tests can begin."
+    ],
+    "why": "If confirmed, it would show Chinese labs designing models around domestic chips’ weaknesses closely enough to neutralise much of the export-control gap at inference time.",
+    "facts": [
+      "Ascend 950DT: up to 144 GB HBM, 4 TB/s, 2 PFLOPS FP4",
+      "GB300: 288 GB HBM3E, 8 TB/s, 15 PFLOPS dense FP4",
+      "M4 API price: $0.80/M input, $3.10/M output tokens"
+    ],
+    "source": {"name": "Tom’s Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits", "date": "December 7, 2026"}
+  },
+  {
+    "id": "blanche-nvidia-no-crimes",
+    "brief": "US attorney general: “no evidence” Nvidia broke criminal law after Huang’s hearings",
+    "kicker": "Washington",
+    "suptitle": "Nvidia",
+    "title": "After a bruising week in Congress, the attorney general says he sees no evidence Nvidia broke the law",
+    "standfirst": "Todd Blanche called Nvidia “a good corporate citizen” on the Sunday shows, while saying the Justice Department is investigating how servers reach China.",
+    "body": [
+      "US Attorney General Todd Blanche used Sunday news shows to say he has seen no evidence that Nvidia committed any crimes. “We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” he said on Meet the Press.",
+      "His comments followed Jensen Huang’s appearances before House and Senate committees, where House chairmen accused him of “willful blindness to his role in our national security” and Senator Elizabeth Warren suggested he lied to Congress and should be prosecuted.",
+      "Blanche, previously a defence lawyer for Huang’s ally Donald Trump, said he based his view on “watching the hearing”. He added that the Justice Department is running multiple investigations into “How are these companies getting these servers to China?”, saying that to do so “they have to lie to Nvidia.” Asked about Megaspeed executive Alice Huang, with whom Jensen Huang has admitted an affair, he said on Face the Nation: “I don’t even know that she is a spy, right?”",
+      "Separately, a Finnish public-broadcaster investigation reported by Tom’s Hardware found at least $108 million of Nvidia parts reached Russia through some 300 intermediary companies despite sanctions, with Jetson modules recovered from drones and missiles in Ukraine. It does not accuse Nvidia itself of sanctions-busting."
+    ],
+    "why": "The administration is signalling that Nvidia faces scrutiny, not prosecution, even as evidence of chips leaking to China and Russia keeps piling up.",
+    "facts": [
+      "Blanche spoke on Meet the Press and Face the Nation",
+      "Yle investigation: ≥$108M of Nvidia parts to Russia via ≥300 firms",
+      "Ukrainian intelligence found at least nine Nvidia components in Russian weapons"
+    ],
+    "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/", "date": "December 6, 2026"},
+    "extra_sources": [{"name": "Tom’s Hardware", "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"}]
+  },
+  {
+    "id": "uk-amc-chips",
+    "kicker": "United Kingdom",
+    "suptitle": "Sovereign compute",
+    "title": "Britain will buy £146.8m of home-grown AI chips before they are ready, for its Edinburgh supercomputer",
+    "standfirst": "An “Advanced Market Commitment” with Fractile, Lumai and Olix guarantees early orders to help the start-ups get out of the lab.",
+    "body": [
+      "The UK government plans to buy £146.8 million ($191 million) worth of chips from three British companies, Fractile, Lumai and Olix, for its forthcoming £750 million AI supercomputer in Edinburgh, DCD reports.",
+      "The contracts form an Advanced Market Commitment, a first-of-its-kind arrangement in which the state commits to buying hardware early to give the firms “support and confidence” to deploy outside the lab. Of the three, only Oxford spinout Lumai has begun early deployments, with its first-generation Iris Nova optical server.",
+      "The government already invested in Fractile and Olix through its Sovereign AI venture fund. Olix raised $312 million in August at a $3.3 billion valuation; Fractile was valued at $7 billion last month after a $720 million round.",
+      "“We are backing three brilliant AI chip innovators, using the power of the state to buy their hardware early,” said AI minister Kanishka Narayan."
+    ],
+    "why": "Guaranteed government demand is a classic industrial-policy tool; applied to AI inference chips, it is Britain’s bid for a sliver of compute independence.",
+    "facts": [
+      "£146.8m in chip orders; £750m Edinburgh supercomputer",
+      "Fractile valued at $7bn; Olix at $3.3bn",
+      "Lumai’s Iris Nova is an optical server"
+    ],
+    "source": {"name": "DCD", "url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/", "date": "December 2026"}
+  },
+  {
+    "id": "neocloud-forecast-cut",
+    "kicker": "Bloomberg Intelligence",
+    "suptitle": "Data centres",
+    "title": "Neocloud spending forecast cut by 40% as financing and permits get harder",
+    "standfirst": "Bloomberg Intelligence now expects $754.8 billion of neocloud capex from 2027 to 2030, down from $1.27 trillion.",
+    "body": [
+      "Bloomberg Intelligence has cut its forecast for neocloud spending from 2027 to 2030 to $754.8 billion, from $1.27 trillion, a drop of roughly 40%, DCD reports. Neoclouds are GPU-focused cloud providers such as CoreWeave, Nebius, Nscale and Iren.",
+      "The firm blamed difficulties in financing, permitting and building data centres. Opposition has grown in the US, where anti-data-centre candidates won seats in the midterms and moratoriums are under consideration; even Virginia has begun blocking new facilities.",
+      "Neoclouds largely spend far more than they earn and rely on asset-backed debt. Nebius beat revenue estimates in the third quarter with $980.8 million but raised this year’s spending to $27 billion and projects $40 billion for 2027. Their main customers, hyperscalers and labs such as Anthropic and OpenAI, are reportedly getting more selective."
+    ],
+    "why": "If capacity arrives slower than planned, the compute constraint, not just policy, may end up pacing frontier AI.",
+    "facts": [
+      "2027–2030 forecast: $754.8bn (was $1.27tn)",
+      "Nebius 2027 capex projection: $40bn"
+    ],
+    "source": {"name": "DCD", "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/", "date": "December 2026"}
+  }
+]}

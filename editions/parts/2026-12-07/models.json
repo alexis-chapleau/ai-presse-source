@@ -1,0 +1,66 @@
+{"stories": [
+  {
+    "id": "dr-tulu-2",
+    "featured": true,
+    "brief": "Ai2’s 4B DR Tulu 2 beats far larger open research agents, trained on a $17.52 simulated web",
+    "kicker": "Ai2",
+    "suptitle": "Open research agent",
+    "title": "A 4-billion-parameter research agent, trained on a fake web that cost $17.52, beats much larger open rivals",
+    "standfirst": "Ai2 released DR Tulu 2 under Apache 2.0. Trained in a simulated search environment instead of the live web, it beat every open research agent Ai2 compared it with on nine of ten tests.",
+    "body": [
+      "The Allen Institute for AI (Ai2) has released DR Tulu 2, a 4-billion-parameter deep-research agent, on Hugging Face under the Apache 2.0 licence, together with its code, training environments and technical report.",
+      "Training research agents usually means millions of live web searches: about 10 million per run, which cost roughly $5,000 in search-API fees for the original DR Tulu. For the successor, Ai2 built a simulated search environment on its own machines with a new tool, DR-Anything, which writes practice questions and scoring rubrics from a document collection and adds realistic distractor pages. Building it cost $17.52; the same 9 million queries through a commercial API would have cost about $4,548.",
+      "The simulation also helped. Agents trained in it averaged 38.2 points across three benchmarks on the real web, against 35.4 for agents trained live, partly because simulated searches took 0.8 seconds instead of 186, allowing up to 150 search and reading steps per task. A simple BM25 keyword engine produced more persistent searchers than a smarter semantic one.",
+      "On nine of ten research tests, DR Tulu 2 beat every other open agent Ai2 compared, including Alibaba’s 30-billion-parameter Tongyi DeepResearch; Qwen3.5-397B, nearly 100 times larger, scored just 0.9 points higher on average. Search carries almost everything: 48.8 points with it, 7.9 without. OpenAI’s GPT-6.1 Sol, by comparison, scored 37.3 without search and 65.7 with it."
+    ],
+    "why": "Cheap, local training environments put specialised research agents within reach of labs and companies without big API budgets, and they can be built from an organisation’s own documents.",
+    "facts": [
+      "4B parameters, Apache 2.0, runs on a 24 GB GPU",
+      "Environment cost $17.52 vs ~$4,548 in API fees",
+      "100 practice questions per specialty (finance, science) were enough"
+    ],
+    "source": {"name": "The Decoder", "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web", "date": "December 6, 2026"}
+  },
+  {
+    "id": "cohere-transcribe-2",
+    "kicker": "Cohere",
+    "suptitle": "Open speech model",
+    "title": "Cohere’s Transcribe 2 tops the open speech leaderboard, and a 450M Nano version runs on your laptop",
+    "standfirst": "The Canadian company updated its 2-billion-parameter open transcription model and added a small version for consumer devices.",
+    "body": [
+      "Cohere on Monday launched Transcribe 2, a new version of its open-source speech-recognition model, along with a Nano variant of 450 million parameters that can run on consumer devices.",
+      "Transcribe 2 is still a 2-billion-parameter model but has a lower word error rate than its March predecessor, according to Cohere. It adds word-level timestamps, automatic language detection, and both verbatim and “clean” output modes, the latter aimed at dictation apps such as Superwhisper, Handy and TypeWhisper that let users bring their own models.",
+      "Cohere says it is the highest-ranked open model on Hugging Face’s OpenASR leaderboard and that it beats closed models such as ElevenLabs Scribe v3. It was also trained to cope with background noise, far-field speech and echo.",
+      "Competition among open speech models is growing: Nvidia released Nemotron Transcribe 3.5 with 40 languages in October, and Google added Gemma on-device models to its AI Edge Gallery app in November."
+    ],
+    "why": "Open speech models good enough to replace paid APIs give developers more control over cost and over where users’ audio goes.",
+    "facts": [
+      "Transcribe 2: 2B parameters; Nano: 450M",
+      "First Cohere transcription model: March 2026, 14 languages",
+      "Claims top open spot on the OpenASR leaderboard (company claim)"
+    ],
+    "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/", "date": "December 7, 2026"}
+  },
+  {
+    "id": "apple-agent-store",
+    "brief": "Apple has discussed an App Store for AI agents, Bloomberg’s Gurman reports",
+    "kicker": "Apple",
+    "suptitle": "Report",
+    "title": "Apple weighs an App Store for AI agents, keeping the app grid at the centre of the iPhone",
+    "standfirst": "Downloading an app could also install its agent, Bloomberg’s Mark Gurman reports, a plan that would protect a store worth more than $20 billion a year.",
+    "body": [
+      "Apple has discussed building an App Store for AI agents, Mark Gurman reported in his Power On newsletter for Bloomberg on Sunday. In one scenario, downloading an iPhone app would also install its AI agent, much as some apps already add an iMessage extension. Gurman did not say how far the talks have gone, and Apple has not commented.",
+      "The approach would let Apple move into agents while keeping its App Store business, which brings in more than $20 billion a year, according to Gurman. Apple earns roughly as much again from its Google search deal, money that could suffer if users look things up with AI instead of Safari.",
+      "Gurman called it a “legacy approach to software”, arguing that agent plug-ins will soon be good enough to replace many touch-based apps. Software chief Craig Federighi has pushed back internally on fundamentally rebuilding iOS, he reported, while chief executive John Ternus had pressed for faster AI work.",
+      "Rivals are already building agent platforms on Apple’s devices: OpenAI plans a device next year built around its Dots agents, and Meta built its Muse Charm around Muse. Apple has opened Siri AI to all developers in preview, letting apps expose their own actions."
+    ],
+    "why": "How Apple packages agents on 1.5 billion iPhones will decide whether agents arrive as a new platform or as add-ons to the old one, and who collects the fees.",
+    "facts": [
+      "App Store revenue: more than $20bn a year (Gurman)",
+      "More than 1.5 billion iPhones in use",
+      "Report not independently verified; Apple has not commented"
+    ],
+    "source": {"name": "The Next Web (citing Bloomberg)", "url": "https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg", "date": "December 7, 2026"},
+    "extra_sources": [{"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"}]
+  }
+]}

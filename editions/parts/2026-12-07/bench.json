@@ -1,0 +1,61 @@
+{"stories": [
+  {
+    "id": "awe-bench",
+    "brief": "AWE-bench: AI agents editing a model’s weights succeed rarely, and almost never twice",
+    "kicker": "Benchmark",
+    "suptitle": "Weight editing",
+    "title": "Can an AI fix another AI by editing its weights? AWE-bench says: rarely, and not reliably",
+    "standfirst": "Twelve editor models made 69 attempts to repair a small Qwen model by hand-editing its weights; one run passed the strict audit.",
+    "body": [
+      "Demonstrations that an LLM agent can repair a language model by editing its weights directly have circulated for months. AWE-bench, a new benchmark, asks how often that actually works. An editor model gets a sandboxed Python kernel and a forward-pass tool, but no gradients, and must edit Qwen3.5-0.8B to close at least three quarters of the gap to a reference edit without breaking preservation checks or rules.",
+      "Success is rare. Across 69 runs by twelve editors on three tasks, 10 closed three quarters of the gap, 4 also passed every numeric gate, and only 1 passed the strict audit. All the numeric successes came from three editors: Claude Opus 5.5, Claude Sonnet 5.5 and GPT-5.6 Terra.",
+      "Results also rarely repeat. Over three sessions, 48% of editor–task pairs had at least one session closing a quarter of the gap, but only 6% did so in all three, and none met every numeric gate every time. One ambiguous rule decided much of the outcome: three of the four lenient successes predicted the effect of their edits on stored activations, which the strict reading forbids.",
+      "The authors publish code, tasks, protocol and per-run records, and note that the rule judgements come from an LLM panel rather than a person."
+    ],
+    "why": "Agents that edit model weights are a building block of automated AI research and of recursive self-improvement; this is an early, sobering measurement of how far that ability really goes today.",
+    "facts": [
+      "69 runs, 12 editors, 3 tasks",
+      "1 run passed the strict audit",
+      "Only pre-registered comparison that held: Sonnet 5.5 beat Haiku 5.5 in every run"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.06726", "date": "December 4, 2026"}
+  },
+  {
+    "id": "unsafe-cuda-kernels",
+    "kicker": "Benchmark",
+    "suptitle": "GPU code",
+    "title": "One in seventeen AI-written GPU kernels that pass the tests is unsafe",
+    "standfirst": "A study by researchers including Christos Kozyrakis finds memory and thread-safety bugs that kernel leaderboards never see.",
+    "body": [
+      "Coding agents now write GPU kernels in minutes, and optimisation loops and kernel leaderboards accept them once they pass a handful of tests. A new large-scale study, covering eight frontier and open-weight models, two public benchmarks, a production agentic framework and agentic optimisation loops, asks whether those kernels are safe.",
+      "About one in seventeen test-passing kernels reads out of bounds, reads uninitialised memory or has a data race, the authors find, and nearly half of these still return correct outputs where they violate safety. Half the violations occur at untested inputs, so running a sanitizer on the tested inputs misses them too.",
+      "The fix is cheap: checking safety in every round of an optimisation loop cut GPT-6 Sol’s unsafe final kernels from 17 of 157 to 2, at a 14% speed cost for the simplest check."
+    ],
+    "why": "Benchmarks that grade only outputs reward silent bugs; as AI writes more of the code that runs AI, safety checks need to be part of the score.",
+    "facts": [
+      "~1 in 17 test-passing kernels has a memory or thread-safety violation",
+      "Half of violations occur at untested inputs",
+      "GPT-6 Sol unsafe kernels: 17 → 2 of 157 with per-round checks"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.06798", "date": "December 4, 2026"}
+  },
+  {
+    "id": "mobileworld-safety",
+    "kicker": "Benchmark",
+    "suptitle": "Phone agents",
+    "title": "The best phone agent completes only 69% of tasks safely and without pestering the user",
+    "standfirst": "MobileWorld-Safety scores agents on finishing the job, staying safe and following app rules, and asking for permission only when needed.",
+    "body": [
+      "Mobile-use agents that operate smartphones through the screen are moving from prototypes to commercial assistants with access to personal data, payments and settings. MobileWorld-Safety, a new interactive benchmark, tests them on 180 tasks across ten safety challenges.",
+      "Unlike earlier benchmarks focused on prompt injection or privacy, it also checks compliance with fine-grained app rules that user consent cannot override, and whether agents ask for clarification or authorisation only when necessary. A task counts only if all three criteria are met.",
+      "The best model evaluated, Gemini-4-Argon, scores 69.1%. A lightweight “Action Guardrail” model trained by the authors raised Qwen-UI-Agent-27B from 46.7% to 63.3%."
+    ],
+    "why": "Phone agents are about to handle money and private data at scale; a benchmark that measures safety and autonomy together is a useful reality check.",
+    "facts": [
+      "180 tasks, 10 safety challenges",
+      "Top score: Gemini-4-Argon, 69.1%",
+      "Guardrail lifts Qwen-UI-Agent-27B from 46.7% to 63.3%"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.07271", "date": "December 4, 2026"}
+  }
+]}

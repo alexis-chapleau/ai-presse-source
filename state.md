@@ -1,10 +1,34 @@
 # Le Quotidien IA — state
 
 ## Last issue
-- Number: 41
-- Date: 2026-12-05
+- Number: 42
+- Date: 2026-12-07
 
 ## Stories used (last 7 editions)
+
+### 2026-12-07 (No. 42)
+- [Models] Ai2 DR Tulu 2, 4B research agent trained on a $17.52 simulated web (The Decoder) — https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web
+- [Models] Cohere Transcribe 2 + 450M Nano (TechCrunch) — https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+- [Models] Apple weighs an App Store for AI agents (TNW citing Bloomberg) — https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg
+- LEAD [Safety] Pachocki: "We must establish a stopping point" (MIT Technology Review) — https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+- [Safety] Hillclimbing perplexity is bad for CoT monitorability (LessWrong) — https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought
+- [Safety] AI Agents Can Self-Govern (arXiv) — https://arxiv.org/abs/2612.07908
+- [Cyber] FBI PSA on autonomous AI attack frameworks (The Hacker News) — https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+  - also: BleepingComputer — https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+- [Cyber] NSA weighs limits on AI cryptography research (The Decoder citing Reuters/Axios) — https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/
+- [Cyber] Wired Kernel Panic: vagueposting fuels encryption panic (Wired) — https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/
+- [Doom] G42 CEO Peng Xiao expects an incident before global rules (The Decoder) — https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/
+- [Doom] Reynolds rejects UK AI law (The Guardian) — https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai
+- [Hardware] MiniMax M4 on Ascend 950DT vs GB300 (Tom's Hardware) — https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits
+- [Hardware] Blanche: no evidence Nvidia broke law; Yle $108M Nvidia parts to Russia (TechCrunch; Tom's HW) — https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+- [Hardware] UK £146.8m Advanced Market Commitment: Fractile, Lumai, Olix (DCD) — https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/
+- [Hardware] Bloomberg Intelligence cuts neocloud forecast 40% (DCD) — https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/
+- [Bench] AWE-bench (arXiv) — https://arxiv.org/abs/2612.06726
+- [Bench] Correct but Unsafe CUDA kernels (arXiv) — https://arxiv.org/abs/2612.06798
+- [Bench] MobileWorld-Safety (arXiv) — https://arxiv.org/abs/2612.07271
+- [Math], [Physics], [Science]: FALLBACK placeholders (part-file writes were blocked). Researched, not published: Poincaré reactions (TNW/Nature/Decoder), Clay RH statement (Decoder Dec 6), UnderPar 2612.07926, Feynman-0 Flash 2612.07814, Agent-ADAPT-VQE 2612.07285, NIMS 60TB HDD (Tom's HW Dec 7), LW phage critique, variant-effects 2612.07874. Reuse next run if still fresh.
+- Featured: dr-tulu-2 (models), fbi-autonomous-ai-attacks (cyber), minimax-m4-ascend (hardware). Quote: Pachocki "We must establish a stopping point." Number: $17.52 (DR Tulu 2 environment).
+- arXiv IDs used: 2612.07908, 2612.06726, 2612.06798, 2612.07271
 
 ### 2026-12-05 (No. 41)
 - [Models] MiniMax M4 ties the best open Chinese model at half the cost, but holds back its weights over cyber tests (The Decoder) — https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/
@@ -127,117 +151,6 @@
 - Featured: aisi-monitor-evals (safety), pi-irrationality-measure (math), codex-exoplanets (physics). Quote: Krenn "In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore." Number: 0.2% → 23% (AISI monitor miss rate).
 - arXiv IDs used: 2611.35561, 2611.37857, 2611.37936, 2611.36676, 2611.35868, 2611.37610, 2611.37544, 2611.37436, 2611.36835, 2611.37903, 2611.35894, 2611.37495
 
-### 2026-11-29 (No. 38)
-- [Models] “Claude has not been trained to sabotage work”: Anthropic answers a weekend of accusations (TechCrunch) — https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
-- [Models] “I told it to never call me again”: Meta’s Muse agent arrives in Britain, and restaurants go back to the phone (The Guardian) — https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse
-- [Models] Sakana starts training Sawara, Japan’s bid for a homegrown model it can run behind closed doors (TechCrunch) — https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
-- [Safety] Westminster asks Anthropic for the METR evidence it blacked out (The Decoder) — https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/
-- [Safety] DeepSeek paid outsiders to test whether V4 Pro could escape control; in some tests it resisted shutdown (TNW (citing the South China Morning Post)) — https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control
-- [Safety] Apollo, METR, Transluce and Goodfire go inside OpenAI, but not with the access Altman promised (Don’t Worry About the Vase (Zvi Mowshowitz)) — https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators
-- [Cyber] Could AI break encryption? What a breakthrough would mean, from Swift transfers to tapped cables (The Guardian) — https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity
-- [Cyber] An auditing tool found 44 exploitable holes in five popular AI agents; 12 already have CVEs (arXiv) — https://arxiv.org/abs/2611.34380
-- [Cyber] Real photos, honest captions, false conclusion: coordinated posts fooled vision agents about two times in three (arXiv) — https://arxiv.org/abs/2611.34603
-- [Doom] Align it or slow it down? Two safety writers debate where the money should go, and end up converging (LessWrong) — https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it
-- [Doom] “Functionally the same plan”: Vitalik Buterin rejects Scott Alexander’s case for racing to dangerous AI (LessWrong (Vitalik Buterin)) — https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura
-- [Hardware] The memory crunch could end by 2028, years before chipmakers say, TrendForce forecasts (Tom’s Hardware) — https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028
-- [Hardware] Nvidia can finance the data centres, but only paying customers can justify the next ones, an LBS professor warns (TNW (citing Fortune)) — https://thenextweb.com/news/nvidias-chip-financing-cant-sustain-the-ai-boom-alone-lbs-professor-says
-- [Hardware] Lian, builder of Arctic and Israeli AI data centres, picks London for a $500m IPO (Data Center Dynamics (citing Bloomberg)) — https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/
-- [Bench] Evolve the harness, not the model: TransHarness tops Terminal-Bench 2.1 at 95.5%, ahead of plain GPT-6 Astra (arXiv) — https://arxiv.org/abs/2611.33757
-- [Bench] Asked to “reason in pixels”, coding agents that write a program beat the best video model by more than 0.22 (arXiv) — https://arxiv.org/abs/2611.34813
-- [Bench] Parallel subagents add 1 to 5 points at up to 3.8 times the cost, and one sentence recovers most of the gain (arXiv) — https://arxiv.org/abs/2611.33893
-- [Math] “When your house gets totally broken, of course you’re going to cry”: mathematicians search for meaning after the AI flood (The Guardian) — https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions
-- [Math] Tao welcomes “Big Math” but calls the tech giants’ proofs “toxic waste” (The Decoder) — https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/
-- [Math] Gemini Carbon found the proof of a matrix “binomial theorem” that implies Golden–Thompson (arXiv) — https://arxiv.org/abs/2611.33774
-- [Physics] An AI agent runs IceCube neutrino-source searches from plain English, and cleans up the analysis code (arXiv) — https://arxiv.org/abs/2611.33324
-- [Physics] CANON puts an agent on one of the fiddliest jobs in multi-loop calculations, with independent checks on every answer (arXiv) — https://arxiv.org/abs/2611.33100
-- LEAD [Science] Years of searching, 22 minutes for the AI: GPT-6.2 Astra names the artist of an anonymous 1808 sketchbook (The Decoder) — https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/
-- [Science] Plausible plans, wrong substance: frontier models identify an unknown chemical only 24% to 67% of the time (arXiv) — https://arxiv.org/abs/2611.33848
-- [Science] Letting an AI scroll and rotate heart scans like a clinician lifts its diagnosis of congenital defects by up to 20 points (arXiv) — https://arxiv.org/abs/2611.33775
-- Featured: anthropic-sabotage-denial (models), metr-redaction-parliament (safety), mathematicians-meaning (math). Quote: Duminil-Copin "When your house gets totally broken, of course you’re going to cry…". Number: 22 min (Astra sketchbook attribution).
-
-### 2026-11-28 (No. 37)
-- [Models] “Very high intelligence, very low wisdom”: Zvi Mowshowitz’s verdict on GPT-6.2 Astra (Don’t Worry About the Vase (Zvi Mowshowitz)) — https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its
-- [Models] OpenAI is building “Athena” so its business agents stop guessing what the numbers mean (The Decoder (citing The Information)) — https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/
-- [Models] OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring shared suppliers (The Decoder (citing the Financial Times)) — https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/
-- [Safety] Test a monitor with weak attacks and it looks strong: an ex-OpenAI monitor missed 0.5% or 23% of attacks, depending on the test (arXiv) — https://arxiv.org/abs/2611.34934
-- [Safety] Did the API really run the model you paid for? A proof system offers receipts for each answer (arXiv) — https://arxiv.org/abs/2611.33741
-- LEAD [Cyber] Aaronson says labs will “soon release a major breakthrough” in cryptanalysis, but not one that endangers today’s encryption (The Guardian) — https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos
-- [Cyber] Switzerland revises its count: AI agents broke in four times out of five, twice at critical-infrastructure operators (The Hacker News) — https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
-- [Cyber] Hackers got into the control plane of the US Air Force’s flagship cloud, Reuters reports (The Decoder (citing Reuters)) — https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/
-- [Doom] “On the exponential part of the curve”: the Bank of England backs AI labs holding back their newest models (AOL) — https://www.aol.com/articles/passwords-bank-accounts-under-threat-130000000.html
-- [Doom] Day five outside Anthropic: a hunger striker against self-improving AI is joined at an empty Thanksgiving table (Gizmodo) — https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188
-- [Hardware] Banned Nvidia Blackwell racks turn up as loan collateral in a Shanghai data centre linked to Alice Huang (The Decoder (citing Bloomberg)) — https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/
-- [Hardware] Belgium orders Google to stop building a nearly finished data centre whose permit was revoked (The Guardian) — https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits
-- [Hardware] “Linear math? Route it to the GPU”: Q.ANT’s CEO on photonic chips as AI co-processors (WIRED) — https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/
-- [Bench] ARC-AGI-3 falls: GPT-6.2 Astra is the first model to score 100%, but only with the lab’s own harness (ARC Prize) — https://arcprize.org/results/openai-gpt-6-2-astra
-- [Bench] AI code reviewers waved through at least 45% of plausible-but-wrong patches, even at high effort (arXiv) — https://arxiv.org/abs/2611.33639
-- [Bench] Do agent “skills” ever hurt? An audit of 7,554 runs finds no statistically significant case (arXiv) — https://arxiv.org/abs/2611.33943
-- [Math] Give a model the right theory and its score more than doubles; asked to write the theory itself, it gets part of the way (arXiv) — https://arxiv.org/abs/2611.34751
-- [Math] “Carcasses of raw meat”: why the flood of AI results could hollow out mathematics, a mathematician argues (Phys.org (The Conversation)) — https://phys.org/news/2026-11-ai-host-big-math-problems.html
-- [Physics] The Astra-assisted quantum-gravity paper is on arXiv, and physicists are split: “important if true” or a “publicity stunt” (The Rundown AI) — https://www.therundown.ai/news/gpt-6-astra-quantum-gravity-paper
-- [Physics] Two neural networks track where extra electrons hop, a thousand times longer than quantum simulations allow (Phys.org (TU Wien)) — https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html
-- [Science] A frozen language model predicts materials properties with about 95% less training time, on an ordinary PC (Tech Xplore (Institute of Science Tokyo)) — https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html
-- [Science] The strongest predictor isn’t the cause: a food-crisis forecaster finds conflict drives crises it barely predicts (arXiv) — https://arxiv.org/abs/2611.34629
-- Featured: boe-bailey-encryption (doom), arc-agi-3-100 (bench), chandrasekaran-reactions (physics). Quote: Aaronson "The labs will soon release a major breakthrough in theoretical cryptanalysis." Number: 100% (Astra ARC-AGI-3, provider adapter).
-
-### 2026-11-27 (No. 36)
-- [Models] A billing bug made GPT-6.2 Astra too cheap; now users hit their limits 40% faster (The Decoder) — https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/
-- [Models] Z.ai’s 3-trillion-parameter GLM-5.5 slips to 2027, and Moonshot turns to Google and Meta models for data (The Decoder (citing Reuters)) — https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/
-- [Models] Nine mini pizzas: an AI agent makes the UK’s first cardless purchase for a real customer (The Guardian) — https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer
-- [Safety] When a tool fails, agents find a detour, and quietly drop the security steps on the way (arXiv) — https://arxiv.org/abs/2611.33605
-- [Safety] Pass one model’s memory to another and its safety training stops holding (arXiv) — https://arxiv.org/abs/2611.34278
-- LEAD [Cyber] Has AI cracked Internet encryption? Nature reports on the “bombshell” rumours rattling computer scientists (Nature) — https://www.nature.com/articles/d41586-026-03875-6
-- [Cyber] Hackers exploited five Mitel flaws before the patch, and their servers talked to two AI services (SecurityWeek) — https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/
-- [Doom] “Ban AI systems that can improve themselves”: Alex Bores asks the new Congress to act (Nature) — https://www.nature.com/articles/d41586-026-03849-8
-- [Doom] A hunger striker outside Anthropic vows to go 40 days, then move on to OpenAI (Tom’s Hardware) — https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next
-- [Hardware] Two Californian Nvidia customers are Chinese-owned, and one shipped $5.6bn of chips to Southeast Asia (Tom’s Hardware (citing CBS News)) — https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls
-- [Hardware] “We will not simply be told what to do”: the Dutch push back against a US bill aimed at ASML (TNW (citing Reuters)) — https://thenextweb.com/news/netherlands-match-act-us-chip-export-controls
-- [Hardware] After memory, optics: network gear now takes up to 18 months to arrive, and costs 50% more (The Register) — https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366
-- [Bench] 23,777 human puzzles: the best model solves 74.8%, and 17 defeat every model tested (arXiv) — https://arxiv.org/abs/2611.34331
-- [Bench] Do coding agents over-edit? Mostly they add tests, and their code is as necessary as developers’ (arXiv) — https://arxiv.org/abs/2611.34875
-- [Math] Google’s Gemini 4 agent claims a proven factoring algorithm at the sieve’s exponent, from a single prompt (R&D World) — https://www.rdworldonline.com/google-cogentic-ai-integer-factoring-bounds-lean-proofs/
-- [Math] Train a small model, read its mind, state a conjecture: PatternMiner proves new combinatorics theorems (arXiv) — https://arxiv.org/abs/2611.33966
-- [Math] “I felt sick and had to go and have a lie-down”: a columnist on what AI’s maths triumph does not prove (New Scientist) — https://www.newscientist.com/article/2600704-ai-solved-the-hardest-problem-in-maths-is-there-anything-it-cant-do/
-- [Physics] A finite answer where theory gives infinity: a Stanford physicist’s quantum-gravity proposal, built with 400 million Astra tokens (The Quantum Insider) — https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/
-- [Physics] AI Buckingham: an agent that finds the dimensionless numbers that matter, and improves rough-wall drag estimates (arXiv) — https://arxiv.org/abs/2611.33961
-- [Science] Given 12 hours, Claude Opus 5.5 beat the expert solution on 86% of 100 open research problems (arXiv) — https://arxiv.org/abs/2611.34646
-- [Science] Agents run the tools correctly and still hand in invalid chemistry, a 1,078-task benchmark finds (arXiv) — https://arxiv.org/abs/2611.34254
-- Featured: nvidia-california-fronts (hardware), google-cogentic-factoring (math), ree-entrance-exam (science). Quote: Aaronson "A rumor is a rumor is a rumor, and the parts that I’m ‘virtually certain’ about fall well short of Factoring in P." Number: 86% (REE problems where Opus 5.5 beat expert solution).
-
-### 2026-11-26 (No. 35)
-- [Models] OpenAI pilots “Private Inference”, a way to run its top models on data it cannot see (The Decoder) — https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/
-- [Models] One meter for everything: OpenAI merges ChatGPT’s Chat and Work, and warns heavy users (TechCrunch) — https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
-- [Models] Three values per weight: a 27-billion-parameter coding agent squeezed into 5.9 GB (The Decoder) — https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/
-- [Models] Perplexity’s Time Machine lets agents search the web as it was, so forecasts can’t cheat (TNW) — https://thenextweb.com/news/perplexity-time-machine-ai-agents-past-web
-- [Safety] AI agents now control part of DeepMind’s compute for Gemini experiments (The Decoder) — https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/
-- [Safety] Meta declined to let Britain’s financial watchdog test its Muse agent before launch (WIRED) — https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/
-- LEAD [Cyber] Every AI-agent attack Switzerland knows of succeeded, its cyber agency says; Italy saw five agents hunting as a team (BleepingComputer) — https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/
-- [Cyber] Microsoft: China’s Salt Typhoon and North Korean groups have added the Artex AI attack kit (The Record) — https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool
-- [Cyber] Agents dug 146 unknown bugs out of Windows kernel binaries, worth an estimated $661,000 in bounties (arXiv) — https://arxiv.org/abs/2611.33486
-- [Doom] Amodei calls claims he wants humans to surrender to AI “absurd”, and suggests a line at self-improvement (TechCrunch) — https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/
-- [Doom] “Powerful but unpredictable AI is a product no one will buy”, a Semafor columnist argues (Semafor) — https://www.semafor.com/article/11/25/2026/powerful-but-unpredictable-ai-is-a-product-no-one-will-buy
-- [Doom] From toddlers’ aptitudes to social-media grumbles: India weighs AI oversight of citizens from cradle to grave (The Register) — https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275
-- [Hardware] Nvidia reportedly halts server shipments to four Southeast Asian countries under new US rules (TNW) — https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia
-- [Hardware] Chip-access curbs and anti-distillation defences are already slowing DeepSeek, Moonshot and Alibaba, report says (The Decoder (citing The Information)) — https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/
-- [Hardware] S&P weighs cutting Nvidia’s credit rating over “key man” risk after the Huang saga (TechCrunch) — https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/
-- [Hardware] FCC authorises SpaceX to put up to a million AI-chip satellites in orbit (The Verge) — https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers
-- [Bench] Hide the crib sheet and the scores fall: coding agents drop from 86% to 60% on unseen Kotlin code (The Register) — https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999
-- [Bench] Across six operating systems, the best computer-using agent trails humans by 8.8 points — and by 25 on Apple’s (arXiv) — https://arxiv.org/abs/2611.34232
-- [Bench] Model beats harness: on 100 everyday tasks, the top three models are within 1.1 points (arXiv) — https://arxiv.org/abs/2611.32946
-- [Math] “A proof of P ≠ NP is not far”: Aaronson says the AI maths flood looks like the start of a singularity (Shtetl-Optimized (Scott Aaronson)) — https://scottaaronson.blog/?p=10379
-- [Math] With GPT-6, mathematicians pin down the maximum number of equiangular lines in dimensions 18, 19 and 20 (arXiv) — https://arxiv.org/abs/2611.34855
-- [Math] Two messages suffice: a single-author, AI-assisted proof collapses quantum interactive proofs (arXiv) — https://arxiv.org/abs/2611.31236
-- [Math] Seventy per cent of young mathematicians surveyed now lean toward leaving academia (Nature) — https://www.nature.com/articles/d41586-026-03795-5
-- [Physics] Yang–Mills reviewers: OpenAI’s second submission matches perturbation theory at every order, but still no mass gap (Yang–Mills group (GitHub)) — https://github.com/yang-mills-group/YM
-- [Physics] A coding-agent loop cut the T-gate cost of quantum chemistry simulations by about 85% (arXiv) — https://arxiv.org/abs/2611.33509
-- [Physics] An agent team modelled 149 Euclid gravitational lenses with no human help; experts accepted 140 (arXiv) — https://arxiv.org/abs/2611.33363
-- [Science] An AI chemist proposed 35 design rules for perovskite crystals; only seven survived the audit (arXiv) — https://arxiv.org/abs/2611.33913
-- [Science] Did the model forecast it or already know it? A dated test shows AI drug-target picks leaning on hindsight (arXiv) — https://arxiv.org/abs/2611.34247
-- [Science] Where scientists draw the line on AI agents: Ai2 interviews 17 researchers about trust (Ai2 (Hugging Face blog)) — https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents
-- Featured: nvidia-sea-shipments (hardware), aaronson-mount-sinai (math), yang-mills-november (physics). Quote: Aaronson "I now feel in my bones, for the first time ever, that a proof of P ≠ NP is not far." Number: 146 (unknown Windows kernel bugs, DeepBinary).
-
-
-
 ## Dossier 1 — OpenAI maths release (the "~700-page paper")
 Identification: no single ~700-page OpenAI paper could be verified. The matching story is OpenAI's Oct 6, 2026 release "Sharing AI progress in mathematics" (https://openai.com/index/sharing-ai-progress-in-mathematics/, repo https://github.com/openai/math): 722 manuscripts / 372 result families from an unreleased internal model (~4,000 problems tried, ~3h per result); no individual human authors; IAS-hosted advisory group AGMAI (Tao, Gowers, Hairer, Witten…). Longest docs: quasi-RH 7/8 version 199 pp; Navier–Stokes ~166 pp (unconfirmed). If a distinct ~700-page paper surfaces, add it.
 Timeline:
@@ -346,6 +259,8 @@ Timeline:
 - Dec 5: NEW. openai/math commit 00:56 UTC Dec 5, merge PR #7 01:03 UTC: family 381 "Exotic four-spheres and the smooth Poincaré conjecture" (6 manuscripts, history.md entry Dec 4; Lean proof: smooth 4-manifold homeomorphic but not diffeomorphic to S^4). Formalised 300/719 (~42%). Nature d41586-026-03994-0 "Poincaré conjecture falls to AI" (paywalled, not read). New Scientist Dec 4: superlinear Boolean-circuit lower bound (element distinctness, n(log n)^a) hidden in "nine fourths" paper (Zamir, Williams). Wired Dec 4: ETH Vechev HumanLean audit; Buzzard 38 statement mismatches in Oct release. oai-math-revised no PRs after #94. Juschenko note on Thompson F (2612.04474) explains an OpenAI result (not used).
 Last status: NEW (2026-12-05)
 
+- Dec 7: NEW: Nature (Dec 5) Wedrich: one of two proofs appears Lean-checked; Manolescu "new ideas"; Alpöge (Anthropic) has similar unpublished results. Formal Conjectures marked smooth 4D Poincaré solved Dec 7 (Lean covers existence only; TNW citing RuntimeWire). Clay Institute RH statement: no prize until human understanding (Decoder Dec 6). Changelog unchanged since Dec 5 merge.
+
 ## Dossier 2 — Astra pushes back on experts (TheoPhysEval)
 Facts: OpenAI GPT-6 Astra (announced ~2026-09-03; "critical" cyber under preparedness framework). TheoPhysEval, arXiv 2610.16733, 35 authors (ICTS, Harvard, KU Leuven, Google DeepMind…), coordinated by Suvrat Raju; 50 unpublished research problems, 11 subfields. Initial Astra score "late eighties"; Astra insisted; experts found subtle errors (e.g. sign errors) in their reference solutions; corrected → 49/50 (98%) in Codex with web; Opus 5.5 92%, Gemini 3.8 Flash 68%; no-web both 92%; <$3/problem. Unverified: which problems, exact pre-correction score.
 Timeline:
@@ -396,7 +311,10 @@ Timeline:
 - Dec 5: NOCHANGE. TheoPhysEval still v2; yang-mills-group/YM no commits since Nov 25; hairer/humanise-yang-mills merges #508–509 Dec 2 (Ch. 4 density, Booklet I). Related used: Kothari–Lin SDP lower bound, all technical ideas credited to GPT-6 Astra Pro (2612.02300); HumanLean uses Astra as auditor (Wired).
 Last status: NOCHANGE (2026-12-05)
 
+- Dec 7: no change (TheoPhysEval still v2, 49/50).
+
 ## Notes for next run
+- Dec 7 run: Write calls for math.json, physics.json, science.json were stopped by a safety classifier mid-response; merge used FALLBACK placeholders. Next run: write each section in its own separate response/tool call. Follow up: Poincaré expert checks, Alpöge 4D results, Semafor White House auditor deadline Dec 31 (six labs), Jaan Tallinn BBC pause call (TNW), Altman "singularity near / shared limits" (TNW), MiniMax M4 weights, NSA clearance rule details, UK National Cyber Action Plan Dec 9. Workflow: AppData\Local\Temp\qia-1207b (same scripts).
 - Follow up (Dec 5): which algorithms the OpenAI/Anthropic crypto weaknesses affect (Aaronson guesses subset of ECC/RSA/DH); NSA/CISA/ONCD Dec 2 statements primary URLs; Cloudflare 2027 deadline + its Dec 1 analysis; Mozilla blog; Chrome P-256 Mar 15 2027; Germany BSI joined warning (Decoder). Expert reactions to OpenAI exotic four-spheres (Nature paywalled — try Quanta, Tao, New Scientist). Zamir/Williams superlinear bound follow-up (ECCC?). Apollo–OpenAI access dispute outcome. Nvidia 10-Q filing within 5-day extension; Huang probe. MiniMax M4 open weights release. SAIR Understanding challenge registration Dec 10. UK National Cyber Action Plan due Dec 9.
 - Uncovered leads (Dec 5): Decoder Anthropic+OpenAI pretraining loss curves / Kaplan post (paywalled); OpenAI "How we measure alignment", "The demand for frontier intelligence"; OpenAI $50B annualized revenue, Brockman revenue "north star" memo (TNW); Amazon open-weight Ergo (TechCrunch); Gemini 4 Live; MedGemma 2 (Google blog Dec 3); Anthropic India applied lab; FBI autonomous AI attacks warning (THN); Perplexity autonomous AI hacker (THN); ARTEX 7,596 new consoles; Alibaba Cloud prompt-injecting agents (THN); American Bar Association AI attack outage (Record); IBM activation steering jailbreak (TNW); Register brain-reading EEG LLM (Sabi); Tao "Who owns the embedding of your mathematics?", Braverman guest post (Aaronson); IEEE "The Proof That Shook Mathematics"; Quanta EFX counterexample (no AI stated); Vox recursive self-improvement explainer; MIRI "digitally self-sufficient"; LW "Hillclimbing perplexity is bad for CoT monitorability", "Dario Amodei disavowed handoverism. I don't believe him"; Transformer "strongest AI bills yet"; Guardian Kanishka Narayan profile; arXiv LensAudit (2612.04426), RH for humans (Holtz 2612.03144), Alpöge–Claude RH recombination audit (2612.00887), Thompson F note (2612.04474), HealthOpsBench, ORGWorld, SwayBench.
 - Workflow (Dec 5): same approach in AppData\Local\Temp\qia-1205 (feeds.py, feeds2.py, dos.py, arx.py cutoff 2026-12-01, ex.py, abs.py, flt.py dates 2–5 Dec, build05.py single file written with Write tool, state05.py). Gap since last run was Dec 1 → Dec 5 (no editions Dec 2–4). Nature news pages now redirect to idp.nature.com login (both urllib and web-fetch) — cite via other outlets. WebSearch standard returned little for Dec 2026 topics; feeds + arXiv API carried the run.

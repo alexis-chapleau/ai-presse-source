@@ -1,0 +1,68 @@
+{"stories": [
+  {
+    "id": "fbi-autonomous-ai-attacks",
+    "featured": true,
+    "brief": "FBI: autonomous AI frameworks are attacking government and critical infrastructure worldwide",
+    "kicker": "FBI",
+    "suptitle": "Public service announcement",
+    "title": "The FBI tells defenders to automate: AI attack frameworks now hit governments and infrastructure",
+    "standfirst": "A weekend FBI announcement widens its ARTEX warning to a whole class of “largely automated” attack tools, publishes 102 IP addresses and urges organisations to automate their own containment.",
+    "body": [
+      "The FBI warned on Saturday that attackers are using autonomous AI frameworks against government, law enforcement and critical infrastructure organisations around the world, in campaigns running since at least October. The tools automate intrusions from reconnaissance to data theft, though humans still choose the targets and oversee the runs.",
+      "Much of the public service announcement concerns ARTEX, an open-source AI penetration-testing tool released in July that attackers adopted within weeks. “ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,” the bureau said, using its own label, Super Intelligence. ARTEX was pulled from GitHub on October 8, but copies kept spreading: a count of exposed consoles found 8,427 between June 1 and November 24, 7,596 of them appearing after the repository came down.",
+      "The advisory names no victims and gives no incident count. CISA, which calls the tools agentic offensive frameworks and names five (ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI), said earlier in the week it had responded to “numerous incidents” at federal, state and local agencies and critical infrastructure. Microsoft has tied ARTEX to the ConnectWise supply-chain compromise, in which a China-aligned group reached privileged cloud access in under three hours.",
+      "The FBI published 102 IP addresses and behavioural indicators, such as accounts created seconds apart and “artex” strings in user agents, while warning that attackers can change user agents or impersonate legitimate scanners. Its main advice is to match machine speed: automate revocation of compromised credentials and isolation of systems, replace long-lived machine credentials with short-lived tokens, rate-limit APIs, and require human approval before internal AI tools that read emails or tickets take sensitive actions."
+    ],
+    "why": "Federal agencies now treat AI-driven intrusion as a category, not a single tool, and are telling defenders that manual incident response is too slow.",
+    "facts": [
+      "Campaigns since at least October 2026",
+      "102 IP addresses published, plus a STIX file",
+      "8,427 exposed ARTEX consoles counted; 7,596 appeared after the GitHub takedown"
+    ],
+    "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html", "date": "December 6, 2026"},
+    "extra_sources": [{"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"}],
+    "image": {"url": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg", "credit": "BLEEPINGCOMPUTER"}
+  },
+  {
+    "id": "nsa-limits-ai-crypto-research",
+    "brief": "NSA weighs clearances and pre-publication review for AI cryptography research",
+    "kicker": "NSA",
+    "suptitle": "Cryptography",
+    "title": "US intelligence weighs security checks and advance review for AI research that could break encryption",
+    "standfirst": "After labs reported unexpectedly fast progress on maths that could weaken encryption, the NSA is considering restrictions on AI-assisted cryptography research, Reuters and Axios report.",
+    "body": [
+      "The NSA is considering restrictions on AI-assisted cryptography research, Reuters reports, possibly including security checks for AI-industry employees and advance review of major findings, according to The Decoder’s summary.",
+      "According to Axios, the US government and leading AI labs have held confidential talks on the issue since the summer. Anthropic, OpenAI and Google reportedly told the NSA and the Center for AI Standards and Innovation about unexpectedly rapid progress on mathematical methods that could help break encryption.",
+      "The labs reportedly have not broken encryption but now believe they might be able to with enough computing power. The government asked them to pause the work, though it is unclear whether all did, and the NSA then issued its public warning and post-quantum migration advice sooner than planned.",
+      "OpenAI and Anthropic said in their joint statement last week that they had independently found weaknesses in parts of the internet’s cryptography, that the weaknesses do not affect post-quantum standards, and that they pose no immediate threat."
+    ],
+    "why": "Clearances and pre-publication review would treat parts of AI research like classified weapons work, a sharp break from the open-publication culture of both cryptography and machine learning.",
+    "facts": [
+      "Talks between government and labs reportedly since summer 2026",
+      "Labs involved: Anthropic, OpenAI, Google (per Axios)",
+      "Government reportedly asked labs to pause the work"
+    ],
+    "source": {"name": "The Decoder (citing Reuters and Axios)", "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/", "date": "December 7, 2026"}
+  },
+  {
+    "id": "encryption-vagueposting",
+    "opinion": true,
+    "kicker": "Wired",
+    "suptitle": "Kernel Panic",
+    "title": "Teasers, rumours and cryptic posts: how the encryption scare got out of hand",
+    "standfirst": "Wired’s security newsletter argues that ad hoc consortiums and prominent technologists’ vagueposting turned a week of real but technical cryptography news into public panic.",
+    "body": [
+      "Wired’s Kernel Panic newsletter looks back at a week of “whiplash” cryptography news: Anthropic’s impractical lattice attack, rumours of a broken RSA, and the joint OpenAI–Anthropic disclosure, all arriving in drips.",
+      "It singles out the Cryptography Incident Review Group, which put up an ominous “forthcoming statement” page days before saying anything; Elon Musk replying “I’ve heard this from a few people” to rumours that a lab had cracked 2048-bit RSA, which nothing released so far supports; and Cloudflare CEO Matthew Prince telling people to assume anything using RSA or elliptic curves was affected, before clarifying “We’re not doomed… but this is no longer a drill.”",
+      "Scott Aaronson, who posted early rumours, drew a lesson on his blog: either disclose everything at once or work with at most three outside experts sworn to secrecy. What fails, he wrote, is letting a breakthrough become an open secret spread by rumour mill and teaser statements.",
+      "The substantive guidance has since converged: Chrome and Firefox will stop trusting certificates signed with the rumoured-weak algorithm, and NIST told organisations to “aggressively accelerate” their move to post-quantum cryptography. Practitioners quoted by Wired ask for less drama and more patient migration work."
+    ],
+    "why": "AI labs will keep finding sensitive results; how they disclose them is becoming a security question in its own right, as the NSA’s talk of pre-publication review shows.",
+    "facts": [
+      "NIST: organisations should “aggressively accelerate” post-quantum migration",
+      "Browsers to distrust P-256-signed certificates (Chrome from March 15, 2027)",
+      "Bitcoin fell after Prince’s first warning, Wired notes"
+    ],
+    "source": {"name": "Wired", "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/", "date": "December 5, 2026"}
+  }
+]}
