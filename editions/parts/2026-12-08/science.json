@@ -1,0 +1,62 @@
+{"stories": [
+  {
+    "id": "biomedeureka",
+    "featured": true,
+    "brief": "BioMedEureka mines 36,000 cancer patients' records; 82% of its findings had no prior report",
+    "kicker": "Oncology",
+    "suptitle": "AI discovery",
+    "title": "Trained on patient outcomes, an open model finds twice as many cancer survival signals as GPT-6.2 Astra",
+    "standfirst": "BioMedEureka uses real survival outcomes from a 51-hospital system as its reward. A search of 332 million documents found no prior report for 82% of the associations it supported.",
+    "body": [
+      "BioMedEureka, from a 14-author team, aims to turn routine patient data into a discovery engine. Its key idea is to use real clinical outcomes as verifiable rewards in reinforcement learning, so that a language model learns to search the huge space of hypotheses for patient subgroups and possible mechanisms of action.",
+      "The case study ran at Providence, a health system with 51 hospitals and more than 1,000 clinics in seven US states. The team built 51 cancer-type and treatment cohorts from more than 36,000 patients, covering 8 cancer types and 29 drugs, with clinical records, lab values, tumour genomics, immunohistochemistry, HLA typing and features extracted from pathology slides.",
+      "Starting from a standard open-weight model, the self-improving system found more than twice as many statistically supported associations with survival as frontier models such as GPT-6.2 Astra. A literature search across more than 332 million documents found no prior report for 82% of them.",
+      "Examples include a TP53/PD-L1-defined lung-cancer subgroup that lived longer on nab-paclitaxel than on solvent-based paclitaxel; a previously unrecognised SMAD4–TCF7L2 interaction in colorectal cancer that neither marker shows alone; and a three-biomarker profile associated with longer survival on ribociclib in breast cancer. These are associations from observational data, not tested treatments."
+    ],
+    "why": "Hospitals hold vast outcome data that rarely feeds back into research. Using outcomes as the reward signal is a way to make that data generate testable hypotheses at scale, though each still needs prospective confirmation.",
+    "facts": [
+      "36,000+ patients, 51 cohorts, 8 cancer types, 29 drugs",
+      "More than 2x the associations found by frontier models",
+      "82% had no prior report in 332 million documents"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.10515", "date": "December 7, 2026"}
+  },
+  {
+    "id": "nims-hdd-media",
+    "kicker": "Materials",
+    "suptitle": "Machine learning in the lab",
+    "title": "Machine learning finds a recipe for 60-terabyte hard-drive media in 14 experiments",
+    "standfirst": "Japan's NIMS sifted 480 fabrication combinations with machine learning, starting from 60 earlier experiments, to reach magnetic films suited to over 3 terabits per square inch.",
+    "body": [
+      "Researchers at Japan's National Institute for Materials Science (NIMS) used machine learning to find fabrication conditions for granular iron-platinum magnetic media suitable for hard drives with areal densities above 3 terabits per square inch, which could enable drives of around 60 TB, according to a paper in Nature reported by Tom's Hardware.",
+      "Starting from data on 60 earlier experiments, the model picked promising conditions from 480 combinations of six deposition parameters. The team needed only 14 more experiments, in two optimisation cycles, to get media with the required properties. The film is an iron-platinum alloy with boron nitride and carbon: carbon restricts sideways crystal growth, while boron nitride promotes vertical growth, giving grains below 5.2 nanometres that keep coercivity above 2 tesla.",
+      "There are caveats. Seagate and Western Digital plan granular media only from 4 to 6 Tbit/in², and the team has not yet shown actual recording at 3 Tbit/in². Tom's Hardware argues the significance lies less in the density than in how few experiments were needed, as drive makers face ever more parameters to optimise at once."
+    ],
+    "why": "Cutting a materials search to 14 experiments is the practical promise of AI in the lab: fewer costly trials for problems with too many interacting parameters.",
+    "facts": [
+      "480 candidate combinations, 6 deposition parameters",
+      "60 prior + 14 new experiments",
+      "Grains < 5.2 nm, coercivity > 2 T"
+    ],
+    "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media", "date": "December 7, 2026"}
+  },
+  {
+    "id": "arc-device-design",
+    "kicker": "Engineering science",
+    "suptitle": "Verification",
+    "title": "Asked about a device with incomplete evidence, two frontier models never once declined to answer",
+    "standfirst": "The Autonomous Research Compiler turns 1.4 million papers into device graphs and lets only physics engines certify claims. It outscored two commercial models with search and code.",
+    "body": [
+      "The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text papers into 5,550,692 typed graphs of functional devices, such as sensors, electrolysers, batteries, solar cells and adsorption beds, and runs a closed research loop over them. A fixed schema of 13 device families and 93 architectures constrains what the compiler can emit.",
+      "Its central rule is that “no claim stands without executable physics verification”: 49 fail-closed physics engines have sole authority to certify or reject scientific claims, while a single device model ranks component substitutions.",
+      "Across 25 computational co-design problems refereed by physics engines, ARC scored 94.71, against 74.38 and 70.30 for two commercial frontier models equipped with web search and code execution. In all 50 of their responses, neither frontier model abstained once, even on a negative control whose incomplete physical evidence forbade any claim."
+    ],
+    "why": "A scientific agent should know when the evidence does not support an answer. This test suggests general-purpose models still answer anyway, and that physics checks can enforce restraint.",
+    "facts": [
+      "1,388,735 papers → 5,550,692 device graphs",
+      "ARC 94.71 vs 74.38 and 70.30",
+      "Frontier models abstained 0 times in 50 responses"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.08604", "date": "December 5, 2026"}
+  }
+]}

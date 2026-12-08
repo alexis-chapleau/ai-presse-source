@@ -1,0 +1,62 @@
+{"stories": [
+  {
+    "id": "gemini-price-doubling",
+    "brief": "Google doubles API prices for Gemini 4 Carbon and Argon as launch discounts end",
+    "kicker": "Google",
+    "suptitle": "API pricing",
+    "title": "Google doubles what developers pay for its Gemini 4 coding models",
+    "standfirst": "Standard rates for Gemini 4 Carbon and Argon have gone from $2 to $4 per million input tokens and from $10 to $20 per million output tokens. Gemini 3.8 Flash follows on January 1.",
+    "body": [
+      "Google has doubled API prices for Gemini 4 Carbon and Gemini 4 Argon as their introductory discounts expire, The Register reports. The pricing page now lists standard-tier rates of $4 per million input tokens, up from $2, and $20 per million output tokens, up from $10. Cached input has also doubled, from $0.10 to $0.20 per million tokens.",
+      "Gemini 3.8 Flash users face the same doubling on January 1, 2027, when input rises from $0.75 to $1.50 per million tokens and output from $3.75 to $7.50. Argon users will also lose their model: from December 15, Google will redirect Argon API requests to Carbon, at Carbon's rates.",
+      "A Google spokesperson said the changes reflect “the scheduled end of temporary 50 percent introductory discounts announced at launch,” not unannounced price hikes, and that context-caching discounts remain. Google launched Carbon in October, two weeks after Argon, calling it its strongest model, particularly for cybersecurity and long-running tasks.",
+      "Alan Lui, who tracks software pricing, said most AI price changes logged this year were cuts. “A doubling on the same model is a different signal: what you pay to run AI is now a budget line that can move against you,” he said, noting that agents bill every task in tokens."
+    ],
+    "why": "Coding agents have moved to pay-per-token pricing, so a doubling lands directly on team budgets. It is a sign that the long run of falling frontier prices may be ending, at least for the newest models.",
+    "facts": [
+      "Gemini 4 Carbon and Argon: $4 input / $20 output per million tokens (was $2 / $10)",
+      "Argon requests redirect to Carbon from December 15",
+      "Gemini 3.8 Flash doubles on January 1, 2027"
+    ],
+    "source": {"name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004", "date": "December 7, 2026"}
+  },
+  {
+    "id": "fujitsu-photon",
+    "kicker": "Fujitsu",
+    "suptitle": "New architecture",
+    "title": "Fujitsu's PHOTON promises ten times the throughput on million-token contexts",
+    "standfirst": "The architecture organises a model's key-value cache hierarchically so that each new token fetches only what it needs. A 35-billion-parameter model built on it is still in trials.",
+    "body": [
+      "Fujitsu has unveiled PHOTON (Kozuchi Parallel Hierarchical Operation for Top-down Networks), an architecture that organises a model's key-value cache, its short-term memory, as a hierarchy. Instead of reading the whole context for every generated token, the model retrieves only the parts it needs, which cuts data movement on the GPUs.",
+      "The company says that on parallel processing of texts of about one million tokens, converted transformer models reached roughly ten times their baseline inference throughput, and that a workload needing ten GPU servers could run on one. In its tests, Poolside's Laguna S 2.1 and Thinking Machines Lab's Inkling 2 Small gained between 9.3x and 11.4x on the same hardware.",
+      "The gains are limited to long-context work, The Register notes, but agentic coding tools have made very large contexts routine. Fujitsu claims PHOTON can be applied to any open-weight transformer with comparable accuracy.",
+      "Alongside it, Fujitsu introduced Kozuchi PHOTON 35B A3B, a model built from scratch on the architecture, with 35 billion parameters of which three billion are active per token. Fujitsu says it matches Google's Gemma 4 26B A4B across 26 benchmarks. Both the model and the architecture are still at proof-of-concept stage with customers."
+    ],
+    "why": "Long contexts are the main cost driver for coding agents. If the claims hold up outside Fujitsu's labs, retrofitting existing open models could cut serving costs sharply.",
+    "facts": [
+      "9.3x to 11.4x throughput gains reported on two open models",
+      "Kozuchi PHOTON 35B A3B: 35B parameters, 3B active",
+      "Still proof-of-concept; no public release"
+    ],
+    "source": {"name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120", "date": "December 7, 2026"}
+  },
+  {
+    "id": "interoperable-context",
+    "kicker": "Agents",
+    "suptitle": "Industry pact",
+    "title": "OpenAI, Nvidia, Microsoft and Notion pledge to let agents share skills and instructions",
+    "standfirst": "An “Interoperable Context” commitment says the companies will adopt and extend existing agent standards, and write new ones where none exist.",
+    "body": [
+      "OpenAI, Nvidia, Microsoft and Notion are backing a new initiative to connect AI agents across platforms, The Verge reports, following an earlier Bloomberg story. In a statement on Monday, the companies committed to adopting new and existing “Interoperable Context” standards so that skills, plugins and instructions can move between different agents.",
+      "“Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves,” the statement says. The group argues that portable skills and knowledge give users more choice and let businesses switch agents without having to re-teach them.",
+      "The companies acknowledge existing efforts such as the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins, but call them “just the start.” The Register greeted the news with the headline that AI giants are solving the problem of too many agent standards “by creating yet another standards group.”"
+    ],
+    "why": "Whoever owns an agent's accumulated context owns the customer. A portability pledge from OpenAI and Microsoft could make switching agents easier, if the standards actually ship.",
+    "facts": [
+      "Backers: OpenAI, Nvidia, Microsoft, Notion",
+      "Builds on MCP, AGENTS.md, Agent Skills and Agent Plugins"
+    ],
+    "source": {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect", "date": "December 7, 2026"},
+    "extra_sources": [{"name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144"}]
+  }
+]}

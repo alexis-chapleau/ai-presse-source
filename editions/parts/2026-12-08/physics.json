@@ -1,0 +1,58 @@
+{"stories": [
+  {
+    "id": "thomson-problem-minima",
+    "kicker": "Physics",
+    "suptitle": "Electrons on a sphere",
+    "title": "Four new records for the Thomson problem, two found with LLM-written search moves costing about 7 cents",
+    "standfirst": "A single-GPU search improves on the Cambridge database at 722, 743, 745 and 777 charges, with the energy gaps certified to 50 digits.",
+    "body": [
+      "The Thomson problem asks how N equal charges arrange themselves on a sphere to minimise their electrostatic energy. Hanyu Wang reports four new putative global minima, at N = 722, 743, 745 and 777, each strictly lower than the best previously known configurations from Amore and Wales and from the Cambridge Riesz Energy Database of November 22, 2026.",
+      "Each structure was found on a single RTX 5090 D GPU, using a double-precision Riemannian optimiser combined with perturbation moves. Two of those moves were written by a language model: a “Coulomb-stress geodesic shear” operator found the N = 745 minimum, and a “chiral stress-twin” operator found N = 722, for a combined API cost of about 0.07 US dollars.",
+      "The new minima show physical features: an excess pair of crystal defects disappears at N = 743 and 745, restoring the canonical count of 12 defect “scars”; the N = 777 structure spontaneously gains twofold rotational symmetry; and the N = 722 minimum is a lower-energy chiral isomer. The energy improvements are certified from published coordinates with 50-digit interval arithmetic, and local stability is checked from the full Hessian."
+    ],
+    "why": "A small, verifiable physics record where an LLM contributed specific, named search moves, at negligible cost, with results anyone can check.",
+    "facts": [
+      "New minima at N = 722, 743, 745, 777",
+      "LLM-synthesised operators found N = 722 and 745; ~$0.07 API cost",
+      "Energies certified by 50-digit interval arithmetic"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.09066", "date": "December 5, 2026"}
+  },
+  {
+    "id": "weather-model-weight-editing",
+    "kicker": "Atmospheric physics",
+    "suptitle": "AI weather models",
+    "title": "LLM agents repair drifting AI weather models from the inside, stretching one stable forecast from 8 to 102 days",
+    "standfirst": "Instead of retraining, agents locate dynamical errors in a frozen model's activations and write small weight edits, checked against reanalysis data.",
+    "body": [
+      "AI weather models now rival numerical prediction over medium ranges, but long autoregressive runs can drift seasonally, weaken ageostrophic circulations, damp small-scale kinetic energy or blow up. Retraining with physical losses is expensive, and short-horizon fine-tuning struggles to suppress slow drift.",
+      "Xiang Zheng and Ning Xu propose “physics-guided mechanistic weight editing,” in which language-model agents use linear probes and controlled perturbations of internal activations to locate the mismatch, then build compact edits to the frozen model. Each edit is screened against ERA5 interannual variability, WeatherBench 2 short-range skill and shortcut checks.",
+      "On held-out 2020 data, the method cut the annual climate errors of SFNO and Pangu-Weather by up to 76% and their storm-track variance error by up to 85%. It extended the stable rollout of FourCastNet from 7.9 to 101.6 days, while lowering the mean day-5 error of all three models. Generic adapters, by contrast, either diverged or traded short-range skill for stability."
+    ],
+    "why": "It treats a physics model's failure modes as bugs that an agent can find and patch inside the network, a form of interpretability with a measurable physical payoff.",
+    "facts": [
+      "FourCastNet stable rollout: 7.9 → 101.6 days",
+      "Climate error down up to 76%; storm-track variance error down up to 85%"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.11187", "date": "December 7, 2026"}
+  },
+  {
+    "id": "twine-digital-twin",
+    "kicker": "Engineering physics",
+    "suptitle": "Digital twins",
+    "title": "Agents find missing siphon physics in a water-loop model, and the authors stress it is “valid only where tested”",
+    "standfirst": "Eight agent-designed experiments exposed physics the deployed model lacked. Pre-registered transfer tests failed, and the paper reports that too.",
+    "body": [
+      "Digital twins of energy systems, from reactor coolant loops to district heating, drift as their hardware changes. TWINE is a human-supervised workflow in which language-model agents link measurements, simulation, gated physical experiments and model revision, while people approve every physical action.",
+      "On an instrumented two-tank pumped water loop, hand-held depth-camera video exposed a 0.11-metre elevation error in the deployed twin. Eight agent-designed experiments then revealed missing outlet-submergence and siphon-return physics. The revised model predicted seven sealed runs with level errors of 1.1 to 5.8 percentage points, with pump-stop errors 2.1 to 3.9 times lower than refitting parameters alone; isolated sessions given no project notes inferred the same return path.",
+      "The authors are candid about limits. Pre-registered transfer and tip-correction tests failed. After a bypass was installed, nine isolated sessions from three model families diagnosed it blind, but the repairs mostly worsened predictions with the bypass shut. The loop is isothermal and unpressurised, so the contribution is the workflow, not plant validation."
+    ],
+    "why": "A careful example of agents doing experimental physics on real hardware, with failures reported alongside successes.",
+    "facts": [
+      "0.11 m elevation error found from video",
+      "8 agent-designed experiments; humans approve every physical action",
+      "Pre-registered transfer tests failed"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.11456", "date": "December 7, 2026"}
+  }
+]}

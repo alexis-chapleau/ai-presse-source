@@ -1,0 +1,90 @@
+{"stories": [
+  {
+    "id": "bn254-insecure",
+    "lead": true,
+    "brief": "Ethereum Foundation: treat BN254 as insecure; Tornado Cash users should withdraw",
+    "kicker": "Ethereum",
+    "suptitle": "Cryptography fallout",
+    "title": "The first casualty: Ethereum declares a widely used curve insecure after the AI cryptanalysis disclosures",
+    "standfirst": "Ethereum Foundation researchers say BN254, which underpins zero-knowledge privacy systems such as Tornado Cash, “should now be treated as insecure, including against classical, non-quantum attackers.”",
+    "body": [
+      "The Ethereum Foundation has warned that the BN254 elliptic curve, which underpins several blockchain privacy systems, should be treated as insecure, and has urged Tornado Cash users to withdraw their funds over the coming weeks. The warning follows last week's disclosures of AI-assisted advances in cryptanalysis by OpenAI and Anthropic, though the affected algorithms and attack methods have still not been made public.",
+      "In a blog post on Sunday, researchers Justin Drake and Antonio Sanso wrote that “BN254 should now be treated as insecure, including against classical, non-quantum attackers.” Introduced in 2005 and adopted by Ethereum in 2017, the curve is used to verify zero-knowledge proofs in systems such as Groth16 and PLONK. An attacker able to forge those proofs could authorise fraudulent withdrawals from privacy pools or exploit bridges that rely on them. “There is now a material chance that draining Tornado Cash, with a single forged proof, costs far less in compute than the hundreds of millions of dollars it currently secures,” Drake said.",
+      "The foundation told users to “calmly withdraw” in the coming weeks, one transaction per deposit, to fresh addresses, and to beware of fake recovery services. Railgun and Privacy Pools also depend on BN254. The core Ethereum network and tokens in ordinary wallets are not thought to be at risk.",
+      "BN254 was designed for 128-bit security; research in 2016 lowered that to about 100 bits. Co-founder Vitalik Buterin puts its effective security at around 78 bits even without new attacks, and says unconfirmed advances could reduce it to roughly 60. He added that BLS12-381, a curve used in Ethereum's core infrastructure, drops from “comfortably safe” to “maybe within nation-state reach,” and that the team has spent days refining accelerated plans for a post-quantum transition of consensus.",
+      "The warning arrives as the wider scare continues: NATO's secretary general, Mark Rutte, said on Monday that the alliance's encryption standard could be broken sooner than expected because of AI advances, and MIT Technology Review called the past week's mix of secrecy, rumour and contradictory statements a failed “dress rehearsal” for an AI crisis."
+    ],
+    "why": "Until now the AI cryptography story was about warnings and timelines. This is the first major system to tell users to move money because the security margin of its maths can no longer be trusted.",
+    "facts": [
+      "BN254: designed for 128-bit security; Buterin estimates ~78 bits, possibly ~60",
+      "Affected: Tornado Cash, Railgun, Privacy Pools, BN254-based rollups and bridges",
+      "Ordinary Ethereum wallets and the core network not thought to be at risk",
+      "Buterin: BLS12-381 now “no longer comfortably safe”"
+    ],
+    "source": {"name": "The Register", "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941", "date": "December 7, 2026"},
+    "extra_sources": [
+      {"name": "Semafor", "url": "https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances"},
+      {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"}
+    ],
+    "image": {"url": "https://image.theregister.com/239887.jpg?imageId=239887&x=0&y=13.76&cropw=100&croph=68.25&panox=0&panoy=13.76&panow=100&panoh=68.25&width=1200&height=683", "credit": "THE REGISTER"}
+  },
+  {
+    "id": "crowdstrike-apereo-ai-intruder",
+    "brief": "CrowdStrike: an LLM-guided intruder hit three firms in five days and stole ~9,000 MFA seeds",
+    "kicker": "CrowdStrike",
+    "suptitle": "AI-assisted intrusion",
+    "title": "An AI-guided intruder got faster with each victim, reverse-engineering an encryption class in six minutes",
+    "standfirst": "CrowdStrike describes a “human guided agentic attack” on Apereo CAS single sign-on servers at a logistics firm and two insurers, likely run with an uncensored open-weight model.",
+    "body": [
+      "CrowdStrike's Counter Adversary Operations team says an unknown attacker used a language-model-assisted workflow to break into Apereo Central Authentication Service (CAS) single sign-on servers at a US logistics company, a multinational insurer and a US insurer between October 4 and 9. Each attack was “faster and more technically complex than the last,” the company said in a report published on Monday.",
+      "The likely entry point was an unauthenticated Spring Expression Language injection flaw in CAS, patched in September but never given a CVE number, which made it harder for patch programmes to spot. “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host,” CrowdStrike wrote.",
+      "The attacker stole about 9,000 time-based one-time password seeds from an Oracle multi-factor authentication database, along with Kerberos keytabs, SAML signing keys and OAuth/JWT signing material, and tried to escape a container with a Linux kernel exploit. Pauses of eight to 21 minutes between bursts of activity suggest a human stepping in at key stages.",
+      "CrowdStrike assesses “with moderate confidence” that the operator used a custom or fine-tuned model with cyber skills comparable to a refusal-stripped version of Xiaomi's open-weight MiMo-V2.6-Flash-RL or Zhipu's GLM-5.3. It found no sign of model refusals. Language artifacts suggest a Turkish-speaking operator; no group has been named."
+    ],
+    "why": "A single operator with an open-weight model learned from one break-in to the next in days. Defences that rely on attackers being slow, or on frontier labs' refusals, do not apply here.",
+    "facts": [
+      "Three victims, October 4–9, 2026",
+      "~9,000 TOTP seeds plus SAML, Kerberos and JWT signing secrets stolen",
+      "Entry flaw patched in September but given no CVE"
+    ],
+    "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html", "date": "December 7, 2026"},
+    "extra_sources": [{"name": "The Register", "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"}]
+  },
+  {
+    "id": "swe-fuzz",
+    "kicker": "arXiv",
+    "suptitle": "Defensive AI",
+    "title": "Off-the-shelf coding agents beat purpose-built fuzzers, and found 339 new bugs in LLVM, GCC and others",
+    "standfirst": "SWE-Fuzz simply hands Codex CLI or Claude Code a module and its coverage report, round after round. It covered 38.5% more branches than years of developer tests.",
+    "body": [
+      "Fuzzing, which throws generated inputs at software to make it crash, is one of the main ways bugs are found before release. Most AI fuzzers still depend on custom workflows or classic AFL-style engines. A five-person research team asked what happens if ordinary coding agents do the whole job themselves.",
+      "Their pipeline, SWE-Fuzz, gives an agent such as Codex CLI or Claude Code a module under test and per-round coverage feedback, and lets it explore new code regions. When gains level off, the agent targets the remaining hard-to-reach code directly.",
+      "On key modules from 12 real systems, including LLVM, GCC, PHP, SQLite, OpenSSL and FFmpeg, the simple approach “substantially outperforms” developer tests and every fuzzing technique studied, traditional, LLM-based and agentic. On whole programs of up to millions of lines, including GCC, it covered 38.5% more branches than developer tests accumulated over years.",
+      "The campaign has so far found 339 previously unknown bugs: 126 reported, 120 confirmed by maintainers and 96 already fixed."
+    ],
+    "why": "The same agents attackers now use can be pointed at critical open-source code first. That general-purpose tools beat specialised fuzzers suggests defenders can scale this cheaply.",
+    "facts": [
+      "12 systems tested, including GCC, LLVM, OpenSSL, SQLite",
+      "339 new bugs; 120 confirmed, 96 fixed",
+      "+38.5% branch coverage over developer tests"
+    ],
+    "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.11350", "date": "December 7, 2026"}
+  },
+  {
+    "id": "aarp-offline-ai",
+    "kicker": "AARP",
+    "suptitle": "Precautionary shutdown",
+    "title": "AARP takes member systems offline, citing “rapid changes in AI”",
+    "standfirst": "The US group for over-50s says it is strengthening safeguards, without saying whether it was attacked.",
+    "body": [
+      "AARP, the US nonprofit representing Americans aged 50 and over, has deliberately taken some online systems offline, BleepingComputer reports. After days of login problems first blamed on technical issues, the organisation updated its notice: “Like many organizations, AARP is adapting to rapid changes in AI. As a precautionary measure, we have taken some systems offline while we strengthen our safeguards.”",
+      "Member accounts, AARP Rewards, online renewals and some event registrations are affected. Memberships stay active and rewards points will not be lost, but no restoration timeline has been given. AARP has not said what prompted the shutdown or whether it follows a cyberattack, and warned members about scammers impersonating it during the outage."
+    ],
+    "why": "Organisations are starting to pull systems offline pre-emptively because of AI-driven threats in general. The cost shows up as service outages for millions of people.",
+    "facts": [
+      "Accounts, rewards and renewals offline; no timeline",
+      "No attack confirmed or ruled out"
+    ],
+    "source": {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/", "date": "December 7, 2026"}
+  }
+]}
