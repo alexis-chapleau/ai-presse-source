@@ -1,0 +1,73 @@
+{
+  "stories": [
+    {
+      "id": "agentic-earth-system-model",
+      "kicker": "Climate",
+      "suptitle": "Earth system models",
+      "title": "A full physics-based Earth system model, built from scratch in under a year with AI agents",
+      "standfirst": "Such models usually take person-millennia. A five-person team says its agent-built model gives seasonal forecasts with skill and speed comparable to existing ones.",
+      "body": [
+        "Comprehensive Earth system models, which couple atmosphere, ocean, land and ice, take person-millennia to develop and validate, which limits how many exist and how quickly they absorb new science. Travis O’Brien, Ben Kravitz, Paul Staten, David Lilien and Chanh Kieu report building one in less than a year through “targeted, systematic use of agentic AI.”",
+        "Unlike deep-learning weather emulators, which the authors say still have a long way to go before they are trustworthy, their model is physics-based and differentiable. They show it produces seasonal forecasts with skill and run times comparable to existing physics-based models.",
+        "The team stresses that agentic development “cannot replace large modeling teams”; it relies on and complements their work. The payoff, they argue, is a big expansion in the research and teaching that Earth system modelling can support."
+      ],
+      "why": "If agents can compress decades of model-building into a year while keeping the physics, climate science could test far more ideas, far faster.",
+      "facts": [
+        "Built in under a year by a team of five",
+        "Physics-based and differentiable, not a neural emulator",
+        "Seasonal forecast skill comparable to existing models"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.11637",
+        "date": "December 7, 2026"
+      }
+    },
+    {
+      "id": "prism-crystal-structure",
+      "kicker": "Chemistry",
+      "suptitle": "Crystallography",
+      "title": "A closed-loop agent solves crystal structures from powder patterns 3.8 times as often as the standard method",
+      "standfirst": "PRISM reads diffraction residuals, revises its symmetry guesses and refines structures, solving 44.7% of 206 real experimental patterns blind.",
+      "body": [
+        "Working out a 3D crystal structure from a powder X-ray diffraction pattern is a long-standing inverse problem: collapsing to one dimension erases phases and makes peaks overlap. Wendi Cai and Fanyang Mo present PRISM, which they describe as a universal framework covering flexible organic molecules, inorganic solids and extended networks across all 230 space groups.",
+        "PRISM combines a multimodal symmetry predictor and a flow-matching crystal generator guided by real-time forward diffraction, inside a closed-loop agent that interprets diffraction residuals to revise symmetry hypotheses, resample conformations and refine structures. On a 1,000-crystal benchmark it resolves 53.7% of targets within 2 Å in 53 seconds, rising to 69.3% when the symmetry is supplied.",
+        "On 206 unseen experimental patterns from the Crystallography Open Database, blind PRISM solved 44.7%, 3.8 times the rate of GALLOP-Pawley and 7.1 times that of FOX parallel tempering, and flagged reliable solutions with 100% precision at 10% coverage. The authors target pharmaceutical solid-form screening and materials discovery."
+      ],
+      "why": "Powder diffraction is everywhere in drug and materials labs; turning it into structures quickly and checkably removes a slow, expert-only step.",
+      "facts": [
+        "44.7% of 206 real patterns solved blind",
+        "3.8x GALLOP-Pawley, 7.1x FOX parallel tempering",
+        "53 seconds per structure on the 1,000-crystal benchmark"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.11138",
+        "date": "December 7, 2026"
+      }
+    },
+    {
+      "id": "llm-reaction-conditions",
+      "kicker": "Chemistry",
+      "suptitle": "Synthesis",
+      "title": "Frontier LLMs spot chemical traps that specialised tools miss",
+      "standfirst": "On an adversarial test of incompatible reagents, general-purpose models beat a state-of-the-art condition predictor, and their proposed conditions best recovered real products.",
+      "body": [
+        "Retrosynthesis software can now propose routes to complex molecules that experts find reasonable, but usually without saying which conditions to run each step under — the gap between a route on paper and a working experiment. Philippe Schwaller’s group and colleagues tested how well condition-proposing systems understand reactivity and functional-group incompatibilities.",
+        "An adversarial benchmark sets traps around functional-group context, positional relationships and stereochemistry. Frontier LLMs outperformed both a naive baseline and QUARC, a state-of-the-art machine-learning model for condition prediction.",
+        "In a round-trip test, forward models tried to recover the product given reactants and conditions. Recovery rose from permuted to absent to QUARC-predicted to LLM-predicted conditions, with LLM conditions giving the best recovery for every forward model and approaching literature-reported conditions. The authors conclude that most condition predictors, including patent-trained ones, still rely more on memorising reaction centres than on mechanistic reasoning."
+      ],
+      "why": "It is another case of general models out-reasoning specialist tools trained on the field’s own data — and a call for benchmarks that can falsify chemistry, not just match it.",
+      "facts": [
+        "Frontier LLMs beat QUARC on the incompatibility-trap benchmark",
+        "LLM-proposed conditions gave the best product recovery for every forward model",
+        "Authors call for “condition-falsifiable” benchmarks"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.12524",
+        "date": "December 8, 2026"
+      }
+    }
+  ]
+}

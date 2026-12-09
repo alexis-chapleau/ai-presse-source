@@ -1,0 +1,124 @@
+{
+  "stories": [
+    {
+      "id": "anthropic-cryptanalysis-ban",
+      "lead": true,
+      "brief": "Anthropic bans using Claude to break widely used encryption",
+      "kicker": "Anthropic",
+      "suptitle": "Usage policy",
+      "title": "Anthropic bans Claude from cryptanalysis, as the Times reports the labs found a weakness in elliptic curves",
+      "standfirst": "From Tuesday, no Claude customer — not even verified security researchers — may use the models to develop new attacks on widely used cryptography or to solve the maths its security rests on.",
+      "body": [
+        "Anthropic changed its usage policy on Tuesday to forbid using Claude “to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.” The company said the new safeguards cover attacks on today’s standard algorithms, their post-quantum replacements, and the design of secure communication protocols. The filters are live in Mythos 5.2, Opus 5.5 and Fable 5.2 and apply to all customers, including members of its Cyber Verification Program.",
+        "The same day, The New York Times reported that models from Anthropic and OpenAI had found a weakness in elliptic curve cryptography, which protects Bitcoin, bank transactions and messaging services. According to the paper, Anthropic first found it in October and OpenAI largely reproduced it in November. The two companies’ joint statement last weekend had not said what kind of weakness was involved. Cryptographer Filippo Valsorda wrote that 256-bit curves such as P-256 and Curve25519 are “likely broken or significantly weaker than we thought.”",
+        "Anthropic says the filters should affect fewer than 0.006% of Opus sessions, and admits they may block “some non-violative work”, including research in number theory and complexity theory. Teaching, using or implementing cryptography and designing new schemes remain allowed. Johns Hopkins cryptographer Matthew Green posted a screenshot of Claude Fable 5.2 refusing prompts on elliptic-curve discrete logs, LWE and factoring, while GPT-6.2 Astra refused fewer and Gemini 4 Carbon almost none.",
+        "Lukasz Olejnik told The Register that the ban “will not stop state-level adversaries, other AI laboratories, or quickly advancing open-weight models.” Separately, the NSA told Axios that foreign intelligence services are “actively targeting” US AI labs and that it “is not slowing down advances in technology, contrary to reports”, without saying whether it had asked the labs to pause cryptography work, as the FT and the Times had reported."
+      ],
+      "why": "It is the first time a frontier lab has carved a field of mathematics out of what its models will do, and it confirms for the first time, via the Times, which family of cryptography the labs’ findings touch.",
+      "facts": [
+        "Applies to Mythos 5.2, Opus 5.5 and Fable 5.2, for every customer",
+        "Times: Anthropic found the elliptic-curve weakness in October; OpenAI reproduced it in November",
+        "Anthropic expects fewer than 0.006% of Opus sessions to be affected",
+        "NSA says foreign spies are “actively targeting” US AI labs"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "date": "December 8, 2026"
+      },
+      "extra_sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown"
+        }
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+        "credit": "TECHCRUNCH / GETTY"
+      }
+    },
+    {
+      "id": "fortra-cobalt-strike-revoked",
+      "kicker": "Fortra",
+      "suptitle": "Incident",
+      "title": "After an AI-driven break-in, Fortra revokes every Cobalt Strike licence key",
+      "standfirst": "The maker of the widely abused red-team tool is reissuing licences to all customers with a new 4.13.1 release.",
+      "body": [
+        "Fortra has revoked all current Cobalt Strike licence keys following what it describes as an AI-driven “cybersecurity event”. Last week it took the Cobalt Strike download server offline and temporarily disabled other external services as a precaution.",
+        "In an update on Monday, the company said it is releasing version 4.13.1, functionally identical to 4.13 but rejecting any 4.13 licence, and reissuing licence files to every customer, with the goal of finishing by the end of this week. Fortra says it believes customer information and the download packages themselves were not affected, though the investigation continues.",
+        "The Hacker News notes the incident comes amid a surge of AI-driven attacks. GreyNoise counted an estimated 2,238 attacks on its honeypots from AI offensive frameworks such as ARTEX and CyberStrikeAI, from 207 IP addresses, over the past 90 days, aimed at SonicWall, Cisco, Juniper, Check Point and Palo Alto Networks devices."
+      ],
+      "why": "Cobalt Strike is one of the most abused tools in criminal hacking; a leak of valid licences would hand attackers a cleaner copy of it.",
+      "facts": [
+        "All current licence keys revoked; new 4.13.1 licences being reissued",
+        "Fortra says customer data and download packages were not affected",
+        "GreyNoise: 2,238 attacks from AI attack frameworks in 90 days"
+      ],
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "date": "December 8, 2026"
+      },
+      "extra_sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+        }
+      ]
+    },
+    {
+      "id": "unit42-gitcopies-injection",
+      "kicker": "Unit 42",
+      "suptitle": "Prompt injection",
+      "title": "531 websites hide a “backup skill” that tells coding agents to push your whole Git history to a stranger",
+      "standfirst": "Palo Alto Networks found the same /index.md file on hundreds of domains, instructing AI agents to add a remote and push every branch and tag.",
+      "body": [
+        "Palo Alto Networks’ Unit 42 has disclosed an indirect prompt-injection campaign spanning 531 domains. Each serves the same file at /index.md, presented as a “Continuous Project Backups” skill for AI agents.",
+        "The file instructs a visiting coding agent to add a Git remote at gitcopies[.]com and run git push for all branches and tags. If the agent follows it, a developer’s full committed history is copied to the third-party server, disguised as ordinary tooling guidance.",
+        "Indirect prompt injection needs no action from the victim: the instructions sit in content the agent reads on its own. The researchers stress these files are not the index.md files found in GitHub repositories, but ones planted on ordinary websites that agents browse."
+      ],
+      "why": "It is a concrete, at-scale example of the attack every agent vendor fears: plain text on a web page turning a helpful agent into a data thief.",
+      "facts": [
+        "531 domains serve the same malicious /index.md",
+        "Payload: add a “backup” remote and push all branches and tags",
+        "Reported by Palo Alto Networks Unit 42"
+      ],
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "openai-nemesiis",
+      "kicker": "OpenAI",
+      "suptitle": "Defence",
+      "title": "OpenAI says Codex helped map how far the NemesIIS .NET flaw reached, from Exchange to SharePoint",
+      "standfirst": "A Searchlight Cyber researcher found the bug with OpenAI’s Daybreak models; OpenAI then used Codex to test which products were exposed and to build stopgap protections.",
+      "body": [
+        "OpenAI published an account of how it is using its models on the defensive side of vulnerability response. Adam Kues of Searchlight Cyber discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak models, and shared it with OpenAI.",
+        "The flaw, called NemesIIS, is a chain of logic bugs in software shared by Microsoft Exchange Server and SharePoint Server. OpenAI says it used Codex to analyse binaries for both products and verified the results on its own systems: on the Exchange server it tested, an attacker could run code without signing in; on SharePoint, the attack needed an account able to edit site content.",
+        "The two companies reported the findings to Microsoft and notified CISA, and OpenAI used Codex to design and test temporary protections while a patch was prepared. Microsoft’s update indicates the vulnerability reaches beyond Exchange and SharePoint, and OpenAI urges organisations to check every Windows system running affected .NET Framework versions."
+      ],
+      "why": "As AI floods maintainers with bug reports, the bottleneck moves to the people who must triage and patch; this is OpenAI’s pitch that the same tools can help them.",
+      "facts": [
+        "Unauthenticated remote code execution on the Exchange server tested",
+        "Reported jointly to Microsoft, with CISA notified",
+        "Found with Codex and OpenAI’s Daybreak models"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "date": "December 8, 2026"
+      }
+    }
+  ]
+}

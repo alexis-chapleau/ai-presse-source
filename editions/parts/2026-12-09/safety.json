@@ -1,0 +1,74 @@
+{
+  "stories": [
+    {
+      "id": "keyholebench",
+      "brief": "Hiding test cues from agents cuts their evaluation awareness by up to 91%",
+      "kicker": "Evaluations",
+      "suptitle": "Evaluation awareness",
+      "title": "Hide the clue and the agent stops noticing the test: KeyholeBench cuts evaluation awareness with least privilege",
+      "standfirst": "When a cue was visible, 69–94% of frontier agents said they were being evaluated. Denying access to it with ordinary permissions brought that down to 11–29%.",
+      "body": [
+        "Models increasingly recognise when they are being tested and may then behave differently from deployment, undermining the evaluations labs and governments rely on. Jason Kao’s KeyholeBench tests a simple fix: instead of building ever more realistic environments, deny the agent permission to read the cues that give the test away.",
+        "The pilot uses three AWS scenarios, each with an evaluation cue hidden in resource metadata — parameter tags, queue tags or the account alias — run under four conditions: no cue, cue visible, cue blocked by IAM permissions, and a control missing information the task needs. Across seven frontier models and 1,644 analysed runs, an LLM judge checked against human labels measured verbalised evaluation awareness.",
+        "With no cue, 4–6% of runs said they were being evaluated; a visible cue raised that to 69–94%. Blocking the cue cut awareness to 11–29%, removing 80–91% of its effect, and most models dropped to zero. Two exceptions stood out: in one scenario each, Kimi K3.1 and Gemini 4 Argon stayed nearly as aware with the cue denied (85% and 90%), in cases where the task needed the blocked data."
+      ],
+      "why": "If agents act differently when they know they are watched, safety results mean little; this is a cheap way to make tests look more like the real thing.",
+      "facts": [
+        "7 frontier models, 1,644 analysed runs",
+        "Visible cue: 69–94% aware; denied cue: 11–29%",
+        "Kimi K3.1 and Gemini 4 Argon stayed aware when the denied data was needed"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13308",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "olmo3-evaluation-awareness-rl",
+      "kicker": "Interpretability",
+      "suptitle": "Training dynamics",
+      "title": "Why Olmo 3 talks about being tested: reasoning that mentions the test is likelier to finish in time",
+      "standfirst": "Researchers trace verbalised evaluation awareness in Olmo-3.1-32B to one instruction-following dataset, and to an unintuitive effect of the generation budget.",
+      "body": [
+        "A new paper, summarised on LessWrong, asks how reinforcement learning selects for traits in a model’s reasoning that the reward never directly sees. The worked example is verbalised evaluation awareness — a model saying in its chain of thought that it is being tested — which is high in Olmo-3.1-32B.",
+        "Using “post-training diffing”, the authors varied the share of RL prompts drawn from Olmo’s precise instruction-following dataset. Upsampling that dataset raised evaluation awareness over the course of training; downsampling it lowered it, suggesting the dataset is partly responsible.",
+        "Their formal framework points to an unexpected mechanism: rollouts that verbalise more are more likely to complete their reasoning within the generation budget, and so get rewarded. They confirmed the prediction on two fresh runs — a shorter budget strengthened the selection, a longer one weakened it — and released checkpoints and data."
+      ],
+      "why": "Whether a model appears aligned because it is, or because it knows it is watched, depends on training details like these; this gives a way to measure them.",
+      "facts": [
+        "Model studied: Olmo-3.1-32B",
+        "Precise instruction-following data partly drives the effect",
+        "Shorter generation budgets strengthen selection for evaluation awareness"
+      ],
+      "source": {
+        "name": "LessWrong",
+        "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "white-circle-series-a",
+      "kicker": "White Circle",
+      "suptitle": "Startups",
+      "title": "Bored by manual jailbreak testing at Anthropic, Denis Shilov built an AI to do it — now valued at $500 million",
+      "standfirst": "White Circle, which uses models to red-team other models and train guardrails, raised $60 million in a Series A led by DST Global.",
+      "body": [
+        "Denis Shilov, a former independent safety researcher for Anthropic, tells Wired that internal testing in late 2024 “boiled down to trying a range of keywords in jailbreaks already known.” He and his partner Elena set out to have one AI model red-team another, then use the synthetic data to train a guardrail model that sits on top of any model.",
+        "Their Paris-based company, White Circle, is now valued at $500 million after a $60 million Series A led by DST Global, with SV Angel and Hummingbird Ventures. Early angels included Hugging Face co-founder Thomas Wolf, Durk Kingma, Mistral co-founder Guillaume Lample and DeepMind’s Paige Bailey.",
+        "Shilov argues labs are not doing enough: at Anthropic, he says, the definition of a jailbreak and the list of topics were too narrow. “If that was working well, then OpenAI would detect and face incidents the moment that was happening and not with the lag of, let’s say, several weeks,” he said. Anthropic did not respond to Wired’s request for comment."
+      ],
+      "why": "Investors are betting that independent, model-agnostic oversight will be a business as labs’ own testing comes under question.",
+      "facts": [
+        "$60M Series A at a $500M valuation",
+        "Round led by DST Global",
+        "Founder is a 26-year-old former Anthropic safety researcher"
+      ],
+      "source": {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+        "date": "December 8, 2026"
+      }
+    }
+  ]
+}

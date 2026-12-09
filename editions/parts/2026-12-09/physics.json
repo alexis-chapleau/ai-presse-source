@@ -1,0 +1,51 @@
+{
+  "stories": [
+    {
+      "id": "osprey-accelerator-agent",
+      "brief": "An LLM agent tunes three particle accelerators as well as operators",
+      "kicker": "Accelerators",
+      "suptitle": "LCLS, FACET-II, ALS",
+      "title": "An AI agent runs tuning at three particle accelerators, matching or beating human operators",
+      "standfirst": "Built on the Osprey framework, the agent chose algorithms, ran start-up sequences and decided when to retune — with an operator approving each plan.",
+      "body": [
+        "Online optimisers already exist in many accelerator control rooms, but the work around each run — judging the machine state, picking the task, setting variables and constraints and deciding what to do with the result — is still manual. A 16-author team calls this the “orchestration gap” and hands those decisions to an LLM agent built with the Osprey framework, which calls tools and drives optimisers after an operator approves its plan.",
+        "The same software stack ran a different task at each of three facilities. At SLAC’s LCLS, the agent chose algorithms and hyperparameters and extended tuning step by step to quadrupoles along the linac, increasing free-electron-laser pulse intensity. At FACET-II, it ran injector start-up tasks in sequence, deciding after each whether to repeat it, and finished start-up faster than operators typically do.",
+        "At Berkeley Lab’s Advanced Light Source, it assessed whether the injector needed tuning, then planned and carried out a refinement of RF phases that increased transfer-line charge. In every case, beam quality and tuning speed were comparable to or better than operator-level performance."
+      ],
+      "why": "Large experimental facilities have been reluctant to let AI take the controls; a supervised agent working across three of them is a meaningful step.",
+      "facts": [
+        "Tested at LCLS, FACET-II and the ALS",
+        "Operator approves every plan before execution",
+        "Performance at or above operator level in each case"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.12438",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "qubit-agent-error-bars",
+      "kicker": "Quantum",
+      "suptitle": "Uncertainty",
+      "title": "AI agents fitting qubit experiments claim 90% error bars that catch as little as 28%",
+      "standfirst": "A study on a re-implemented qubit system-identification task finds standard calibration fixes the average but hides big gaps, and language-model agents fare worst.",
+      "body": [
+        "Dingari and colleagues built QLB-mini, their own re-implementation in the style of Quantum Lab Bench, in which an agent sees noisy counts from a single qubit and predicts outcome probabilities, each with a 90% interval, at 12 held-out settings. It is not the original benchmark, they stress.",
+        "A fitted agent’s own intervals covered 56.9% of true values in-distribution and just 16.3% on a harder family. Standard split conformal calibration brought the average to 89.4%, but coverage was 100% on one family and 75.6% on another, and only 52.9% and 73.2% under two of four distribution shifts. Only labelled data from the shifted condition restored coverage near 90%, at the cost of wider intervals.",
+        "Language-model agents did worse: with a prompt that does not name the hidden effects, their own intervals covered 28% to 71%, and after calibration they were almost as wide as a constant predictor’s. The authors urge agent benchmarks to report coverage by subgroup and under shift."
+      ],
+      "why": "An AI scientist that is confidently wrong about its uncertainty is dangerous in a lab; this quantifies how far off current agents are.",
+      "facts": [
+        "Claimed 90% intervals; LLM agents’ actual coverage 28–71%",
+        "Conformal fix: 89.4% average, but 52.9% under one shift",
+        "Re-implementation, not the original Quantum Lab Bench"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.12317",
+        "date": "December 8, 2026"
+      }
+    }
+  ]
+}

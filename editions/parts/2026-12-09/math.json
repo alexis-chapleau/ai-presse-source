@@ -1,0 +1,99 @@
+{
+  "stories": [
+    {
+      "id": "biregular-cancellation-generalized",
+      "brief": "Four algebraic geometers generalise OpenAI’s cancellation counterexample to every dimension ≥ 4",
+      "kicker": "Algebraic geometry",
+      "suptitle": "Building on OpenAI",
+      "title": "From one OpenAI example to infinite families: algebraic geometers generalise a counterexample to cancellation",
+      "standfirst": "Aravind Asok, Adrien Dubouloz, Matthias Wendt and Thor Wittich turn a single counterexample “proposed by OpenAI” into counterexamples in every dimension from four up.",
+      "body": [
+        "The cancellation problem asks whether two varieties must be isomorphic if they become isomorphic after multiplying each by a line. In characteristic zero, several families of smooth affine varieties have long been suspected counterexamples. Asok, Dubouloz, Wendt and Wittich organise these candidates and test them against the classical invariants built from additive group actions, the Makar-Limanov and Derksen invariants.",
+        "For Asanuma varieties attached to codimension-two-or-more embeddings, including Shastri’s knotted embeddings, and for cylinders over Koras–Russell threefolds, those invariants are blind: the varieties are flexible. By contrast, the invariants do detect the counterexample to biregular cancellation proposed by OpenAI, which the authors “interpret, systematize and significantly generalize”: from a single example they obtain counterexamples in every dimension at least four, in families with arbitrarily many parameters.",
+        "The paper also connects the examples to the Dolgachev–Weisfeiler and stable variable conjectures. Unusually, it records “the failed arguments, computations, and exchanges that changed what we were trying to prove”, and closes with an account of how the work was produced, including its use of language models and its cost, “broadly construed”."
+      ],
+      "why": "It is the kind of follow-up the AI-maths debate has wanted: established experts taking an AI-proposed result, explaining it and extending it.",
+      "facts": [
+        "Counterexamples in every dimension ≥ 4, with arbitrarily many parameters",
+        "Makar-Limanov and Derksen invariants detect OpenAI’s example but not older candidates",
+        "Paper documents its own use of language models and its cost"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13509",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "alpoge-number-theory-claims",
+      "kicker": "Anthropic",
+      "suptitle": "Claims",
+      "title": "Alpöge says he and Claude can now “meet the integers for the first time” — but his Lean files are all placeholders",
+      "standfirst": "Two weeks after his verified Riemann hypothesis proof, the Anthropic mathematician announces eight new number-theory results. A Waterloo check finds every file ends in sorry.",
+      "body": [
+        "Levent Alpöge, the Anthropic mathematician behind the AI-assisted proof of the Riemann hypothesis presented on November 20, says he and an “anonymous-for-now colleague” have used Claude to solve several other major problems in number theory. His post lists eight topics, including a new proof of an extended Riemann hypothesis, other conjectures, a proposed new concept and wider implications.",
+        "Alpöge says the breakthrough came when they “eventually” found “the right definition”, describing it as “finally being able to meet the integers for the first time” and the result as “quite sci-fi to actually have in hand.” He acknowledges others probably reached some of the ideas first. The post has drawn more than 7 million views on X.",
+        "The evidence so far is thin. Alpöge has released an archive of 41 Lean files with, in his words, “some garbage still in there”, and says proofs will follow. An analysis at the University of Waterloo found that each file states a proposition and ends with sorry, Lean’s placeholder for a missing proof. By contrast, his Riemann proof came with about 17 million lines of Lean, confirmed by the Lean and Mathlib community and by independent kernels at Waterloo.",
+        "The announcement landed the same day Anthropic warned its new cryptanalysis filters could block some number-theory research."
+      ],
+      "why": "Claims of this size need proofs; until they arrive, this is an announcement, not a result.",
+      "facts": [
+        "Eight topics claimed, including an extended Riemann hypothesis",
+        "41 Lean files released; all end in sorry, per Waterloo",
+        "Earlier RH proof: ~17 million Lean lines, independently verified"
+      ],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "anonymath-ai",
+      "kicker": "Publishing",
+      "suptitle": "New venue",
+      "title": "Anonymath.ai: a venue for maths results no human wants to sign",
+      "standfirst": "Raghu Meka, in a guest post on Terence Tao’s blog, launches a site that publishes AI-found results anonymously after an AI checks them. Commenters are split.",
+      "body": [
+        "In a guest post on Terence Tao’s blog, computer scientist Raghu Meka announced anonymath.ai, a publication venue for mathematical results that may be entirely AI-generated, whether found deliberately or incidentally on the way to something else.",
+        "The pitch is to let people share valuable findings “while avoiding the moral hazard of claiming credit for purely AI-driven breakthroughs — credit that ultimately belongs to all of us.” The platform is meant to be fast and lightweight, and verifies every submission for correctness using a strong AI model before publication.",
+        "Early commenters were divided. One preferred that people not release results until they can understand and communicate them, calling it “yet another platform for people to post AI-slop.” Others worried that anonymity creates an incentive asymmetry for independent researchers, whose scarce contribution is often the conceptual steering rather than the final verification."
+      ],
+      "why": "As AI produces more results than mathematicians can absorb, questions of credit and authorship are turning into practical infrastructure decisions.",
+      "facts": [
+        "Announced December 8 on Tao’s blog by Raghu Meka",
+        "Submissions verified by an AI model before publication",
+        "Designed for results authors do not want to put their names to"
+      ],
+      "opinion": true,
+      "source": {
+        "name": "What's new (Terence Tao)",
+        "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/",
+        "date": "December 8, 2026"
+      }
+    },
+    {
+      "id": "rift-mip",
+      "kicker": "Optimisation",
+      "suptitle": "Solvers",
+      "title": "An LLM that designs algorithms mid-solve beats Gurobi’s count on MIPLIB, 225 to 222",
+      "standfirst": "RIFT runs a conventional solver alongside an agent that writes instance-specific methods, and cracks 16 of the 18 problems Gurobi 14 left unsolved in an hour.",
+      "body": [
+        "Haozhen Bai, Qian Hu and Caihua Chen propose “solve-time algorithm design” for mixed-integer programming: instead of relying only on algorithms written in advance, an agent builds and runs methods tailored to the instance in front of it, within the same time budget.",
+        "Their system, RIFT, runs general-purpose MIP solving and the agent in parallel and combines their primal and dual bounds. On all 240 instances of MIPLIB 2017 Benchmark v2, anonymised and randomly permuted, with a one-hour limit and a 0.01% target gap, RIFT solved 225 instances to Gurobi 14.0’s 222, under the same local resource limits and counting all design overhead.",
+        "Gurobi was faster on the instances both solved, but RIFT solved 16 of the 18 that Gurobi did not. The authors argue the approach complements mature solvers rather than replacing them."
+      ],
+      "why": "Beating a commercial solver on a standard library, even narrowly, suggests LLMs can add value in a field built on decades of hand-tuned algorithms.",
+      "facts": [
+        "MIPLIB 2017 Benchmark v2: RIFT 225 solved, Gurobi 14.0 222",
+        "RIFT solved 16 of 18 instances Gurobi missed",
+        "Uses open-source backends and remote model inference"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.10892",
+        "date": "December 7, 2026"
+      }
+    }
+  ]
+}
