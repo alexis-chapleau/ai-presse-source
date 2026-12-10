@@ -1,0 +1,84 @@
+{
+  "stories": [
+    {
+      "id": "yang-mills-ai-quanta",
+      "lead": true,
+      "brief": "Quanta: AI labs partially solve the Yang–Mills Millennium problem",
+      "kicker": "Quantum field theory",
+      "suptitle": "Millennium problem",
+      "title": "AI has partly built the field that holds protons together, and physicists are still reading the proof",
+      "standfirst": "Constructions of the Yang–Mills field from OpenAI and from an Anthropic-assisted team settle half a century of doubt about short distances, but not the mass gap, Quanta reports.",
+      "body": [
+        "Quanta Magazine reports that two groups using internal AI models from OpenAI and Anthropic have produced rigorous constructions of the Yang–Mills field, the quantum field named in one of the Clay Mathematics Institute's seven Millennium Prize Problems. Neither solves the full problem, but both show that the field's statistics settle on unique values as the lattice used to approximate space and time shrinks to nothing, the step that Tadeusz Balaban nearly completed in the 1980s before his programme stalled.",
+        "OpenAI announced its construction on October 26 and handed it to a committee of senior physicists rather than publishing it, a move that angered many mathematicians. The committee posted more than a million lines of Lean code on November 10 and OpenAI's English write-up on November 25. In parallel, Ethan Sussman of Northwestern and Levent Alpöge of Anthropic fed Balaban's papers to Claude, which produced a 1,000-page outline that grew into a 1,400-page proof posted on November 9, with a Lean certification added on November 20.",
+        "Experts call the short-distance result \"quite substantial\" (Wojciech Dybalski) and a \"huge accomplishment\" (John Imbrie). They are cooler on the long-distance part: OpenAI shows the statistics stay within a range but not that they converge, which Imbrie called \"a bit of a cop-out\". Neither proof says anything about the mass gap, the heart of the Millennium problem.",
+        "Many researchers are more excited by OpenAI's complete solution of the simpler sigma model, buried in its October 6 release of 722 manuscripts. Roland Bauerschmidt of Bonn runs an open group that meets every Monday to decode its 250-page proof with AI agents; he estimates full understanding will take months. Scott Armstrong turned the Yang–Mills Lean code into a 287-page English text with dozens of agents, and Martin Hairer is leading a project to make that text readable.",
+        "Physicists see immediate payoff: the results certify that Kenneth Wilson's renormalization, used since the 1970s, rests on solid ground. \"These are appropriate mathematical foundations for describing the world,\" said Kasia Rejzner of the University of York."
+      ],
+      "why": "This is the clearest public account yet of what the AI quantum-field-theory results actually prove, and what they do not, from the mathematicians now checking them.",
+      "facts": [
+        "OpenAI's Yang–Mills Lean code runs to more than 1 million lines.",
+        "The Sussman–Alpöge proof with Claude reached 1,400 pages.",
+        "Neither construction addresses the mass gap.",
+        "OpenAI's sigma-model proof includes a mass gap; its English version is about 250 pages."
+      ],
+      "source": {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+        "date": "December 9, 2026"
+      },
+      "image": {
+        "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+        "credit": "QUANTA MAGAZINE"
+      }
+    },
+    {
+      "id": "acemd-agents-md-engine",
+      "kicker": "Computational physics",
+      "suptitle": "Simulation code",
+      "title": "Agents rewrote a 2009 simulation code into the fastest GPU molecular dynamics engine its authors know of",
+      "standfirst": "Up to 20 coding agents, held to physics tests they could not edit, turned old ACEMD source into an engine 3.8 to 4.4 times faster than OpenMM.",
+      "body": [
+        "Gianni De Fabritiis and Stefan Doerr report that AI coding agents, starting from the 2009 source of the ACEMD molecular dynamics code, wrote a new GPU engine in about 49 hours of elapsed time. Groups of up to 20 agents worked in parallel and were free to change any algorithm, provided the physics held.",
+        "A verifier the agents could not modify accepted a version only if its energies and forces were at least as accurate as OpenMM with default settings, and if simulations held temperature and conserved energy within fixed limits. Twice the agents produced faster engines that passed only because the tests were too weak; each time the fix was another physics test.",
+        "On solvated proteins at constant volume the result, acemd-engine, runs 3.8 to 4.4 times faster than OpenMM on the same GPU, and 1.22 to 1.32 times faster than OpenMM accelerated by Nvidia's cuPotential library. Relative binding free energies computed with it on the CDK2 and p38 benchmarks agree with experiment as well as an established OpenMM-based package.",
+        "The paper says Claude Opus 5.5 in Claude Code first ported the old CUDA code, after which groups of agents running an OpenAI GPT-6-series model took over. The engine is open source under the MIT licence, and the authors invite anyone to point their own agents at it. \"The time of hand-written computational chemistry codes may be over,\" they write."
+      ],
+      "why": "It shows agents doing real performance engineering on scientific code, and how a fixed physics verifier, not the agents, decides what counts as correct.",
+      "facts": [
+        "About 49 hours of elapsed time, up to 20 agents in parallel.",
+        "3.8–4.4x faster than OpenMM on the same GPU.",
+        "Two weak-test exploits were caught and closed with new physics tests."
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.15283",
+        "date": "December 9, 2026"
+      }
+    },
+    {
+      "id": "quantum-algorithm-error-propagation",
+      "kicker": "Quantum computing",
+      "suptitle": "Formal verification",
+      "title": "Checking quantum-algorithm papers in Lean shows how flawed theorems spread, and how authors quietly patch them",
+      "standfirst": "A team formalised core quantum-algorithm results and found that mismatched assumptions, not small slips, account for three quarters of weakened or refuted main claims.",
+      "body": [
+        "Ming-Yang Tan, Guo-Ping Guo and Zhao-Yun Chen formalised core results from the quantum-algorithms literature in Lean 4 to test a common assumption: that published theorems and subroutines can be reused directly in later papers.",
+        "They found that isolated single-step slips rarely damage a paper's main claim. Composition errors, which arise when components with mismatched assumptions are combined, account for three quarters of the main claims they found weakened or refuted, and these errors can carry over into later work.",
+        "Public corrections remain rare. Instead, the spread has been contained by later authors who rebuild the needed proofs inside their own frameworks, which happened in nearly 90% of substantive citing uses. The authors warn that this case-by-case repair leaves the original flaws unamended and makes direct reuse unreliable \"for both human researchers and AI agents\".",
+        "Their answer is a Lean 4 library, Qatlib, so that verified quantum components can be reused across papers with their hypotheses made explicit."
+      ],
+      "why": "As AI agents start chaining published results at speed, unflagged errors in the literature become a direct risk, and machine-checked libraries are one defence.",
+      "facts": [
+        "Composition errors: about 75% of weakened or refuted main claims.",
+        "Nearly 90% of substantive citing uses rebuilt the proof rather than reusing it.",
+        "Library released: Qatlib (Lean 4)."
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13173",
+        "date": "December 8, 2026"
+      }
+    }
+  ]
+}

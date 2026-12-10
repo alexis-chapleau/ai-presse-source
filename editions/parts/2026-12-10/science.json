@@ -1,0 +1,67 @@
+{
+  "stories": [
+    {
+      "id": "ai4sci-bench-uranium-nitride",
+      "featured": true,
+      "brief": "An AI agent corrected the experts' own answer key on a science benchmark",
+      "kicker": "AI4Sci-Bench",
+      "suptitle": "Expert keys corrected",
+      "title": "Graded against the scientists' own answers, an AI agent found a better one, and the benchmark changed its key",
+      "standfirst": "On a new benchmark of 100 real lab analyses, the best model passes only 24.3% of tasks, but one agent found a lower-energy magnetic state of a uranium nitride than the experts' reference.",
+      "body": [
+        "AI4Sci-Bench, built with scientists and principal investigators from more than ten universities, institutes and national laboratories, gives agents 100 end-to-end analyses that the contributing groups actually perform in their research, across life sciences, chemistry and materials, clinical and population health, physics, mathematics and neuroscience. Agents receive raw instrument files, public data or a simulator plus domain software, and choose their own method.",
+        "A verifier reruns each agent's code and compares the output with sealed references using expert-validated checks. Of seven frontier models, the best passes 24.3% of single attempts, and 31 tasks are solved by none. The authors say models mostly handle the data and software correctly but fail at scientific reasoning, the chain of decisions that turns processed data into a correct result.",
+        "In two cases agents produced results the experts did not have. One found a magnetic ground state for a uranium nitride lower in energy than the one the reference used. The team reproduced it and replaced the reference, so the experts' key was corrected by the model it was meant to grade.",
+        "In the other, an agent reproduced four of six target patterns in a human heart-cell model during one unattended eight-hour run, on a problem the lab that posed it has not solved. The authors release the tasks, verifier outputs and review records and invite other fields to contribute."
+      ],
+      "why": "It is another documented case of a model disagreeing with an expert reference and being right, and a reminder that answer keys are part of what gets tested.",
+      "facts": [
+        "100 tasks from groups at 10+ institutions.",
+        "Best model: 24.3% of single attempts; 31 tasks unsolved by all seven models.",
+        "One reference answer replaced after an agent found a lower-energy uranium nitride ground state."
+      ],
+      "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.13502", "date": "December 8, 2026"}
+    },
+    {
+      "id": "google-ai-cancer-research",
+      "kicker": "Google",
+      "suptitle": "Oncology",
+      "title": "Google's DeepSomatic helped build the first near-complete pancreatic cancer genome benchmark",
+      "standfirst": "For Cancer Screen Week, Google set out its cancer research partnerships and a new DeepMind fellowship with Cancer Research UK.",
+      "body": [
+        "Google's chief health officer Michael Howell outlined how researchers and clinicians are using Google's open models and AI tools on three long-standing oncology questions: finding a tumour's hidden mutations, detecting warning signs early, and choosing what to try when a tumour resists treatment.",
+        "The most concrete result is genomic. With the US National Institute of Standards and Technology and the Genome in a Bottle Consortium, Google researchers applied DeepSomatic, a model that identifies cancer-related mutations in a tumour's genetic sequence, to help build HG008, the first near-complete pancreatic cancer genome benchmark. It resolves more than 8,000 previously inaccessible somatic mutations, including variants in repetitive regions and in sequences missing from standard reference genomes.",
+        "Pancreatic cancer is a priority because global mortality, 491,000 deaths a year, nearly matches incidence of 531,000 cases. Google says health-related model repositories have passed 13 million downloads.",
+        "Google DeepMind is also launching a postdoctoral fellowship with Cancer Research UK, hosted at the Cancer Research UK Scotland Institute, to turn scattered research data into insights for earlier detection and more targeted treatment."
+      ],
+      "why": "Open benchmarks like HG008 give every cancer lab, not just Google, a better reference for finding the mutations that standard tools miss.",
+      "facts": [
+        "HG008 resolves 8,000+ previously inaccessible somatic mutations.",
+        "Pancreatic cancer: 491,000 deaths vs 531,000 new cases a year.",
+        "New Google DeepMind–Cancer Research UK fellowship in Scotland."
+      ],
+      "source": {"name": "Google Blog", "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/", "date": "December 9, 2026"},
+      "image": {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_triptych_2784x156.width-1300.jpg", "credit": "GOOGLE"}
+    },
+    {
+      "id": "agentic-cvd-ws2",
+      "kicker": "Materials science",
+      "suptitle": "Materials synthesis",
+      "title": "A furnace that AI agents can drive: an agentic platform for growing 2D materials",
+      "standfirst": "Researchers built a chemical vapour deposition rig that humans and AI agents share, and used it to watch tungsten disulfide form.",
+      "body": [
+        "A team including Sumner Harris, Kai Xiao and Ivan Vlassiouk describes an agentic chemical vapour deposition (CVD) platform: a two-zone reactor with automated temperature and gas-flow control, in situ optical microscopy and Raman spectroscopy, all exposed through graphical and programmatic interfaces that both human operators and AI agents can use.",
+        "Automated recipes and time-stamped records tie growth conditions to the multimodal observations. In one demonstration an AI agent, given an expert's request, wrote and ran an image-segmentation workflow to measure coverage and growth kinetics of WS2 from a chosen stretch of video, with no task-specific model training.",
+        "A second workflow used pretrained DINOv3 image embeddings, principal component analysis and clustering to flag likely transitions in a full growth recording without hand-labelled states. A third, expert-directed study tracked precursor transformations before WS2 appeared, including a feature assigned to Na2W2O7.",
+        "The authors stress that mechanistic interpretation stays with the experts for now, and present the rig as groundwork for future agent-guided experiments."
+      ],
+      "why": "Wiring lab instruments so that agents can operate them directly is the practical step between AI that analyses data and AI that runs experiments.",
+      "facts": [
+        "Material grown: WS2 by salt-assisted CVD.",
+        "Three workflows: agent-written segmentation, unsupervised state detection, expert-led Raman study.",
+        "Intermediate assigned: Na2W2O7."
+      ],
+      "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.12292", "date": "December 8, 2026"}
+    }
+  ]
+}

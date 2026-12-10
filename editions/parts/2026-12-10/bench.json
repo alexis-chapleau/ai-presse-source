@@ -1,0 +1,52 @@
+{
+  "stories": [
+    {
+      "id": "cooperation-bench",
+      "kicker": "Scale AI",
+      "suptitle": "Agents at work",
+      "title": "Agents can use 287 office tools, but they still don't ask, wait or tell",
+      "standfirst": "On Cooperation Bench, where an agent covers for an absent employee with live colleagues, the best of 22 models reliably solves only 38.7% of tasks.",
+      "body": [
+        "Cooperation Bench, from a team including Scale AI researchers, tests what most agent benchmarks skip: working with other people. In each task an employee is away and leaves one request behind. The agent takes over their accounts and must finish the job with live colleagues who take minutes to reply and hold information it can learn only by asking, while the clock runs at real speed and new messages keep arriving.",
+        "The benchmark has 75 tasks (25 public, 50 private) set in one simulated property-management company with 11 office services and 287 tools. The work is long: a median of 217 tool calls, up to 2,449 in passing runs and 5,557 in the longest run.",
+        "The authors tested 22 models from 12 providers, three runs per task. The best reliably solved 38.7%. Failures fall into three kinds: agents do not ask, do not wait, and do not tell. Not asking is the most common failure in 69 of the 75 tasks.",
+        "The two leading models score almost the same but fail differently: Claude Fable 5.2 mostly does not ask, while GPT-6.2 Astra mostly does not tell. The 25 public tasks are on Hugging Face."
+      ],
+      "why": "As agents take over office work, the bottleneck is shifting from tool use to coordination with people, which current models handle poorly.",
+      "facts": [
+        "75 tasks, 287 tools, 11 office services.",
+        "Best model: 38.7% solved reliably over three runs.",
+        "Not asking: top failure in 69 of 75 tasks."
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.15271",
+        "date": "December 9, 2026"
+      }
+    },
+    {
+      "id": "epoch-ebr-bench",
+      "kicker": "Epoch AI",
+      "suptitle": "Learning from practice",
+      "title": "Gemini 4 Carbon learns a board game from practice almost as well as people do",
+      "standfirst": "On Epoch AI's EBR-bench, Gemini 4 Carbon gained 80% as much from eight practice rounds of Earthborne Rangers as the average human player.",
+      "body": [
+        "Epoch AI's EBR-bench measures how much models improve with practice at the board game Earthborne Rangers, The Decoder reports. After eight unscored practice rounds, Gemini 4 Carbon completed 7.2 more objectives than without practice; the 13 human players averaged nine more, putting the model at 80% of the human gain.",
+        "By November 2026, Gemini 4 Neon and Claude Fable 5.2 had gained 5.0 and 4.4 objectives respectively, GPT-5.6 Sol 2.4 and Claude Fable 5 just 1.3.",
+        "Like people, models discover the game's objectives by trial and error. Earlier models often failed to improve because their notes tracked irrelevant details, and they skipped their notes 15% of the time after their conversation history was compressed. Newer models find tasks 62% more efficiently, update their notes four times as often and almost always check them after compression.",
+        "Epoch notes the test's limits: current models already complete 15 to 18 of the 21 objectives without practice, and because their weights stay fixed, the benchmark measures how well they accumulate facts more than how their play improves. It plans new tests to address that."
+      ],
+      "why": "Learning from experience within a task is a key missing skill for long-running agents, and note-taking models are closing in on humans at it.",
+      "facts": [
+        "Gemini 4 Carbon: +7.2 objectives vs +9 for humans.",
+        "Fable 5.2: +4.4; Gemini 4 Neon: +5.0; GPT-5.6 Sol: +2.4.",
+        "21 objectives in total; models start at 15–18."
+      ],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+        "date": "December 9, 2026"
+      }
+    }
+  ]
+}

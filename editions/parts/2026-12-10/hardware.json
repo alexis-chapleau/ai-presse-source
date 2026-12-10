@@ -1,0 +1,91 @@
+{
+  "stories": [
+    {
+      "id": "nvidia-10q-warnings",
+      "brief": "Nvidia's late 10-Q: 11 risk factors, possible material export fines",
+      "kicker": "Nvidia",
+      "suptitle": "Delayed filing",
+      "title": "Nvidia's delayed quarterly filing warns of material export fines and $118bn in neocloud guarantees",
+      "standfirst": "The 10-Q lists 11 risk factors, up from three, and moves from describing possible problems to admitting existing ones.",
+      "body": [
+        "Nvidia filed its delayed 10-Q with the SEC on Wednesday, with 11 substantial risk-factor warnings compared with three the previous quarter, TechCrunch reports. Several now describe problems that already exist rather than ones that might arise.",
+        "The company repeated that its internal financial controls \"should no longer be relied upon\" and warned it might have to restate results. It mentions exports more than 80 times, singles out sales to Taiwan, which it is still reviewing, and says \"potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.\" New rules also require licences for Brazil, Indonesia, Malaysia, Singapore and Thailand.",
+        "Nvidia says its neocloud partners have struggled to raise money and secure land and power, and that it has agreed to buy their capacity if they cannot sell it; it disclosed $118 billion in accrued guarantees in November. For the first time it gave a China figure: $2.4 billion in H200 revenue, offset by a $0.4 billion charge for unsold inventory. The filing also lists damage from Jensen Huang's personal scandals as a risk.",
+        "Huang faces a closed-door hearing before the House intelligence committee on Thursday, his fourth committee appearance since last week, the Guardian reports. Nvidia has also cut his salary to $1."
+      ],
+      "why": "The world's key AI chip supplier is now formally telling investors that export compliance, its controls and its customers' financing are live problems.",
+      "facts": [
+        "Risk factors: 11, up from 3.",
+        "Accrued neocloud guarantees: $118bn (disclosed November).",
+        "H200 China revenue: $2.4bn; excess-inventory charge: $0.4bn."
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "date": "December 9, 2026"
+      },
+      "extra_sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+        }
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+        "credit": "TECHCRUNCH"
+      }
+    },
+    {
+      "id": "broadcom-xpu-sparse-cores",
+      "kicker": "Broadcom",
+      "suptitle": "Custom silicon",
+      "title": "\"Why do you bother to multiply zeros?\": Broadcom bets labs will abandon general-purpose GPUs",
+      "standfirst": "AI semiconductor revenue rose 245% to $22.3 billion in the quarter, and Broadcom expects $125 billion from AI products next year.",
+      "body": [
+        "Broadcom CEO Hock Tan argued on the company's fourth-quarter earnings call that AI model makers increasingly cannot afford general-purpose GPUs, because custom chips do less wasted work. In mixture-of-experts models, he said, many matrix multipliers hold zeros. \"Why do you bother to multiply zeros?\" Broadcom's designs add \"sparse cores\" that bypass them.",
+        "The pitch is selling. AI semiconductor revenue rose 245% year on year to $22.3 billion in the quarter and topped $50 billion for the year. Broadcom forecast $125 billion in AI product sales next financial year, which The Register calculates would make its AI silicon business about a quarter the size of all of Nvidia.",
+        "Most of that comes from a handful of clients. Broadcom shipped its first custom accelerators, which it calls XPUs, to one frontier-model developer in 2024, has added another model-making client each year since, and expects to exit 2028 with five. Tan said each generation is more complex and carries a higher price.",
+        "The XPUs also pull in networking sales; Tan said a seventh-generation, 200-terabit Tomahawk switch is due by the end of 2027. Company revenue for the year reached $106.5 billion, up 67%."
+      ],
+      "why": "If frontier labs move to custom accelerators, Nvidia's grip on AI compute loosens, and a few chip designers gain leverage over the biggest labs.",
+      "facts": [
+        "Q4 AI semiconductor revenue: $22.3bn (+245%).",
+        "Next-year AI revenue forecast: $125bn.",
+        "Custom-XPU model-maker clients: expected five by end of 2028."
+      ],
+      "source": {
+        "name": "The Register",
+        "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+        "date": "December 10, 2026"
+      }
+    },
+    {
+      "id": "minimax-mflashkv",
+      "kicker": "MiniMax",
+      "suptitle": "Memory bottleneck",
+      "title": "MiniMax open-sources a way to keep an AI model's memory on cheap SSDs instead of scarce HBM",
+      "standfirst": "MFlashKV lets an accelerator read and write flash directly; MiniMax says $1.25-per-GB SSDs matched $220-per-GB HBM on time per token.",
+      "body": [
+        "Chinese AI lab MiniMax has open-sourced MFlashKV, an NVMe input/output engine that moves a model's key-value (KV) cache, the running record of a conversation that saves the model from rereading everything for each new token, from high-bandwidth memory onto SSDs, Tom's Hardware reports. HBM is expensive and in limited supply in China.",
+        "MFlashKV lets an AI chip send commands straight to the drive with no CPU or operating system involved in each read. KV cache needs grow with context length and the number of simultaneous users, so memory rather than compute often limits how many people one chip can serve.",
+        "In MiniMax's own testing and estimates, $1.25-per-GB SSDs matched $220-per-GB HBM on time per token in a 768-session test of its new M4 model, a cost gap of about 176 times. Normally, spilling to slower storage sharply increases response times.",
+        "The move follows DeepSeek and Alibaba, which shifted n-gram lookup tables off the GPU into RAM; MiniMax goes further by moving the cache itself to flash."
+      ],
+      "why": "Software that substitutes cheap flash for HBM eases one of the main hardware chokepoints that export controls were meant to tighten.",
+      "facts": [
+        "SSD at $1.25/GB vs HBM at $220/GB (MiniMax figures).",
+        "Test: 768 concurrent sessions on MiniMax M4.",
+        "Released as open source."
+      ],
+      "source": {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+        "date": "December 9, 2026"
+      },
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/iiEXxiaNA2w8p5EDybK7sQ-2560-80.jpg",
+        "credit": "TOM'S HARDWARE"
+      }
+    }
+  ]
+}

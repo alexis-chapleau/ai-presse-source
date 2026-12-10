@@ -1,10 +1,39 @@
 # Le Quotidien IA — state
 
 ## Last issue
-- Number: 44
-- Date: 2026-12-09
+- Number: 45
+- Date: 2026-12-10
 
 ## Stories used (last 7 editions)
+
+### 2026-12-10 (No. 45)
+- LEAD [Physics] Quanta: AI partially solves Yang–Mills (OpenAI + Sussman–Alpöge/Claude constructions; sigma model) — https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+- [Physics] acemd-engine: agents write fastest GPU MD engine (arXiv) — https://arxiv.org/abs/2612.15283
+- [Physics] Error propagation across quantum algorithm papers, Lean/Qatlib (arXiv) — https://arxiv.org/abs/2612.13173
+- [Models] OpenAI internal model engineering-design 0.26→0.52 (The Decoder) — https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/
+- [Models] Gemini business agent global + minis; Muse in Messenger (Google Blog; Decoder; TechCrunch) — https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+- [Safety] AISI: AI systems becoming harder to monitor (AISI, ~Dec 3) — https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor
+- [Safety] AISI human influence review, 80,000 participants (AISI) — https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people
+- [Safety] ChatGPT violence interventions (The Verge; OpenAI) — https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
+- [Cyber] AI attacks on 17 states' unemployment systems (Guardian/AP/WaPo) — https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems
+- [Cyber] AISI: Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges (AISI; Register) — https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+- [Cyber] Dragos Turntag, Iran water-utility malware likely AI-coded (Wired) — https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/
+- [Doom] Warren: jail for AI execs, ban self-improving models (Guardian) — https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time
+- [Doom] MIT TR checks AI 2027, Kokotajlo "roughly on track" — https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
+- [Doom] Hawley data-centre moratorium bill; Amodei "very glad" (TechCrunch) — https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/
+- [Hardware] Nvidia delayed 10-Q: 11 risk factors, material export fines (TechCrunch; Guardian Huang House Intel) — https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+- [Hardware] Broadcom AI semis $22.3bn (+245%), $125bn forecast (The Register) — https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779
+- [Hardware] MiniMax MFlashKV KV cache on SSD (Tom's Hardware) — https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost
+- [Bench] Cooperation Bench, best 38.7% (arXiv) — https://arxiv.org/abs/2612.15271
+- [Bench] Epoch EBR-bench, Gemini 4 Carbon practice gains (The Decoder) — https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/
+- [Math] Lemley BDRS counterexamples via four GPT-6.1 Sol agents (arXiv) — https://arxiv.org/abs/2612.15340
+- [Math] Deya cubic NLS white noise, OpenAI+Anthropic models (arXiv) — https://arxiv.org/abs/2612.12903
+- [Math] Gasbarri "The risk of an AI religion in mathematics" (arXiv) — https://arxiv.org/abs/2612.15070
+- [Science] AI4Sci-Bench; agent corrected uranium nitride reference (arXiv) — https://arxiv.org/abs/2612.13502
+- [Science] Google cancer research / DeepSomatic HG008 (Google Blog) — https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/
+- [Science] Agentic CVD platform for WS2 growth (arXiv) — https://arxiv.org/abs/2612.12292
+- Featured: unemployment-systems-ai-attacks (cyber), warren-jail-ai-executives (doom), ai4sci-bench-uranium-nitride (science). Quote: Seiberg "You and I can talk in half a year, and the conversation will be completely different." Number: 17 (states' unemployment systems).
+- arXiv IDs used: 2612.15283, 2612.13173, 2612.15271, 2612.15340, 2612.12903, 2612.15070, 2612.13502, 2612.12292
 
 ### 2026-12-09 (No. 44)
 - [Models] Google Nano Banana 3 layers/SVG (The Decoder) — https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/
@@ -252,6 +281,8 @@ Last status: NEW (2026-12-05)
 
 - Dec 8: NOCHANGE. openai/math unchanged since Dec 5 merge (300/719 formalised); oai-math-revised no PRs after #94. No expert verdict yet on exotic four-spheres (Magica: Lean proof covers existence only, different argument). Related used (not OpenAI): Babai minimal Cayley graphs from ChatGPT-6 Astra construction (2612.08869); Banks exposition of Alpöge–Claude RH for Dirichlet L (2612.09198).
 - Dec 9: NEW. Asok–Dubouloz–Wendt–Wittich (arXiv 2612.13509, Dec 8) generalise a counterexample to biregular cancellation "proposed by OpenAI" to every dim >= 4 (unverified whether it is from the 722-manuscript release). openai/math unchanged since Dec 5 merge (300/719); oai-math-revised no PRs after #94. Alpöge new number-theory claims (41 Lean files, all sorry per Waterloo) used in math section.
+- Dec 10: NEW. Quanta (Dec 9): sigma-model proof from the Oct 6 release seen by experts as the key result; Bauerschmidt open group decoding the 250-page text with agents (months). openai/math unchanged since Dec 5 merge (300/719); oai-math-revised no PRs after #94.
+
 ## Dossier 2 — Astra pushes back on experts (TheoPhysEval)
 Facts: OpenAI GPT-6 Astra (announced ~2026-09-03; "critical" cyber under preparedness framework). TheoPhysEval, arXiv 2610.16733, 35 authors (ICTS, Harvard, KU Leuven, Google DeepMind…), coordinated by Suvrat Raju; 50 unpublished research problems, 11 subfields. Initial Astra score "late eighties"; Astra insisted; experts found subtle errors (e.g. sign errors) in their reference solutions; corrected → 49/50 (98%) in Codex with web; Opus 5.5 92%, Gemini 3.8 Flash 68%; no-web both 92%; <$3/problem. Unverified: which problems, exact pre-correction score.
 Timeline:
@@ -306,8 +337,10 @@ Last status: NOCHANGE (2026-12-05)
 
 - Dec 8: no change (TheoPhysEval v3 absent, still v2, 49/50; yang-mills-group/YM no commits since Nov 25). Related physics used: Thomson-problem minima with LLM operators (2612.09066), weather-model weight editing (2612.11187).
 - Dec 9: no change (TheoPhysEval still v2, 49/50; yang-mills-group/YM no commits since Nov 25). Related: GPT-6.2 Astra+Codex tops RSI-Exam 48.7/100.
+- Dec 10: no change (TheoPhysEval still v2, v3 404; yang-mills-group/YM no commits since Nov 25; hairer/humanise-yang-mills last merge #509 Dec 2). Related: Quanta Yang–Mills feature (lead); AISI monitorability post (GPT-6 Astra 40-min no-CoT maths).
 
 ## Notes for next run
+- Dec 10 run (No. 45): all 11 part files written, 0 fallbacks. Follow up: Anthropic pretraining-misalignment study on internal "Model 4" (Decoder Dec 10 paywalled; primary not found on alignment.anthropic.com or anthropic.com/research index); CIA sharing China AI intelligence with labs (Decoder citing WaPo); Huang House Intel hearing outcome (Dec 10); Lutnick Senate banking Dec 17; California ASSURE Act / SB 27 progress; unemployment-attack scope (DoL statement); New Scientist Alpöge eight-claims reactions (Sutherland, Daw, Bartel) not used. Uncovered: Anthropic Fellows "HHH robots" (Haiku 5.5 brings toddler knife 30/100; date unknown) and "neuron basis" posts; OpenAI watermark textGrain unreliable (Decoder); Meta Universal Brain Model (Decoder); ClickFix installs OpenCode agent (Bleeping); gVisor 4-flaw escape (THN); Pelleriti–Pokutta spanning-tree extension complexity Lean (2612.14834, AI use unstated); Valkai $1.5B; Microsoft "AI veering off course" (Tom's HW, overlaps Brad Smith Dec 9). Workflow: scripts in AppData\Local\Temp\qia-1210 (flt.py Dec 9-10, arx.py cutoff 2026-12-08). Webflow og:image hex IDs on aisi.gov.uk encode Unix time (e.g. 6b17dd47 ≈ Dec 9) — useful to date AISI posts.
 - Dec 9 run (No. 44): all 11 part files written, 0 fallbacks. Follow up: which paper/manuscript is OpenAI's biregular cancellation counterexample (check 2612.13509 refs); Alpöge proofs release; NYT ECC report details and OpenAI/Google responses to cryptanalysis filters; California AB 1/SB 27/SB 11 progress; NDAA export-control vote; Huang classified House Intel briefing Thu Dec 10; Nvidia 10-Q; UK National Cyber Action Plan (Record, Dec 9) not covered. Uncovered: AISI persuasion review (Decoder paywalled, find AISI primary), Decoder Sinclair anti-aging (paywalled), SQLite 3.55 AI-assisted release (Register), Nature "plan for AI suffering", Meta Muse Wonder Full (date unknown), Semafor bipartisan AI model tracing bill, Fortra details. Workflow: scripts in AppData\Local\Temp\qia-1209 (flt.py set to Dec 8-9, arx.py cutoff 2026-12-07).
 - Dec 8 run (No. 43): all 11 part files written, 0 fallbacks. Follow up: Nvidia 10-Q expected Wed Dec 9 (Semafor); UK National Cyber Action Plan Dec 9; BN254/BLS12-381 Ethereum fallout and which algorithms the OpenAI/Anthropic weaknesses affect; Reuters/Axios crypto-research pause confirmations; exotic four-spheres expert verdicts; techxplore 403s (Altman cryptography, Amodei pause, OpenAI/Anthropic "speedometers", California slow-AI laws) — find primary sources. Uncovered: Wired White Circle $60M (ex-Anthropic Shilov); NHN Cloud Korea national AI datacenter breach via Nvidia driver (Register Dec 8); Ethereum BLS12-381; Import AI 484 Google cell LLM; LW "Current AIs beat you on benchmarks", "Alignment might be hard for us and easy for them"; arXiv PRISM crystal structure 2612.11138, TxRCA-Bench 2612.10624, Terminal-Bench-Science 2612.11203, Polyconvex with Claude 2612.09144. Workflow: scripts copied from qia-1207b into session scratchpad (feeds.py, feeds2.py, dos.py, arx.py cutoff 2026-12-05, flt.py Dec 7-8, ex.py, th2.py for Tom's HW, abs.py, sect.py).
 - Dec 7 run: Write calls for math.json, physics.json, science.json were stopped by a safety classifier mid-response; merge used FALLBACK placeholders. Next run: write each section in its own separate response/tool call. Follow up: Poincaré expert checks, Alpöge 4D results, Semafor White House auditor deadline Dec 31 (six labs), Jaan Tallinn BBC pause call (TNW), Altman "singularity near / shared limits" (TNW), MiniMax M4 weights, NSA clearance rule details, UK National Cyber Action Plan Dec 9. Workflow: AppData\Local\Temp\qia-1207b (same scripts).
