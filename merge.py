@@ -51,7 +51,7 @@ def load(path):
 def previous_editions(date):
     out = []
     for p in sorted(glob.glob(os.path.join(ED, "????-??-??.json")), reverse=True):
-        if os.path.basename(p)[:10] < date:
+        if os.path.basename(p)[:10] <= date:  # <= so a same-day re-run builds on that morning's edition
             d = load(p)
             if d:
                 out.append(d)
