@@ -25,7 +25,7 @@ A complete summary of the project as of **October 22, 2026**, written so a new C
 | `.cache\og-images.json` | project folder | Cache of each source page's preview image (og:image). |
 | `site\` | project folder | **The only thing on GitHub.** Private repo `github.com/alexis-chapleau/ai-presse`, branch `master`. Contains `index.html` (newest edition), `editions\`, `archive.html`, `manifest.webmanifest`, `icons\`, `_headers`, `robots.txt`. |
 | Hosting | Cloudflare (a Worker built from the GitHub repo) | Rebuilds automatically on every push to `master`. |
-| Privacy | Cloudflare Zero Trust → Access app `ai-presse` | Covers the production and preview URLs; a policy allows only listed emails; sessions last 2 weeks. |
+| Privacy | Password gate: a Cloudflare Worker in the `ai-presse` repo (`wrangler.jsonc`, `worker/index.js`) | Replaced the Access app in December 2026 so colleagues can read it. One shared password; the browser remembers it for 400 days, renewed on every visit. See `README-password.md` in that repo. render.py never touches those files. |
 | Phone | Safari → Share → Add to Home Screen | Opens full screen with the red "IA." icon. |
 
 > **Two repos.** The project folder itself is a **source repo** (branch `main`, private): `render.py`, `SCHEMA.md`, `state.md`, `editions\*.json`, this brief, and `task\daily-ai-newsletter.SKILL.md`. That last file is a snapshot of the scheduled task's prompt; recreate the task from it on a new machine. Its `.gitignore` excludes `site\` (the published repo, cloned separately), the generated HTML and caches. To rebuild elsewhere: clone the source repo, clone `ai-presse` into `site\` inside it, run `python render.py editions\<latest>.json`, and recreate the scheduled task from the snapshot (update the paths).
@@ -55,11 +55,12 @@ Cloudflare: push → build → live behind Access
 **Key design decision:** **content is separate from layout.** Claude writes only JSON, and `render.py` owns all the HTML and CSS, so every edition looks identical. To change the look, edit `render.py` only.
 
 ### Sections (in this order; key, name, colour, decorative glyph)
-`models` New Models #FFAF00 "LLM" · `safety` AI Safety #5A79A0 "AI" · `cyber` Cyber #D25F68 "</>" · `doom` Doom Watch #840132 "p(doom)" · `hardware` Hardware #207FB7 "GPU" · `bench` Benchmarks #14A574 "%" · `math` Mathematics #A05FA8 "∑" · `physics` Physics #FF6C00 "Ψ" · `science` AI Science #6B9500 "DNA"
+`models` New Models #FFAF00 "LLM" · `practical` Practical AI #0E8C8C "how-to" · `eng` AI for Engineers #5B4FB5 "git" · `safety` AI Safety #5A79A0 "AI" · `cyber` Cyber #D25F68 "</>" · `doom` Doom Watch #840132 "p(doom)" · `hardware` Hardware #207FB7 "GPU" · `bench` Benchmarks #14A574 "%" · `math` Mathematics #A05FA8 "∑" · `physics` Physics #FF6C00 "Ψ" · `science` AI Science #6B9500 "DNA"
 
-The colours are La Presse's real section colours, taken from their stylesheets.
+The colours are La Presse's real section colours, taken from their stylesheets (Practical AI and AI for Engineers, added December 2026, use two extra colours).
 
-### Two ongoing "Dossiers" (always present, with a timeline that grows each day)
+### Ongoing "Dossiers" (listed in state.md, always present, with a timeline that grows each day)
+Since December 11, 2026: `ai-cryptanalysis` (cyber), `nvidia-huang-affair` (hardware), `pause-push` (doom). Until then the two dossiers were:
 - **`openai-math`:** OpenAI's October 2026 release of 722 AI-generated maths manuscripts (github.com/openai/math): withdrawals, Lean-verification problems, mathematicians' reactions. You call it "the OpenAI 700-page maths paper". No single ~700-page paper was found; the longest manuscript is 199 pages.
 - **`astra`:** GPT-6 Astra on TheoPhysEval (arXiv 2610.16733), 50 unpublished physics problems. The model stuck to its answers, the experts found errors in their own answer keys, and the corrected score was 49/50. Related: the Grad's-conjecture counterexamples in plasma physics.
 

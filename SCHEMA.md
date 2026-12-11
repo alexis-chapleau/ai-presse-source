@@ -19,7 +19,7 @@ That writes `editions/YYYY-MM-DD.html` and copies it to `latest.html`. The rende
   "stories": [
     {
       "id": "openai-monitors",            // unique kebab-case; used for the article page anchor
-      "section": "safety",                // models | safety | cyber | doom | hardware | bench | math | physics | science
+      "section": "safety",                // models | practical | eng | safety | cyber | doom | hardware | bench | math | physics | science
       "lead": true,                       // exactly ONE story is the lead (À la une)
       "featured": true,                   // 3 stories (not the lead, ideally 3 different sections) shown in the row under the hero
       "brief": "Short one-line headline for the En bref sidebar",   // optional; 5–7 stories should have one
@@ -39,9 +39,9 @@ That writes `editions/YYYY-MM-DD.html` and copies it to `latest.html`. The rende
 
   "dossiers": [
     {
-      "id": "openai-math",
-      "section": "math",
-      "title": "OpenAI's 722-manuscript maths dump: what holds up?",
+      "id": "ai-cryptanalysis",
+      "section": "cyber",
+      "title": "The AI cryptography scare: what the labs found, and who is reacting",
       "status": "new",                    // "new" (development in the last ~48 h) or "nochange"
       "update": "What is new today (or a one-line recap if nothing changed).",
       "background": ["Paragraph", "…"],   // what the story is, including anything that could not be verified
@@ -56,5 +56,5 @@ That writes `editions/YYYY-MM-DD.html` and copies it to `latest.html`. The rende
 
 Rules:
 - Each section should have 2–5 stories. If a section has no fresh news, include one story saying so that points to the most recent relevant item.
-- The two dossiers `openai-math` (section math) and `astra` (section physics) are always present.
+- The dossiers listed in state.md under "## Dossiers" are always present (one object each, same id every day).
 - Every URL must be a real http(s) link taken from research; never invent one.

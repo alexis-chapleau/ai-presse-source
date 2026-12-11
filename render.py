@@ -25,6 +25,8 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 # name, colour (La Presse section palette), decorative glyph for image-less panels
 SECTIONS = {
     "models":   ("New Models",  "#FFAF00", "LLM"),
+    "practical": ("Practical AI", "#0E8C8C", "how-to"),
+    "eng":      ("AI for Engineers", "#5B4FB5", "git"),
     "safety":   ("AI Safety",   "#5A79A0", "AI"),
     "cyber":    ("Cyber",       "#D25F68", "</>"),
     "doom":     ("Doom Watch",  "#840132", "p(doom)"),
@@ -207,7 +209,7 @@ def front(data, stories, dossiers, wx):
 
     # dossiers band (La Presse black "grouped" row)
     if dossiers:
-        out.append('<section class="band"><div class="wrap"><h2 class="band__title">Dossiers · Ongoing stories</h2><div class="band__grid">')
+        out.append(f'<section class="band"><div class="wrap"><h2 class="band__title">Dossiers · Ongoing stories</h2><div class="band__grid{" band__grid--3" if len(dossiers) >= 3 else ""}">')
         for d in dossiers:
             status = ('<span class="status status--new">New today</span>' if d.get("status") == "new"
                       else '<span class="status">No change</span>')
@@ -563,6 +565,8 @@ a:hover>.vis img{transform:scale(1.03)}
 .dcard__body h3{font:800 22px/1.3 var(--head);margin:0 0 10px}.dcard__body h3 a:hover{text-decoration:underline}
 .dcard__body p{font:300 15px/1.55 var(--head);color:#d4d4d4;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .dcard .card__badges{margin-top:0}
+.band__grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}.band__grid--3 .dcard{grid-template-columns:minmax(0,1fr);gap:14px}
+.band__grid--3 .dcard__body h3{font-size:20px}
 .status{display:inline-block;background:#555;color:#fff;font:700 10.5px var(--ui);text-transform:uppercase;letter-spacing:.08em;padding:4px 7px;border-radius:3px;margin-right:8px;vertical-align:1px}
 .status--new{background:var(--red)}
 /* --- quote --- */

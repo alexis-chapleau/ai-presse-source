@@ -5,13 +5,17 @@ Usage:  python merge.py YYYY-MM-DD
 Reads   editions/parts/YYYY-MM-DD/
           header.json          {"date_long", "issue", "generated_at", "quote", "number"}   (all optional)
           <section>.json       {"stories": [ ...story objects as in SCHEMA.md... ]}
-                               one file per section: models safety cyber doom hardware bench math physics science
+                               one file per section: models practical eng safety cyber doom hardware bench math physics science
           dossier-<id>.json    {"status", "update", "timeline_add": [...], "background_add": [...]}
                                optional "title", "image", "background" (full replacement)
+                               The dossiers are the previous edition's, plus any dossier-<id>.json present.
+                               A new dossier's part file must also give "section" and "title".
+                               To drop a dossier, list its id in editions/parts/<date>/drop-dossiers.txt.
 Writes  editions/YYYY-MM-DD.json  (then run render.py on it as usual)
 
 Anything missing or unreadable is replaced by a fallback so the edition still publishes:
   - a missing section gets one "no update today" story pointing to that section's most recent story
+    (a section that has never had a story is simply left out)
   - a missing dossier is carried over from the previous edition with status "nochange"
   - a missing header is rebuilt from the date and the previous issue number
 Every fallback is listed in the output (lines starting with FALLBACK) so the run can report it.
@@ -20,11 +24,11 @@ import sys, os, json, glob, datetime
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ED = os.path.join(BASE, "editions")
-SECTIONS = ["models", "safety", "cyber", "doom", "hardware", "bench", "math", "physics", "science"]
-NAMES = {"models": "New Models", "safety": "AI Safety Research", "cyber": "AI and Cybersecurity",
+SECTIONS = ["models", "practical", "eng", "safety", "cyber", "doom", "hardware", "bench", "math", "physics", "science"]
+NAMES = {"models": "New Models", "practical": "Practical AI", "eng": "AI for Engineers",
+         "safety": "AI Safety Research", "cyber": "AI and Cybersecurity",
          "doom": "Doom Watch", "hardware": "AI Hardware", "bench": "Benchmarks",
          "math": "Mathematics", "physics": "Physics", "science": "AI Science"}
-DOSSIERS = ["openai-math", "astra"]
 notes = []
 
 
@@ -126,17 +130,25 @@ def main():
 
     # dossiers
     old = {d["id"]: d for d in prev.get("dossiers", [])}
+    drop = set((open(os.path.join(parts, "drop-dossiers.txt"), encoding="utf-8").read().split()
+                if os.path.exists(os.path.join(parts, "drop-dossiers.txt")) else []))
+    ids = [d for d in old if d not in drop]
+    ids += [os.path.basename(p)[8:-5] for p in sorted(glob.glob(os.path.join(parts, "dossier-*.json")))
+            if os.path.basename(p)[8:-5] not in ids and os.path.basename(p)[8:-5] not in drop]
     dossiers = []
-    for did in DOSSIERS:
-        base = json.loads(json.dumps(old.get(did, {"id": did, "section": "math" if did == "openai-math" else "physics",
-                                                     "title": did, "background": [], "timeline": []})))
+    for did in ids:
         part = load(os.path.join(parts, "dossier-%s.json" % did))
+        if did not in old and not (isinstance(part, dict) and part.get("section") and part.get("title")):
+            note("new dossier %s: part file lacks section or title, skipped" % did)
+            continue
+        base = json.loads(json.dumps(old.get(did, {"id": did, "section": (part or {}).get("section"),
+                                                     "title": did, "background": [], "timeline": []})))
         if not isinstance(part, dict) or not part.get("update"):
             base["status"] = "nochange"
             base["update"] = "No update in today’s edition. " + (base.get("update") or "")
             note("dossier %s: carried over unchanged" % did)
         else:
-            for k in ("status", "update", "title", "image", "background"):
+            for k in ("status", "update", "title", "image", "background", "section"):
                 if k in part:
                     base[k] = part[k]
             base["background"] = base.get("background", []) + list(part.get("background_add") or [])
