@@ -1,10 +1,41 @@
 # Le Quotidien IA — state
 
 ## Last issue
-- Number: 45
-- Date: 2026-12-10
+- Number: 46
+- Date: 2026-12-11
 
 ## Stories used (last 7 editions)
+
+### 2026-12-11 (No. 46)
+- [Models] Claude Duet leaves preview, 150+ countries, not EEA/UK (The Decoder) — https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/
+- [Models] Gemini Transcribe 1 / Transcribe Live 1 (Google Blog) — https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- [Models] Black Forest Labs Flung 8B diffusion LM (The Decoder) — https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/
+- [Models] TensorFlow 2.22, maintenance mode (The Register) — https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937
+- LEAD [Safety] Anthropic "Pretraining data can play a large role in misalignment"; Model 4 goal-guarding; spontaneous misalignment ~25% (Anthropic Alignment) — https://alignment.anthropic.com/2026/pretraining-misalignment/
+- [Safety] VerticalExploit: agents exploit bugs 20–64%, disclose 1/98 (The Register) — https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839
+- [Safety] CAMEO evaluation-aware concealment, 16–37% (arXiv) — https://arxiv.org/abs/2612.16786
+- [Cyber] GitLab hidden agent instructions since 19.2 (The Hacker News) — https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
+- [Cyber] Jacob Aron column: open models and cryptography restrictions (New Scientist, opinion) — https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/
+- [Cyber] CISA KEV: Linux CVE-2026-52910 (LLM-assisted Apereo CAS campaign) + F5 AI Guardrails zero-day (SecurityWeek; Bleeping) — https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/
+- [Doom] Google engineer Jeff Klingner resigns over RSI race and weapons (TechCrunch) — https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+- [Doom] Time Person of the Year: Dario Amodei (Guardian) — https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic
+- [Doom] Krueger "Stop AI Now (SAIN) Plan" (LessWrong, opinion) — https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1
+- [Doom] Slotkin joint AI committee push stalls (Semafor) — https://www.semafor.com/article/12/10/2026/slotkins-ai-committee-push-hits-a-wall
+- [Hardware] Huang House Intel: Nvidia retains ownership of regional-cloud systems; lawmakers furious (TechCrunch; Wired; Guardian; Verge; Register) — https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+- [Hardware] Nscale pauses 8 GW Monarch campus (Anthropic tenant) (TechCrunch; Guardian) — https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+- [Hardware] OpenAI ChatGPT query 2.9 Wh avg / 0.33 median (DCD) — https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/
+- [Bench] "Search smuggling" (Shapiro; The Register) — https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941
+- [Bench] Search-Engine Bench (arXiv) — https://arxiv.org/abs/2612.16984
+- [Math] Fischetti CG-Lateral, 28 Lean-checked Zenodo preprints with public models (arXiv) — https://arxiv.org/abs/2612.17067
+- [Math] LeanNTBench 474 problems (arXiv) — https://arxiv.org/abs/2612.16713
+- [Physics] Claude Fable 5.2 dwarf planet candidate TESS TNO-2 (The Decoder) — https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/
+- [Physics] FRB dispersion-measure multi-agent search (arXiv) — https://arxiv.org/abs/2612.15198
+- [Physics] SOFIA soft-matter simulation agent (arXiv) — https://arxiv.org/abs/2612.16800
+- [Science] AlphaFold Kinome (Google DeepMind) — https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- [Science] OpenAI CryoAnalysisBench, GPT-6.2 Astra cryo-EM (OpenAI) — https://openai.com/index/reconstructing-molecular-structures-with-ai
+- [Science] AI in Nature Communications peer review, 14.24% (arXiv) — https://arxiv.org/abs/2612.16885
+- Featured: gitlab-hidden-agent-instructions (cyber), google-engineer-klingner-resigns (doom), huang-retain-ownership (hardware). Quote: Klingner "When AI is used to improve AI, things move faster than we can handle." Number: 25% (spontaneous misalignment, strongest unfiltered base models).
+- arXiv IDs used: 2612.16786, 2612.16984, 2612.17067, 2612.16713, 2612.15198, 2612.16800, 2612.16885
 
 ### 2026-12-10 (No. 45)
 - LEAD [Physics] Quanta: AI partially solves Yang–Mills (OpenAI + Sussman–Alpöge/Claude constructions; sigma model) — https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
@@ -282,6 +313,7 @@ Last status: NEW (2026-12-05)
 - Dec 8: NOCHANGE. openai/math unchanged since Dec 5 merge (300/719 formalised); oai-math-revised no PRs after #94. No expert verdict yet on exotic four-spheres (Magica: Lean proof covers existence only, different argument). Related used (not OpenAI): Babai minimal Cayley graphs from ChatGPT-6 Astra construction (2612.08869); Banks exposition of Alpöge–Claude RH for Dirichlet L (2612.09198).
 - Dec 9: NEW. Asok–Dubouloz–Wendt–Wittich (arXiv 2612.13509, Dec 8) generalise a counterexample to biregular cancellation "proposed by OpenAI" to every dim >= 4 (unverified whether it is from the 722-manuscript release). openai/math unchanged since Dec 5 merge (300/719); oai-math-revised no PRs after #94. Alpöge new number-theory claims (41 Lean files, all sorry per Waterloo) used in math section.
 - Dec 10: NEW. Quanta (Dec 9): sigma-model proof from the Oct 6 release seen by experts as the key result; Bauerschmidt open group decoding the 250-page text with agents (months). openai/math unchanged since Dec 5 merge (300/719); oai-math-revised no PRs after #94.
+- Dec 11: NEW (minor). oai-math-revised: PR #100 merged Dec 10 (citation fix); Codex-agent PRs #101/#102 (Towell) open Dec 11 linking follow-ups to families 088 (simplex-product projection-body counterexample) and 059. openai/math unchanged since Dec 5 merge (300/719).
 
 ## Dossier 2 — Astra pushes back on experts (TheoPhysEval)
 Facts: OpenAI GPT-6 Astra (announced ~2026-09-03; "critical" cyber under preparedness framework). TheoPhysEval, arXiv 2610.16733, 35 authors (ICTS, Harvard, KU Leuven, Google DeepMind…), coordinated by Suvrat Raju; 50 unpublished research problems, 11 subfields. Initial Astra score "late eighties"; Astra insisted; experts found subtle errors (e.g. sign errors) in their reference solutions; corrected → 49/50 (98%) in Codex with web; Opus 5.5 92%, Gemini 3.8 Flash 68%; no-web both 92%; <$3/problem. Unverified: which problems, exact pre-correction score.
@@ -338,8 +370,10 @@ Last status: NOCHANGE (2026-12-05)
 - Dec 8: no change (TheoPhysEval v3 absent, still v2, 49/50; yang-mills-group/YM no commits since Nov 25). Related physics used: Thomson-problem minima with LLM operators (2612.09066), weather-model weight editing (2612.11187).
 - Dec 9: no change (TheoPhysEval still v2, 49/50; yang-mills-group/YM no commits since Nov 25). Related: GPT-6.2 Astra+Codex tops RSI-Exam 48.7/100.
 - Dec 10: no change (TheoPhysEval still v2, v3 404; yang-mills-group/YM no commits since Nov 25; hairer/humanise-yang-mills last merge #509 Dec 2). Related: Quanta Yang–Mills feature (lead); AISI monitorability post (GPT-6 Astra 40-min no-CoT maths).
+- Dec 11: no change (TheoPhysEval still v2, 49/50). Related: OpenAI CryoAnalysisBench (GPT-6.2 Astra models with better MolProbity than deposited for huntingtin–HAP40, SPT–ORM1).
 
 ## Notes for next run
+- Dec 11 run (No. 46): all 11 part files written, 0 fallbacks. Follow up: Huang removal calls / Warner January testimony; Nscale financing; Anthropic pretraining-misalignment reactions; GitLab release shipping the reworded block; Klingner—Google response. Uncovered: Colossus 3 6 GW Arizona zoning vote (Tom's HW, URL truncated in feed); Rapidus–Nvidia; Supermicro whistleblower; Wired 'Neuralese'; Register open-weight models vs Mythos (overlaps Dec 10 AISI Kimi); Meta brain foundation model (Decoder); OpenCode fake-CAPTCHA (THN); HF EU AI Office manipulation evals; Zvi AI #198; LW SB 27 analysis; AutoPhysicist-T 2612.16988; ESM-2 correction 2612.16089; ReForge steels 2612.15802. Workflow: scripts in AppData\Local\Temp\qia-1211 (flt.py Dec 10-11, arx.py cutoff 2026-12-09).
 - Dec 10 run (No. 45): all 11 part files written, 0 fallbacks. Follow up: Anthropic pretraining-misalignment study on internal "Model 4" (Decoder Dec 10 paywalled; primary not found on alignment.anthropic.com or anthropic.com/research index); CIA sharing China AI intelligence with labs (Decoder citing WaPo); Huang House Intel hearing outcome (Dec 10); Lutnick Senate banking Dec 17; California ASSURE Act / SB 27 progress; unemployment-attack scope (DoL statement); New Scientist Alpöge eight-claims reactions (Sutherland, Daw, Bartel) not used. Uncovered: Anthropic Fellows "HHH robots" (Haiku 5.5 brings toddler knife 30/100; date unknown) and "neuron basis" posts; OpenAI watermark textGrain unreliable (Decoder); Meta Universal Brain Model (Decoder); ClickFix installs OpenCode agent (Bleeping); gVisor 4-flaw escape (THN); Pelleriti–Pokutta spanning-tree extension complexity Lean (2612.14834, AI use unstated); Valkai $1.5B; Microsoft "AI veering off course" (Tom's HW, overlaps Brad Smith Dec 9). Workflow: scripts in AppData\Local\Temp\qia-1210 (flt.py Dec 9-10, arx.py cutoff 2026-12-08). Webflow og:image hex IDs on aisi.gov.uk encode Unix time (e.g. 6b17dd47 ≈ Dec 9) — useful to date AISI posts.
 - Dec 9 run (No. 44): all 11 part files written, 0 fallbacks. Follow up: which paper/manuscript is OpenAI's biregular cancellation counterexample (check 2612.13509 refs); Alpöge proofs release; NYT ECC report details and OpenAI/Google responses to cryptanalysis filters; California AB 1/SB 27/SB 11 progress; NDAA export-control vote; Huang classified House Intel briefing Thu Dec 10; Nvidia 10-Q; UK National Cyber Action Plan (Record, Dec 9) not covered. Uncovered: AISI persuasion review (Decoder paywalled, find AISI primary), Decoder Sinclair anti-aging (paywalled), SQLite 3.55 AI-assisted release (Register), Nature "plan for AI suffering", Meta Muse Wonder Full (date unknown), Semafor bipartisan AI model tracing bill, Fortra details. Workflow: scripts in AppData\Local\Temp\qia-1209 (flt.py set to Dec 8-9, arx.py cutoff 2026-12-07).
 - Dec 8 run (No. 43): all 11 part files written, 0 fallbacks. Follow up: Nvidia 10-Q expected Wed Dec 9 (Semafor); UK National Cyber Action Plan Dec 9; BN254/BLS12-381 Ethereum fallout and which algorithms the OpenAI/Anthropic weaknesses affect; Reuters/Axios crypto-research pause confirmations; exotic four-spheres expert verdicts; techxplore 403s (Altman cryptography, Amodei pause, OpenAI/Anthropic "speedometers", California slow-AI laws) — find primary sources. Uncovered: Wired White Circle $60M (ex-Anthropic Shilov); NHN Cloud Korea national AI datacenter breach via Nvidia driver (Register Dec 8); Ethereum BLS12-381; Import AI 484 Google cell LLM; LW "Current AIs beat you on benchmarks", "Alignment might be hard for us and easy for them"; arXiv PRISM crystal structure 2612.11138, TxRCA-Bench 2612.10624, Terminal-Bench-Science 2612.11203, Polyconvex with Claude 2612.09144. Workflow: scripts copied from qia-1207b into session scratchpad (feeds.py, feeds2.py, dos.py, arx.py cutoff 2026-12-05, flt.py Dec 7-8, ex.py, th2.py for Tom's HW, abs.py, sect.py).

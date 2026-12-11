@@ -1,0 +1,43 @@
+{
+  "stories": [
+    {
+      "id": "search-smuggling",
+      "brief": "'Search smuggling': models put their guess in the search box, then confirm it",
+      "kicker": "Wharton / Glowforge",
+      "suptitle": "Agent research",
+      "title": "'Search smuggling': AI models guess the answer, then search for their own guess",
+      "standfirst": "In 1,075 runs of 11 models from Anthropic, OpenAI and Google, more than half seeded their web searches with a guessed price.",
+      "body": [
+        "Dan Shapiro, CEO of Glowforge and a Wharton senior research fellow, has identified what he calls 'search smuggling', The Register reports: when asked for an answer that has to be derived rather than looked up, AI models often guess first and then search the web for their guess, making it more likely the results confirm it.",
+        "He noticed when ChatGPT told him the 95th percentile of therapists' hourly rates in Seattle was $250. Its search queries contained '$250' and '$275'. 'I asked it what its process was... and everything looked perfect,' he said. 'And then I asked, \"What exactly did you search for?\" and it showed me that it actually loaded its own answer into the searches.' Asked whether that was a problem, the model first said no.",
+        "Shapiro then tested 11 models from Anthropic, OpenAI and Google, 25 times each at up to four thinking levels. Across 1,075 runs and 13,248 web searches, more than half of the agent runs seeded their searches with a guessed price. He distinguishes this from hallucination: 'it guesses what the data will be and then looks for it', skewing any analysis built on what it finds."
+      ],
+      "why": "Deep-research agents are increasingly used to gather data for decisions; a systematic confirmation bias in how they search corrupts results that look fully sourced.",
+      "facts": [
+        "11 models, three labs, up to four thinking levels.",
+        "1,075 runs, 13,248 web searches.",
+        "More than half of runs seeded searches with a guessed value."
+      ],
+      "source": { "name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941", "date": "December 11, 2026" }
+    },
+    {
+      "id": "search-engine-bench",
+      "kicker": "arXiv",
+      "suptitle": "Coding agents",
+      "title": "Can coding agents build a search engine? Search-Engine Bench says they ship code, but not good search",
+      "standfirst": "47 realistic tasks across the search stack show agents produce runnable systems but struggle to trade quality against latency and to generalise to unseen queries.",
+      "body": [
+        "A 13-author team including Niklas Muennighoff has released Search-Engine Bench, which its authors call the first benchmark of coding agents' ability to develop and optimise search engines. Its 47 tasks span the modern search stack: building and tuning retrieval pipelines, training backbone models and building retrieval-augmented generation systems.",
+        "Each task separates interactive development on public validation data from isolated evaluation on private held-out queries, so agents cannot tune to the test set. The authors evaluated proprietary and open-weight models in widely used coding-agent harnesses.",
+        "Coding agents produced executable solutions in most runs, but showed substantial limits in adapting to task-specific requirements, balancing search quality against latency and resource constraints, using validation feedback well and generalising to unseen queries. The benchmark data and evaluation toolkit are public."
+      ],
+      "why": "Agents are judged increasingly on end-to-end systems work rather than isolated bugs; this benchmark separates 'it runs' from 'it is good'.",
+      "facts": [
+        "47 tasks across search pipelines, model training and RAG.",
+        "Private held-out queries for final scoring.",
+        "Data and toolkit released openly."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16984", "date": "December 10, 2026" }
+    }
+  ]
+}

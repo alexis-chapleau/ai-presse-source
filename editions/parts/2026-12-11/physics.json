@@ -1,0 +1,64 @@
+{
+  "stories": [
+    {
+      "id": "claude-dwarf-planet-candidate",
+      "brief": "Claude helps find a 700–900 km dwarf planet candidate in old TESS data",
+      "kicker": "Anthropic",
+      "suptitle": "Astronomy",
+      "title": "Claude helps a researcher spot a dwarf planet candidate hiding in the Milky Way's glare, in under five hours",
+      "standfirst": "A shift-and-stack search coded by Claude Fable 5.2 found a 700–900 km object in 2019–2023 TESS images; an MIT team found the same body independently.",
+      "body": [
+        "According to Anthropic, a researcher used Claude Fable 5.2 to find a dwarf planet candidate in under five hours, in the band of the Milky Way where bright background stars make such searches especially hard, The Decoder reports.",
+        "Claude wrote a 'shift-and-stack' search that shifts individual images along up to 25,000 possible paths and combines them to bring out faint moving objects. The first detections came from 2019–2023 observations by NASA's TESS space telescope; archival data from Pan-STARRS, ZTF, and the Isaac Newton and Subaru telescopes then independently confirmed the find, and the measurements went to the Minor Planet Center.",
+        "The object is estimated at 700 to 900 km across, about a third the size of Pluto, and ranks roughly 20th among known candidates. At its farthest it is nearly twice as far from the Sun as Pluto.",
+        "An MIT team led by Te Han independently spotted the same object, internally called TESS TNO-2. That group used Claude and Codex to write analysis code and figures, but AI did not guide the search itself. Combining both teams' data made the orbit four times more precise."
+      ],
+      "why": "Public archives hold more discoveries than people have had time to mine; agents that write bespoke search code in hours change the economics of looking.",
+      "facts": [
+        "Size: 700–900 km, about one-third of Pluto.",
+        "Up to 25,000 candidate paths stacked.",
+        "Found in under five hours; confirmed in four other archives.",
+        "Orbit precision improved fourfold by combining both teams' data."
+      ],
+      "source": { "name": "The Decoder", "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/", "date": "December 10, 2026" }
+    },
+    {
+      "id": "frb-multi-agent-dispersion",
+      "kicker": "arXiv",
+      "suptitle": "Cosmology",
+      "title": "Two LLM agents propose better models of how fast radio bursts are dispersed, and the data agree",
+      "standfirst": "For 120 localised bursts, an agent-proposed redshift-dependent asymmetric distribution for the intergalactic medium raises the Bayesian evidence by 7.7.",
+      "body": [
+        "Fast radio bursts probe the universe's diffuse baryons through their dispersion measures, but the inference depends on assumed models for the free electrons in host galaxies and the intergalactic medium. Tian-Yang Sun, Xin Zhang and colleagues used a two-agent LLM framework to search for models beyond the standard prescribed forms.",
+        "One agent proposes equations informed by the literature; the other checks their physical interpretation and suggests revisions, with fits to the burst catalogue guiding each new round.",
+        "For 120 localised bursts, replacing the intergalactic distribution in the IllustrisTNG-calibrated reference model with an agent-proposed redshift-dependent asymmetric distribution increased the log evidence by 7.69 ± 0.13. Allowing an asymmetric host-galaxy distribution as well added a further 0.99 ± 0.14. The authors see a new route for data-driven model discovery in astrophysics."
+      ],
+      "why": "It is a concrete case of agents proposing physically interpretable models that beat the field's standard parametrisation on real data, rather than just fitting faster.",
+      "facts": [
+        "120 localised fast radio bursts.",
+        "Log-evidence gain: +7.69 (IGM), +0.99 more (host).",
+        "Proposer–critic two-agent design."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.15198", "date": "December 9, 2026" }
+    },
+    {
+      "id": "sofia-soft-matter-agent",
+      "kicker": "arXiv",
+      "suptitle": "Simulation agents",
+      "title": "SOFIA, a soft-matter simulation agent, caught every faulty trajectory and never accepted a wrong result",
+      "standfirst": "The agent turns a scientific goal into Brownian and dissipative particle dynamics runs; the errors that remain come from protocol choices, not code.",
+      "body": [
+        "Narges Mirdamadi, Amir Barati Farimani, Safa Jamali and colleagues have built SOFIA, an agent that translates a scientific objective in plain language into Brownian dynamics and dissipative particle dynamics simulations in HOOMD-blue. It works through a Model Context Protocol server offering validated templates, pre-flight parameter checks, fixed analysis routines and access to a computing cluster.",
+        "With four commercial LLMs, SOFIA calibrated a solvent against experimental self-diffusion data and formed colloidal gels; once a physical stopping criterion replaced a fixed run length, it reproduced the coordination number of a converged reference gel within seed-to-seed variation. Percolation and dynamical quantities stayed sensitive to run length and system size.",
+        "In a blind test, SOFIA detected all ten faulted trajectories and identified the exact cause in six. Given invalid requests, it caught all seven confidently wrong automated verdicts and never accepted a wrong result. The authors conclude the dominant errors lie in protocol choices, such as stopping criteria and system size, rather than in agent-written code."
+      ],
+      "why": "Trustworthy autonomous simulation depends less on code generation than on physically grounded checks, a lesson that carries well beyond soft matter.",
+      "facts": [
+        "10/10 faulty trajectories detected; cause identified in 6.",
+        "7/7 wrong automated verdicts caught.",
+        "Four commercial LLMs tested."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16800", "date": "December 10, 2026" }
+    }
+  ]
+}

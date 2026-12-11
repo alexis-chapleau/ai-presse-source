@@ -1,0 +1,44 @@
+{
+  "stories": [
+    {
+      "id": "fischetti-cg-lateral",
+      "kicker": "Matteo Fischetti",
+      "suptitle": "Public models, Lean-checked",
+      "title": "Using only public Gemini, Claude and GPT models, a lone researcher logs 28 Lean-checked results on open problems",
+      "standfirst": "Matteo Fischetti's 'consensus-gated lateral prompting' pushes models out of 'idea basins' with de Bono-style provocations; 13 problems closed and 15 subcases proved.",
+      "body": [
+        "Operations-research veteran Matteo Fischetti has posted a protocol he calls Consensus-Gated Lateral Prompting (CG-Lateral), designed to stop frontier models getting stuck in familiar 'idea basins' when they attack mathematical problems. It combines strict verification (parallel waves of attempts, auditing that accepts only counterexamples, quarantine of rejected answers and a cumulative certified ledger with cross-family auditing for open conjectures) with 'provocation operations' borrowed from Edward de Bono's lateral thinking, triggered when progress stalls.",
+        "Run on publicly available Google Gemini, Anthropic Claude and OpenAI GPT models as of December 6, 2026, on instances drawn from AlphaEvolve, FrontierMath, geometric covering catalogues and classical conjectures, the protocol produced a case series of 28 preprints on Zenodo: 13 problems closed and 15 subcases proved, with a median of 3.8 hours of active wall-clock time. Fischetti attributes 10 of the 28 to the provocation step.",
+        "Every archive carries a Lean 4 kernel check, though of varying strength: most are self-contained 'pure Lean' checks, 18 are certificate cores for finite or algebraic statements, and two rely on external DRAT proof checkers.",
+        "Controlled ablations on small open-weight Qwen models were more sobering: under matched compute caps, CG-Lateral's accuracy was not significantly better than standard methods such as majority voting, and automated provocation templates had no measurable effect, though parallel waves cut latency by 1.5 to 2.1 times."
+      ],
+      "why": "It shows results on open problems are no longer confined to labs' internal models: a single researcher with public models and a disciplined verification loop can produce formally checked results, while being honest that the clever prompting may matter less than the checking.",
+      "facts": [
+        "28 Zenodo preprints: 13 closed problems, 15 proved subcases.",
+        "Median active wall-clock time: 3.8 hours.",
+        "All carry Lean 4 kernel checks (two via external DRAT checkers).",
+        "No significant gain over majority voting in matched-cap ablations on Qwen."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.17067", "date": "December 10, 2026" }
+    },
+    {
+      "id": "leanntbench",
+      "kicker": "arXiv",
+      "suptitle": "Formal number theory",
+      "title": "LeanNTBench: AI provers ace congruences but stall on algebraic number theory",
+      "standfirst": "A Lean 4 benchmark of 474 problems from 12 number-theory textbooks and monographs finds the best system covering 92.4% of problems in two hours each.",
+      "body": [
+        "A 15-author team has released LeanNTBench, a Lean 4 benchmark of 474 source-attributed problems with 707 public proof obligations taken from 12 textbooks and monographs. It ranges from elementary and analytic number theory to algebraic and local number theory, elliptic curves, Iwasawa theory and p-adic Hodge theory.",
+        "Every problem pairs an informal statement with a formal one and a reference proof, so the same content can test autoformalisation of statements, informal and formal proof generation, and proof autoformalisation.",
+        "Four proof-generating systems solved between 54.9% and 92.4% of whole problems under a two-hour budget per problem. All four solved all 46 divisibility, congruence and residue problems; 33 of the 36 problems none could solve come from algebraic number theory or arithmetic geometry. The strongest system solved every problem solved by any other."
+      ],
+      "why": "As AI claims pile up in number theory, a benchmark keyed to graduate textbooks shows where formal provers are reliable and where the deep machinery still defeats them.",
+      "facts": [
+        "474 problems, 707 proof obligations, 12 sources.",
+        "Whole-problem coverage: 54.9–92.4% across four systems.",
+        "33 of 36 unsolved problems: algebraic number theory or arithmetic geometry."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16713", "date": "December 10, 2026" }
+    }
+  ]
+}

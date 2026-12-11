@@ -1,0 +1,87 @@
+{
+  "stories": [
+    {
+      "id": "claude-duet-launch",
+      "brief": "Claude Duet leaves preview in 150+ countries, not yet in the EU or UK",
+      "kicker": "Anthropic",
+      "suptitle": "Work agent",
+      "title": "Anthropic opens Claude Duet, its always-on work agent, in more than 150 countries",
+      "standfirst": "The standalone app runs on Claude Opus 5.5 with its own cloud browser, watches email, calendars and chats, and now drops its waitlist, though not yet in Europe or the UK.",
+      "body": [
+        "Anthropic has ended the research preview of Claude Duet and removed the waitlist, The Decoder reports. The standalone app runs on Claude Opus 5.5 by default, has its own computer and browser in the cloud, and is now available on iOS, Android, Mac and the web in more than 150 countries for Pro, Max, Ultra and Team subscribers. Enterprise customers can ask for a private beta.",
+        "Duet is built to monitor connected services such as email, calendars and chat, and to start work on its own. Each morning it is meant to send a short briefing on priorities and scheduling conflicts; during the day it flags urgent requests, even in channels where the user was not tagged, and prepares drafts for approval. Users can hand it broader goals in an ongoing chat, from managing a calendar to building slides, dashboards or web-app prototypes.",
+        "Since the testing phase that began in late October, Anthropic says Duet finishes more steps on its own, drawing on more than 15,000 integrations in the Claude Marketplace, its cloud browser or optional direct control of the user's Mac. It checks in about a third less often before handling email, calendar and document tasks. Users can watch the cloud browser live and take over to sign in or pay, and Anthropic says the model never sees login credentials.",
+        "The service is not yet available in the European Economic Area, the UK or Switzerland; Anthropic says those regions are next but gives no timeline. Meta's Muse and OpenAI's Dots are already live there."
+      ],
+      "why": "Agents that act unprompted on a user's inbox and calendar are now a mass-market product from all three big labs, which moves questions about oversight and prompt injection from the lab to everyday work.",
+      "facts": [
+        "Default model: Claude Opus 5.5.",
+        "More than 15,000 integrations via the Claude Marketplace.",
+        "Asks for confirmation about a third less often than in preview.",
+        "Not yet available in the EEA, UK or Switzerland."
+      ],
+      "source": { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/", "date": "December 10, 2026" }
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "kicker": "Google",
+      "suptitle": "Speech-to-text",
+      "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1 for noisy calls and eight-hour recordings",
+      "standfirst": "Two new speech-to-text models, one for real-time voice agents in 88 languages and one for long recordings with speaker separation, are available today in the Gemini API.",
+      "body": [
+        "Google has released Gemini Transcribe Live 1 and Gemini Transcribe 1, two speech-to-text models that it says deliver higher accuracy across dozens of languages and cope better with background noise on phone calls. Both are available now through Google AI Studio and the Gemini API, and are rolling out in the Gemini app and on YouTube.",
+        "Transcribe Live 1 handles real-time streaming across 88 languages and is aimed at 'cascaded' voice agents and live phone calls. Transcribe 1 processes pre-recorded audio up to eight hours long, with timestamps and separation of multiple speakers.",
+        "Both models let developers add up to 1,000 custom terms so that specialised vocabulary, such as drug names, is spelled correctly. Google says they are the first Gemini Audio models to use a new naming scheme, which it presents as the start of a new generation of audio models."
+      ],
+      "why": "Transcription is the front door for voice agents; better accuracy on noisy calls and domain terms matters for the call-centre and medical uses where agents are being deployed first.",
+      "facts": [
+        "Live model: 88 languages, real-time streaming.",
+        "Batch model: up to eight hours of audio, with speaker separation.",
+        "Up to 1,000 custom vocabulary terms."
+      ],
+      "source": { "name": "Google Blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", "date": "December 10, 2026" },
+      "extra_sources": [ { "name": "The Verge", "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model" } ]
+    },
+    {
+      "id": "flung-8b-diffusion",
+      "kicker": "Black Forest Labs",
+      "suptitle": "Diffusion language model",
+      "title": "The makers of Flux release Flung 8B, a language model that writes text the way image models paint",
+      "standfirst": "Black Forest Labs' first language model denoises whole 128-token blocks at once, producing up to 6.5 tokens per pass.",
+      "body": [
+        "Black Forest Labs, best known for the Flux image generators, has released Flung 8B, its first language model, The Decoder reports. The name combines 'Flux' and 'Language'. Like an image generator, it starts from noise and refines a whole passage step by step, rather than writing one token at a time from left to right.",
+        "Flung works in 128-token blocks and generates up to 6.5 tokens per pass, with less loss of quality at high speed than comparable diffusion models, according to the company. Unlike most text-diffusion models, which learn by filling in masked words, Flung represents each word as a sequence of numbers and adds noise to it, as Flux does with pixels.",
+        "The model was trained from scratch on roughly a trillion tokens of open data; the only borrowed component is Qwen3's tokenizer. Post-training cut wrong answers on a knowledge test from 97 percent to 34 percent. The weights are available to researchers on Hugging Face.",
+        "Text diffusion remains a niche: such models still trail large autoregressive models in quality but are faster, which could pay off in code, where long stretches are predictable enough to generate in parallel. The same week, Black Forest Labs announced it is buying the robotics start-up mimic robotics."
+      ],
+      "why": "A second architecture for language models is getting serious backing from a well-funded lab outside the big three, with speed as its selling point.",
+      "facts": [
+        "Up to 6.5 tokens per forward pass.",
+        "Trained from scratch on about 1 trillion tokens.",
+        "Wrong answers on a knowledge test: 97% → 34% after post-training."
+      ],
+      "source": { "name": "The Decoder", "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/", "date": "December 10, 2026" },
+      "image": null
+    },
+    {
+      "id": "tensorflow-maintenance-mode",
+      "kicker": "Google",
+      "suptitle": "End of an era",
+      "title": "Google puts TensorFlow into maintenance mode, conceding the framework war to PyTorch",
+      "standfirst": "TensorFlow 2.22 is the last release with anything beyond critical fixes and dependency updates.",
+      "body": [
+        "With the release of TensorFlow 2.22 on Wednesday, Google announced that the machine-learning library is entering maintenance mode, The Register reports. 'For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies,' Google engineer Rodney Witcher wrote.",
+        "Google will keep TensorFlow alive for systems already running in production, shipping critical bug and security fixes and refreshing it as dependencies such as Python change. It did not say how long that will last. The new release supports Python 3.14 and CUDA 12.5, with a separate package for CUDA 13.0.",
+        "For new generative-AI work, Google points developers to the Keras API on top of JAX, or to PyTorch, which it now supports on its TPUs through TorchTPU. TensorFlow Lite users are told to move to LiteRT.",
+        "TensorFlow was unveiled in November 2015 in a white paper by Martín Abadi, Jeff Dean and colleagues and for years defined how deep learning was done at scale."
+      ],
+      "why": "The framework that carried much of the deep-learning boom is now legacy software; the field's tooling has consolidated around PyTorch and JAX.",
+      "facts": [
+        "TensorFlow 2.22: last feature-bearing release.",
+        "Released November 2015.",
+        "Google recommends JAX/Keras or PyTorch on TPUs via TorchTPU."
+      ],
+      "source": { "name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937", "date": "December 10, 2026" }
+    }
+  ]
+}

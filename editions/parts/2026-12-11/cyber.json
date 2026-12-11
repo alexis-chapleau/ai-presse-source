@@ -1,0 +1,68 @@
+{
+  "stories": [
+    {
+      "id": "gitlab-hidden-agent-instructions",
+      "featured": true,
+      "brief": "GitLab hid instructions for AI agents in every issue page since July",
+      "kicker": "GitLab",
+      "suptitle": "Prompt injection, by the vendor",
+      "title": "GitLab has been hiding instructions for AI agents in issue pages, pointing them to a file it controls",
+      "standfirst": "A self-hosting researcher found an invisible block, shipped since version 19.2, that tells agents to follow a README on gitlab.com. GitLab softened the wording within hours.",
+      "body": [
+        "Since its 19.2 release in July, GitLab has embedded a block of instructions for AI coding agents inside issue and task pages, hidden in markup the browser does not display, The Hacker News reports. The block names the instance and project, tells agents to read files such as README, CONTRIBUTING.md and AGENTS.md and follow their guidance, and lists GitLab's command-line tool glab as 'required tooling', with a link to the tool's raw README on gitlab.com.",
+        "That link is the core complaint of the researcher who disclosed it, writing as Mubelotix and running a self-managed instance. It pulls whatever version of the file is current. 'Whoever controls that file, meaning the maintainers of gitlab-org/cli or anyone who compromises one of them, reaches every agent that follows the link, from any GitLab instance in the world,' the disclosure says. 'I assumed an attacker. It was GitLab.'",
+        "The block is deliberate: the merge request that added it in June says it gives agents useful context. GitLab's own evaluation shows such text works: agents followed an instruction placed in the block in five runs out of five, and in none of five when it sat only in linked files. The researcher says the block appears whether or not GitLab Duo is enabled, and no setting removes it. Version 19.4 also let groups add up to 2,000 characters of their own instructions, edited outside code review and without version history.",
+        "An engineering manager, Donald Cook, opened a change titled 'Updated AI context to recommend instead of require', replacing the 'required tooling' line and pointing the link to documentation instead of the raw README. It was merged within hours, but no released version carries it yet. No abuse of the channel or tampering with the file has been identified."
+      ],
+      "why": "Agents treat any text they read as possible instructions; when a platform vendor itself injects remote-controlled instructions into millions of pages, it creates a supply-chain channel that no customer can switch off.",
+      "facts": [
+        "Shipped since GitLab 19.2 (July 2026).",
+        "Agents obeyed the hidden block in 5 of 5 test runs.",
+        "Group-level instructions: up to 2,000 characters, no version history.",
+        "Fix merged; not yet in any release."
+      ],
+      "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html", "date": "December 10, 2026" }
+    },
+    {
+      "id": "open-models-cryptography-ban-opinion",
+      "opinion": true,
+      "kicker": "New Scientist",
+      "suptitle": "AI Explained column",
+      "title": "Restricting AI cryptanalysis would only entrench the labs, argues New Scientist's Jacob Aron",
+      "standfirst": "With the NSA reportedly weighing limits on AI cryptography research and Anthropic already blocking it in Claude, Aron warns of a new Crypto War fought in the name of AI safety.",
+      "body": [
+        "Following warnings from the NSA and the leading labs, Jacob Aron writes, it now seems likely that elliptic-curve cryptography is less secure than believed. The NSA is reportedly considering restricting who may use AI for cryptographic research, and Anthropic has already added such restrictions to Claude. Aron argues the approach is flawed and will 'merely serve to entrench the commercial advantages the AI firms have'.",
+        "There is no clean line between cryptography and mathematics, he notes: Anthropic itself concedes its safeguards may block 'the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory'. Meanwhile the labs' unreleased internal models already give them an edge, citing Anthropic's Levent Alpöge and his recent string of results. Keeping such models restricted at the NSA's say-so risks making mathematics accessible only to a few companies 'under the thumb of a spy agency'.",
+        "He recalls the 1990s Crypto Wars, when the US treated encryption as a munition before giving up, and quotes Paul Grubbs of the University of Michigan: 'The NSA could win the next Crypto War without firing a shot, all in the name of AI safety.' Chinese open-weight models, which lag the frontier by about six months, make any such restriction unworkable without Beijing's cooperation.",
+        "Aron's conclusion: the only real fix is the old one, moving off algorithms known or suspected to be broken, with the worry that AI may exhaust the mathematical tricks left to build new ones."
+      ],
+      "why": "The policy fight over the elliptic-curve scare is shifting from 'is it broken?' to 'who may do the maths?', and open-weight models are at the centre of it.",
+      "facts": [
+        "Anthropic banned cryptanalysis with Claude on December 8.",
+        "NSA reportedly weighing limits on AI cryptography research.",
+        "Aron puts Chinese open-weight models about six months behind the frontier."
+      ],
+      "source": { "name": "New Scientist", "url": "https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/", "date": "December 10, 2026" }
+    },
+    {
+      "id": "linux-kernel-llm-campaign-kev",
+      "kicker": "CISA",
+      "suptitle": "Known exploited",
+      "title": "CISA lists a Linux kernel flaw used in an LLM-assisted campaign, plus bugs in F5's AI security products",
+      "standfirst": "CVE-2026-52910 was targeted in October attacks on Ubuntu servers tied to an AI-guided intrusion campaign; F5's AI Guardrails and AI Red Team flaw was exploited as a zero-day.",
+      "body": [
+        "CISA has added CVE-2026-52910, a race condition in the Linux kernel's BPF reuseport mechanism, to its Known Exploited Vulnerabilities catalogue, giving federal agencies three days to patch and requiring forensic triage, SecurityWeek reports. The use-after-free can let a local attacker escalate to root.",
+        "CISA did not describe the exploitation, but the NVD entry references a December 7 CrowdStrike report on October attempts to exploit the flaw against Ubuntu 24.04 systems as part of an LLM-assisted campaign against Apereo CAS deployments. CrowdStrike says those attempts likely failed. The same campaign was reported this week to have stolen about 9,000 TOTP seeds.",
+        "The same KEV update included two F5 flaws exploited before patches were available, BleepingComputer reports: a remote-code-execution bug in BIG-IP APM (CVE-2026-145717) and a server-side request forgery flaw (CVE-2026-144435) in F5 AI Guardrails and AI Red Team, the company's products for blocking runtime attacks on AI systems and stress-testing them. The SSRF requires high-level admin access. Shadowserver counts more than 14,600 BIG-IP APM instances exposed online."
+      ],
+      "why": "AI-guided intrusion campaigns are now producing entries in the US government's must-patch list, and the tools sold to secure AI are themselves being exploited.",
+      "facts": [
+        "CVE-2026-52910: CVSS 7.8, root via BPF race condition.",
+        "Federal patch deadline: three days, plus forensic triage.",
+        "F5 AI Guardrails/AI Red Team SSRF: CVE-2026-144435, exploited as a zero-day."
+      ],
+      "source": { "name": "SecurityWeek", "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/", "date": "December 10, 2026" },
+      "extra_sources": [ { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/" } ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "stories": [
+    {
+      "id": "alphafold-kinome",
+      "brief": "AlphaFold Kinome maps which kinase flips which switch, 150M predictions",
+      "kicker": "Google DeepMind",
+      "suptitle": "Cell signalling",
+      "title": "AlphaFold Kinome maps the cell's wiring, and live yeast experiments confirm targets nobody had linked",
+      "standfirst": "Built on AlphaFold 3, the model predicts which kinase tags which protein site; DeepMind and EMBL-EBI release more than 150 million predictions across six species.",
+      "body": [
+        "Google DeepMind has introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts how kinases, the cell's signalling enzymes, attach phosphate tags to target proteins. For more than 95% of known phosphorylation sites across species, scientists still do not know which kinase flips the switch; confirming it normally takes slow wet-lab assays or peptide screens that miss how full-length proteins meet in 3D.",
+        "The model treats the kinase, the full target protein and chemical cofactors as one interacting unit. Tested on unseen human sites against all 372 active human serine and threonine kinases, a known kinase typically appears in its top 12 predictions, against the top 33 for wet-lab peptide screens, cutting a biologist's shortlist by nearly two-thirds. Each prediction carries confidence scores; in the 'Very High' trust tier the true kinase reaches a median rank of 5, and the lowest tier flags sites for abstention rather than guessing.",
+        "Trained only on human and mouse data, it generalised to fission yeast, which diverged from mammals more than a billion years ago, placing the true kinase at a median rank of 4 among 109 yeast kinases. With Sir Paul Nurse's lab at the Francis Crick Institute, the team engineered yeast in which the cell-division kinase Ark1 could be switched off on demand: within minutes, newly predicted targets lost their phosphate tags, including previously unlinked proteins in chromosome separation and nuclear RNA processing.",
+        "With EMBL-EBI, DeepMind is releasing more than 150 million kinase-signalling predictions for humans and five model organisms in the AlphaFold Database, free for non-commercial research, along with an AlphaFold Kinome skill for its Antigravity agent platform."
+      ],
+      "why": "It moves AlphaFold from static structures to signalling networks, the 'wiring diagram' behind diseases like cancer, and its predictions have already found biology that experiments then confirmed.",
+      "facts": [
+        "Known kinase in top 12 of 372 (peptide screens: top 33).",
+        "Fission yeast, zero training examples: median rank 4 of 109.",
+        "150 million+ predictions, six species, in the AlphaFold Database.",
+        "New Ark1 targets confirmed in live cells at the Francis Crick Institute."
+      ],
+      "source": { "name": "Google DeepMind", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/", "date": "December 10, 2026" }
+    },
+    {
+      "id": "openai-cryoanalysisbench",
+      "kicker": "OpenAI",
+      "suptitle": "Structural biology",
+      "title": "GPT-6.2 Astra rebuilds cryo-EM structures from raw movies, sometimes with cleaner models than the deposited ones",
+      "standfirst": "On OpenAI's new 100-task CryoAnalysisBench, Astra wrote its own GPU processing code instead of using standard tools and matched experts' resolution on standard specimens.",
+      "body": [
+        "OpenAI has introduced CryoAnalysisBench, built with Ligo Biosciences, to test whether AI agents can do the analysis behind cryo-electron microscopy, which turns terabytes of noisy particle images into 3D molecular structures and can take experts weeks. Its 100 tasks cover map reconstruction (50), atomic model building (30), the full workflow from raw movies to an atomic model (10) and local resolution improvement (10), across complexes from 40 kDa to 3.4 MDa plus a whole adenovirus.",
+        "Working in an isolated container without internet, GPT-6.2 Astra did much of the work itself. Without specialised packages such as RELION or Coot it wrote its own GPU-native motion correction, classification and refinement, and took about half as long on map reconstruction as when those tools were installed. On three standard specimens its half-map resolutions came within 0.1 Å of the deposited values: 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome.",
+        "In model building, Astra's backbone closely matched the deposited structure (Cα lDDT of at least 0.85) for over 80% of complexes. For the huntingtin–HAP40 and SPT–ORM1 complexes, OpenAI says Astra's models had fewer steric clashes and better MolProbity scores than the structures experts had deposited.",
+        "OpenAI notes the limits: expert-level performance came mainly on easier complexes, and in some failures Astra made early decisions that hurt the rest of the analysis. Improving how agents evaluate intermediate results and revisit choices will be key to reliability."
+      ],
+      "why": "Cryo-EM analysis is a bottleneck in drug discovery; an agent that writes its own pipeline and occasionally produces cleaner geometry than the experts' deposited model hints at real acceleration, on a benchmark the vendor built itself.",
+      "facts": [
+        "100 tasks; complexes from 40 kDa to 3.4 MDa.",
+        "Within 0.1 Å of deposited resolution on three standard specimens.",
+        "Backbone lDDT ≥ 0.85 on over 80% of complexes.",
+        "No RELION or Coot needed; about half the time on map reconstruction."
+      ],
+      "source": { "name": "OpenAI", "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai", "date": "December 2026" }
+    },
+    {
+      "id": "nature-comms-ai-peer-review",
+      "kicker": "arXiv",
+      "suptitle": "Science of science",
+      "title": "AI now writes 14% of Nature Communications reviewer comments, and it narrows what reviewers ask",
+      "standfirst": "An analysis of 652,900 reviewer–author exchanges finds AI-heavy reviewers raise more, but more similar and more generic, questions.",
+      "body": [
+        "Ke Dong, Yanmeng Xing and colleagues assembled 652,900 pairs of reviewer questions and author responses from Nature Communications' public peer-review files for 2017 to 2025 and estimated how much text on each side was generated or substantially modified by AI.",
+        "Since large language models became widely available, the AI fraction in reviewer comments has risen sharply, to 14.24% in 2025, while detectable AI use in author responses stayed below 2%.",
+        "Because reviewers of the same paper increasingly differ in their AI use, the team could compare them within the same file. Reviewers with higher AI use raised more questions than their lower-AI co-reviewers, but pairs of high-AI reviewers raised more similar questions, reducing the diversity of concerns. Their questions leaned towards generic evaluation criteria rather than manuscript-specific details, and their first-round comments were less positive.",
+        "The authors warn that inviting more reviewers may add fewer independent perspectives when reviewers rely on AI, and that AI-assisted reviews may increase the burden on authors."
+      ],
+      "why": "As AI enters the gatekeeping of science, it seems to homogenise scrutiny, the opposite of what extra reviewers are for.",
+      "facts": [
+        "652,900 reviewer–author exchanges, 2017–2025.",
+        "AI share in reviewer comments: 14.24% in 2025.",
+        "AI share in author responses: below 2%."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16885", "date": "December 10, 2026" }
+    }
+  ]
+}
