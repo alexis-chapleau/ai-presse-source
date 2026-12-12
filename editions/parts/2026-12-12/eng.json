@@ -1,0 +1,61 @@
+{
+  "stories": [
+    {
+      "id": "google-ultra-third-party-agents",
+      "kicker": "Google",
+      "suptitle": "Coding agents",
+      "title": "Google AI Ultra subscribers can now plug their plan into OpenCode, Amp and other third-party agents",
+      "standfirst": "A pilot running to January 9 gives Ultra users a separate monthly Gemini 4 allowance inside seven outside coding tools, without eating into Antigravity limits.",
+      "body": [
+        "Google has launched a pilot letting Google AI Ultra subscribers use their personal plan to run Gemini 4 models inside eligible third-party coding agents: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi, through January 9, 2027, according to the Google blog.",
+        "The allowance is separate and monthly, with no impact on usage limits in Google Antigravity, the Gemini app or AI Studio. To connect, pick 'Google AI Ultra plan' in the agent's model-provider settings, sign in with the linked personal Google account in the browser, then choose a model. When the allowance runs out, users can switch to a Gemini API key and the monthly API credits included with Ultra.",
+        "Four models are offered for different stages of an agentic workflow: Gemini 4 Carbon for the hardest long-horizon work and deep debugging, Gemini 4 Neon for deep reasoning with fast end-to-end completion, Gemini 4 Hydrogen for everyday interactive coding, and Gemini 3.5 Flash-Lite for low-latency, high-throughput tasks. Google says Antigravity remains the main home for heavy daily coding."
+      ],
+      "why": "If you already pay for Ultra and prefer an open-source harness, you can now route Gemini 4 through it at no extra cost until January 9; match Carbon, Neon and Hydrogen to task difficulty.",
+      "facts": [
+        "Eligible: Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode, Pi.",
+        "Separate monthly allowance; pilot ends January 9, 2027.",
+        "Fallback: Gemini API key with Ultra's monthly API credits."
+      ],
+      "source": { "name": "Google Blog", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "date": "December 9, 2026" }
+    },
+    {
+      "id": "conduct-before-coding",
+      "kicker": "Conduct",
+      "suptitle": "Legacy systems",
+      "title": "'Coding is only 10 to 20% of the work': Conduct raises $100M for the part before the code",
+      "standfirst": "Founded by three ex-Palantir executives, the London startup maps SAP, Oracle and Salesforce estates to work out what has to change, and is now valued at $1.35B.",
+      "body": [
+        "Conduct raised $100M led by Iconiq at a $1.35B valuation, 4.5 times its Series A post-money of under six months ago, TechCrunch reports. Its pitch is the opposite of the coding-agent boom: 'Coding is only a small fraction. Call it 10 to 20% of the work and the time that it takes to make changes to software,' says co-founder and CEO Jan Philipp Haas. 'The key bottleneck is everything that happens before.'",
+        "The platform connects to systems such as SAP, Oracle and Salesforce and uses AI to analyse code, configuration and documentation to understand how a business runs. When a company wants a new pricing rule, a new production line or a post-merger consolidation, it identifies which systems must change and what else that will affect. It can also generate code and tests, but 'we don't think that is differentiated at all,' Haas says.",
+        "Customers include Rio Tinto, DHL, Daimler Truck and Continental; at Rio Tinto, teams used it to find within minutes the software causes of a maintenance-scheduling problem that had persisted for years. ERP migrations are a main entry point. Haas founded the company after a German defence manufacturer faced years of delay updating the software behind its factories to raise tank production for Ukraine."
+      ],
+      "why": "Where agents already write code fast, the bottleneck moves to impact analysis; point AI at understanding the existing system before asking it to change anything.",
+      "facts": [
+        "$100M round, $1.35B valuation (from $300M).",
+        "Customers: Rio Tinto, DHL, Daimler Truck, Continental.",
+        "Focus: change-impact analysis across ERP and CRM systems."
+      ],
+      "source": { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/", "date": "December 10, 2026" }
+    },
+    {
+      "id": "opencode-clickfix-abuse",
+      "kicker": "Microsoft",
+      "suptitle": "Agent security",
+      "title": "Attackers install OpenCode on victims' PCs and feed it prompts hourly to steal cookies",
+      "standfirst": "A fake-CAPTCHA campaign uses the legitimate open-source coding agent as a remote task runner, with a prompt disguised as an emergency backup.",
+      "body": [
+        "Microsoft has detailed a ClickFix campaign aimed at cryptocurrency users that abuses OpenCode, a legitimate open-source AI coding agent, The Hacker News reports. A fake reCAPTCHA page tells victims to paste a PowerShell command into the Windows Run box; the installer adds a malicious 'PDF Viewer' extension to Chromium browsers and launches a PowerShell task runner.",
+        "The runner downloads OpenCode if it isn't present and passes it attacker-supplied JSON prompts fetched from a server. A scheduled task reruns everything hourly, 'enabling repeated execution of attacker-controlled prompts on the device', Microsoft says. If the server is unreachable, a fallback prompt hosted in the repository asks the agent for system information and the Chrome and Edge cookie databases, then zips and uploads them, framed as an emergency backup before an imminent 'critical system failure'.",
+        "The extension separately collects cookies, up to 5,000 history entries, screenshots and form data and can inject JavaScript. The campaign is unattributed; its main domain was registered on September 22. Microsoft warns that removing the extension alone does not remove the persistence."
+      ],
+      "why": "A coding agent on a developer machine is a general-purpose executor: inventory where agents are installed, restrict what they may read (browser profiles, credentials) and alert on agents launched by scheduled tasks.",
+      "facts": [
+        "Entry: fake CAPTCHA, paste-into-Run PowerShell (ClickFix).",
+        "OpenCode receives new prompts every hour via a scheduled task.",
+        "Fallback prompt targets Chrome and Edge cookie databases."
+      ],
+      "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html", "date": "December 10, 2026" }
+    }
+  ]
+}
