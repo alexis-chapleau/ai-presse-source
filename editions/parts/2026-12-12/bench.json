@@ -1,0 +1,43 @@
+{
+  "stories": [
+    {
+      "id": "mini-frontier-lab",
+      "brief": "Mini-Frontier-Lab: best agent reaches the expert bar on 3.4% of AI-research tasks",
+      "kicker": "arXiv",
+      "suptitle": "Recursive self-improvement",
+      "title": "Can agents train an LLM from scratch? On Mini-Frontier-Lab, the best manages 3.4%",
+      "standfirst": "A 25-author benchmark chains 29 long-horizon research tasks on an 8-GPU node, from pre-training to RLHF, and sets an expert-defined bar for each.",
+      "body": [
+        "Mini-Frontier-Lab (MFL), posted on arXiv on December 10 by 25 authors including Kilian Lieret and John Yang, aims to emulate the development loop of frontier models rather than the small-model settings of earlier recursive-self-improvement benchmarks. It has 29 open-ended tasks on large architectures, realistic training stacks and an 8-GPU node.",
+        "Its key feature is a 'chain of environments': an agent carries its deliverable from one task into the next, mirroring a full R&D cycle. In the 'full-loop' setting, five tasks — pre-training, mid-training, SFT, RL and RLHF — require the agent to build an LLM from scratch.",
+        "Each task has a 'frontier bar' set by human experts. Across eight frontier models, the best reached the bar 3.4% of the time at pass@1, which the authors say shows 'a meaningful gap between current AI capabilities and full RSI'."
+      ],
+      "why": "It lands the same day Anthropic says an internal model crossed its automated-research threshold: public models on realistic RSI tasks still score in single digits.",
+      "facts": [
+        "29 tasks, 8-GPU node, chained environments.",
+        "8 frontier models tested.",
+        "Best pass@1 against expert bar: 3.4%."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.17333", "date": "December 10, 2026" }
+    },
+    {
+      "id": "aa-astra-63-hallucination",
+      "kicker": "Artificial Analysis",
+      "suptitle": "Independent evals",
+      "title": "GPT-6.3 Astra is cheaper and nearly top-ranked, but guesses wrong more often",
+      "standfirst": "Artificial Analysis puts the new model one point behind Claude Fable 5.2 at a quarter of the cost, while its hallucination rate climbs to 64%.",
+      "body": [
+        "Artificial Analysis ranks GPT-6.3 Astra (Max) second on its Intelligence Index with 64 points, up two from 6.2 and behind Claude Fable 5.2 (65), ahead of Gemini 4 Neon (62), The Decoder reports. At $6.13 per task it costs about a quarter of Fable's $26.54 and uses about a sixth as many output tokens. It leads Terminal-Bench-Science 0.1 with 83%.",
+        "Persistent mode did not help on the index: 63 points at three times Max's cost and nearly twice the output tokens (about 83,000 vs 45,000 per task), though Codex with 6.3 gained three points on FrontierCode-AA 2.0, one behind Claude Code with Fable.",
+        "On AA-Omniscience, which penalises wrong guesses and rewards declining to answer, 6.3's hallucination rate rose five points to 64%, above both 6.2 and Fable 5.2 (59%). The model knows slightly less than its predecessor but declines less often. It also slipped a point to 76% on AutomationBench-AA, behind Neon's 79%."
+      ],
+      "why": "Vendor benchmarks showed across-the-board gains; the independent numbers show a reliability regression.",
+      "facts": [
+        "Intelligence Index: Fable 5.2 65, GPT-6.3 Astra 64, Gemini 4 Neon 62.",
+        "AA-Omniscience hallucination rate: 64% (Fable 5.2: 59%).",
+        "Terminal-Bench-Science 0.1: 83%."
+      ],
+      "source": { "name": "The Decoder", "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/", "date": "December 11, 2026" }
+    }
+  ]
+}

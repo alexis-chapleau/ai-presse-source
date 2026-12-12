@@ -1,0 +1,104 @@
+{
+ "stories": [
+  {
+   "id": "australia-cyber-week",
+   "featured": true,
+   "brief": "Australia 'in an active conflict': 20+ firms and NAB hit as AI speeds attacks",
+   "kicker": "Australia",
+   "suptitle": "Wave of attacks",
+   "title": "Banks, supermarkets, a government department: Australia reels from a fortnight of AI-fuelled hacks",
+   "standfirst": "At least 20 companies and two departments have been hit, including National Australia Bank and Woolworths; the cyber minister says the time from finding a flaw to exploiting it has fallen from two and a half years to 31 minutes.",
+   "body": [
+    "National Australia Bank, one of the country's four major banks, was knocked offline for several hours on Wednesday, one of at least 20 Australian companies and two government departments attacked in the past fortnight, The Guardian reports. Victims include Woolworths, Australia Post, Bunnings, Monash IVF, hotels and health companies; by Friday the federal attorney general's department had also been breached.",
+    "A meeting of hundreds of finance companies with the Australian Signals Directorate, originally called to discuss encryption weaknesses after the NSA's warning, turned into one of several emergency responses. Federal cabinet and the national coordination mechanism met security agencies on Thursday.",
+    "Prime minister Anthony Albanese told reporters the country was in an 'active conflict', with attacks as often as every six minutes. 'The rapid development of AI is contributing to the rise of these incidents globally. It's not the cause of every incident, but it is a major factor,' he said. He will meet Dario Amodei and Sam Altman in the US around the G20 and tell them Australia expects them to do what they can to prevent attacks.",
+    "Cyber security minister Tony Burke said briefings showed the time between a malicious actor finding a vulnerability and exploiting it had fallen from two and a half years to 31 minutes within a year. Experts quoted by the Guardian also blame Australia's outdated privacy laws. Semafor links the wave to other AI-assisted incidents this week, including a US insurer with nearly $800bn under management that took systems offline."
+   ],
+   "why": "It is the clearest case yet of a national government treating AI-accelerated hacking as a live emergency rather than a forecast.",
+   "facts": [
+    "At least 20 companies and two government departments hit in two weeks.",
+    "Attacks as frequent as every six minutes, per Albanese.",
+    "Vulnerability-to-exploit time: 2.5 years → 31 minutes, per Burke."
+   ],
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+    "date": "December 12, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted"
+    }
+   ]
+  },
+  {
+   "id": "mozilla-gpt6-cyber-146-bugs",
+   "kicker": "Mozilla / OpenAI",
+   "suptitle": "Defensive AI",
+   "title": "Mozilla's agent pipeline found 146 Firefox bugs in three weeks, 17 of them high-severity",
+   "standfirst": "Built on GPT-6 Cyber, two agents in separate virtual machines find, verify and patch flaws; Mozilla says it is now finding and fixing about eight times as many bugs as in 2025.",
+   "body": [
+    "Mozilla built an agentic workflow around OpenAI's GPT-6 Cyber that found 146 bugs in about three weeks of testing on current Firefox code, 17 of them high-severity, according to an OpenAI customer story. A thin Python wrapper around the Codex SDK orchestrates scans of selected code, commit scans and searches for patterns linked to known bugs.",
+    "Each target goes to an agent in its own virtual machine with Firefox's source and Mozilla's fuzzing tools. A finding must pass a deterministic check such as a crashing test case; a second agent then checks it is real — including whether the first agent altered the code to cause the crash — and rates severity. 'Between those two gates, we actually have an extremely low false positive rate,' says Mozilla's Grinstead. Engineers write and review the final patches.",
+    "In variant scans, 198 targets derived from high-severity bugs fixed in 2023 yielded 14 new bugs, three high-severity. Mozilla says it is finding and fixing roughly eight times as many bugs as in 2025, and that fixes from OpenAI's cyber team shipped before Pwn2Own, where no competitor compromised Firefox."
+   ],
+   "why": "A concrete, numbers-backed example of the defensive side of the cyber capabilities that put frontier models at 'Critical'.",
+   "facts": [
+    "146 bugs, 17 high-severity, ~3 weeks.",
+    "Variant scan: 198 targets → 14 new bugs.",
+    "~8x more bugs found and fixed than in 2025."
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "December 2026"
+   }
+  },
+  {
+   "id": "cryptographers-open-letter",
+   "kicker": "Cryptography",
+   "suptitle": "Open letter",
+   "title": "Hellman, Rijmen and Daemen lead 100 cryptographers asking labs to let them use the new models",
+   "standfirst": "Signatories say the restrictions OpenAI and Anthropic placed on AI-assisted cryptanalysis slow defenders while attackers can turn to other models.",
+   "body": [
+    "More than 100 cryptography researchers signed a Friday open letter asking OpenAI and Anthropic to reconsider limits on using their models for cryptanalysis, The Register reports. Signatories include Turing Award winner Martin Hellman, Rijndael (AES) designers Vincent Rijmen and Joan Daemen, and post-quantum expert Vadim Lyubashevsky.",
+    "The letter follows the labs' joint statement that they had 'separately found weaknesses in some of the cryptography that protects the internet', and Anthropic's later usage-policy change barring Claude from being used to develop new ways to break widely used cryptography or solve the problems its security depends on.",
+    "'Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,' the signatories write. 'The current restrictions hinder that work.' They call on both companies to give the cryptography community access to state-of-the-art models 'under narrow safeguards against misuse'. Neither company responded to The Register."
+   ],
+   "why": "The labs' own joint statement called repeated attempts to break cryptosystems a best practice; the letter tests whether that principle survives their new restrictions.",
+   "facts": [
+    "100+ signatories, including Hellman, Rijmen, Daemen, Lyubashevsky.",
+    "Asks for narrow, safeguarded access for researchers.",
+    "No response yet from OpenAI or Anthropic."
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+    "date": "December 11, 2026"
+   }
+  },
+  {
+   "id": "github-bounty-ai",
+   "kicker": "GitHub",
+   "suptitle": "Bug bounties",
+   "title": "AI-assisted hunting pushes GitHub's bug bounty payouts toward $1 million",
+   "standfirst": "Submissions more than doubled to 4,100 this year; GitHub now demands a working proof of concept.",
+   "body": [
+    "GitHub paid $967,280 in bug bounties between January 1 and November 30, already above 2025's $756,278 total, SecurityWeek reports. It received 4,100 submissions across its public and VIP programmes, more than double last year, a surge it attributes partly to researchers using AI. 'AI is reshaping how research gets done, and submission volume continues to climb,' the company says.",
+    "In response it now requires a working proof of concept and validated outputs, moved the public programme to fixed rewards (top $10,000) and made its invite-only VIP programme permanent with top rewards above $30,000. Its record $100,000 payout this year went to Wiz for CVE-2026-3854, a remote-code-execution flaw in the pipeline processing git pushes."
+   ],
+   "why": "Bounty programmes are a visible gauge of how AI is changing both the volume and the quality bar of vulnerability research.",
+   "facts": [
+    "$967,280 paid Jan 1–Nov 30, 2026.",
+    "4,100 submissions, more than double 2025.",
+    "Proof of concept now mandatory."
+   ],
+   "source": {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "date": "December 12, 2026"
+   }
+  }
+ ]
+}

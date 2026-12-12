@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "id": "kaplan-nature-interview",
+      "opinion": true,
+      "brief": "Jared Kaplan: in 2027 'almost all' important discoveries will involve AI",
+      "kicker": "Anthropic",
+      "suptitle": "Interview",
+      "title": "Kaplan: biology is Anthropic's top science priority, and 2027 discoveries will mostly involve AI",
+      "standfirst": "Anthropic's chief science officer tells Nature its small wet lab finds Claude can generate hypotheses from existing data, and that 'science will be forever changed'.",
+      "body": [
+        "Jared Kaplan, the theoretical physicist who co-founded Anthropic and is its chief science officer, spoke to Nature in London on December 8. 'What may not be obvious — but hopefully will become obvious over the next few months — is that our highest priority is biology and biomedical research,' he said.",
+        "Anthropic has a discounted-access programme for scientists with more than 400,000 seats in use, gives grants for research with Claude, and runs a small wet lab 'where we're trying to test what Claude can do. And Claude seems to be able to generate hypotheses based on existing data.' He expects new insights from re-examining and combining existing datasets, particularly in genomics, and says the company has seen such syntheses in biology internally.",
+        "He wants Claude better at 'research taste' and at exposition, so people can understand and validate what it finds. By default, he says, Anthropic does not train on data from scientists using Claude Science or its commercial plans.",
+        "'In 2027, I think that almost all of the most important scientific discoveries will involve AI in some significant way — probably most of the important theoretical discoveries or synthesis of data kinds of discoveries. And I think that science will be forever changed.'"
+      ],
+      "why": "After a year dominated by maths, Anthropic is signalling that biomedicine is where it intends to make its scientific mark next.",
+      "facts": [
+        "400,000+ discounted seats in use by scientists.",
+        "Small in-house wet lab testing Claude's hypotheses.",
+        "No default training on Claude Science or commercial data."
+      ],
+      "source": { "name": "Nature", "url": "https://www.nature.com/articles/d41586-026-04061-4", "date": "December 11, 2026" },
+      "image": { "url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04061-4/d41586-026-04061-4_54083244.jpg", "credit": "NATURE" }
+    },
+    {
+      "id": "insilico-ceo-self-test",
+      "kicker": "Insilico Medicine",
+      "suptitle": "AI drug discovery",
+      "title": "Insilico's CEO tested the company's AI-designed painkiller on himself, alarming regulators",
+      "standfirst": "Alex Zhavoronkov was the only participant in a UAE trial of non-opioid candidate ISM9528; a former FDA official calls it 'cowboyism'.",
+      "body": [
+        "Insilico Medicine presented data from a trial of ISM9528, a non-opioid pain candidate discovered with its generative AI platforms PandaOmics and Chemistry42, in which chief executive Alex Zhavoronkov was the sole participant, The Scientist reports. The study, in the United Arab Emirates, gave him escalating single oral doses on days one, four and seven of a nine-day regimen; pharmacokinetics were as predicted and the compound appeared safe.",
+        "Pain responses were tested with ice-water immersion and capsaicin rubbed on his torso. Zhavoronkov acknowledged a 'real conflict of interest' and that 'a single model cannot stand in for the complexity of clinical pain'. Insilico says it has named 12 preclinical candidates in the first 11 months of 2026.",
+        "Peter Pitts, a former FDA associate commissioner, said the design would be excluded under US rules: 'Cowboyism is not allowed and should never be allowed.' 'I'm all for an accelerated process, but not at the expense of accuracy and, ultimately, patient safety,' he added."
+      ],
+      "why": "AI is compressing discovery timelines; this shows the pressure to compress clinical safeguards along with them.",
+      "facts": [
+        "One participant: the CEO.",
+        "12 preclinical candidates in 11 months of 2026.",
+        "Trial run in the UAE."
+      ],
+      "source": { "name": "The Scientist", "url": "https://www.the-scientist.com/insilico-medicine-s-self-tested-ai-drug-raises-concerns-among-experts-75379", "date": "December 9, 2026" }
+    },
+    {
+      "id": "esm2-structural-blind-spot",
+      "kicker": "arXiv",
+      "suptitle": "Protein models",
+      "title": "ESM-2 knows the structure but doesn't use it: a fix for its worst stability errors",
+      "standfirst": "Charge-changing mutations drive the protein language model's biggest mistakes, though probes show the needed structural information is already in its embeddings.",
+      "body": [
+        "Krish Gopalan and Sanjay Balaji tested the assumption that ESM-2 is uniformly accurate when predicting how mutations change protein stability (arXiv, December 10). Stratifying errors, they found charge-changing mutations cause significantly larger errors than others.",
+        "Probes on ESM-2's embeddings show 85–95% of large-error mutations are 'utilization failures': the structural information is present inside the model but not reflected in its output. A lightweight correction model combining ESM-2's raw score with five structural features closes 43.5% of the Spearman gap, 65.3% of the Pearson gap and 96.5% of the error gap to a fully structure-aware model.",
+        "On 598 independent clinical variants including gnomAD, the corrected model matches ESM-2's pathogenic/benign separation at AUC of about 0.94 and lifts separation in a weak structural subgroup from 0.815 to 0.947."
+      ],
+      "why": "Clinical variant interpretation leans on cheap sequence models; knowing exactly where they fail makes them safer to use.",
+      "facts": [
+        "Charge-changing mutations: largest errors.",
+        "85–95% of big errors are 'utilization failures'.",
+        "MAE gap to structure-aware model closed by 96.5%."
+      ],
+      "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16089", "date": "December 10, 2026" }
+    }
+  ]
+}

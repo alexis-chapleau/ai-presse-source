@@ -1,0 +1,71 @@
+{
+ "stories": [
+  {
+   "id": "rfq-coding-agent",
+   "kicker": "arXiv",
+   "suptitle": "Accelerator physics",
+   "title": "A coding agent redesigns a Los Alamos accelerator cavity, and the physicist catches what it missed",
+   "standfirst": "Directed by an accelerator physicist, a general-purpose agent designed radiofrequency quadrupole vanes comparable to the published design; each error that mattered surfaced only when a result was checked another way.",
+   "body": [
+    "Olivier Shelbaya asked whether a general-purpose coding agent, conducted by an accelerator physicist, could design radiofrequency quadrupole (RFQ) vanes following the published Los Alamos procedure, and what must be checked before trusting the result (arXiv, December 10). The test case is a compact RFQ built by Los Alamos with Grumman to accelerate 30 mA of H- ions from 30 keV to 1 MeV, for which no published per-cell vane design was found.",
+    "The agent replaced the traditional cell-by-cell construction with a search over smooth vane profiles, run with existing physics codes; the physicist set the goal, chose the checks and judged which results were sound.",
+    "One intermediate design failed when tracked in the computed field of its own vanes: its peak-field estimate had assumed a different vane tip from the one tracked. The final design keeps peak surface field below the published limit on every cell and, in simulation, accelerates 89% of a continuous 30 mA beam, with three space-charge codes agreeing — comparable to the published design.",
+    "The paper's central lesson: 'Each error that mattered was found only when a result was checked another way: with a second code, a computed field or a finer grid.'"
+   ],
+   "why": "A candid account of where agentic physics design succeeds and where human-chosen cross-checks remain the safety net.",
+   "facts": [
+    "Target: 30 mA H-, 30 keV → 1 MeV.",
+    "89% transmission in simulation, three codes agreeing.",
+    "Single author; agent used existing physics codes."
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16142",
+    "date": "December 10, 2026"
+   }
+  },
+  {
+   "id": "brilliance-synchrotron",
+   "kicker": "arXiv",
+   "suptitle": "Light sources",
+   "title": "Human-AI co-design reaches a few-picometre synchrotron ring",
+   "standfirst": "With an accelerator-physics agent called Brilliance, three researchers designed a 1.45 km, 3.5 GeV ring that reaches the diffraction limit at 10 keV.",
+   "body": [
+    "Jinyu Wan, Yu Zhao and Yi Jiao report a human-AI co-design of an ultralow-emittance synchrotron light source with Brilliance, an accelerator-physics agent (arXiv, December 10). Such rings can deliver diffraction-limited hard X-rays, but intrabeam scattering and chromatic nonlinearity constrain emittance, dynamic aperture and beam lifetime.",
+    "Working with the agent, the team diagnosed and bypassed those bottlenecks using horizontal-field wigglers, harmonic RF and a high-beta straight. The resulting 1.45 km, 3.5 GeV ring reaches the 10 keV diffraction limit at 1 nC across 40 user straights, with multi-millimetre local dynamic aperture and hour-level lifetime."
+   ],
+   "why": "Lattice design for light sources is a specialist craft; agents are starting to contribute ideas, not just run optimisations.",
+   "facts": [
+    "1.45 km ring, 3.5 GeV, 40 user straights.",
+    "Diffraction-limited at 10 keV, 1 nC."
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16347",
+    "date": "December 10, 2026"
+   }
+  },
+  {
+   "id": "autophysicist-t",
+   "kicker": "arXiv",
+   "suptitle": "Theoretical physics",
+   "title": "AutoPhysicist-T tries to make every AI physics claim traceable to its evidence",
+   "standfirst": "A 25-stage open-source workflow ran two holographic-QCD case studies and produced exploratory reports rather than finished papers.",
+   "body": [
+    "Xun Chen and Stefano Nicotri present AutoPhysicist-T, an LLM-based workflow that starts from a TeX source, PDF or arXiv ID, builds literature context from arXiv and INSPIRE-HEP, and records the research question, assumptions, closest prior work and the minimum evidence needed to judge a contribution (arXiv, December 10).",
+    "Its 25 stages run from planning and derivation through evidence synthesis, manuscript preparation and review, keeping all intermediate artifacts. In two holographic-QCD case studies, each run produced an exploratory report documenting the checks performed and remaining open questions. The authors stress that model-assisted reviews 'do not replace independent scientific assessment'. The code is GPL-licensed."
+   ],
+   "why": "As AI physics output floods in, provenance tooling like this is how referees could tell checked claims from plausible ones.",
+   "facts": [
+    "25 stages, retrieval from arXiv and INSPIRE-HEP.",
+    "Two holographic-QCD case studies.",
+    "GPL v3 or later."
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16988",
+    "date": "December 10, 2026"
+   }
+  }
+ ]
+}

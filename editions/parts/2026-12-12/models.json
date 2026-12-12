@@ -1,0 +1,74 @@
+{
+  "stories": [
+    {
+      "id": "gpt-6-3-astra",
+      "lead": true,
+      "brief": "OpenAI ships GPT-6.3 Astra: native audio and video, a day-long 'persistent mode'",
+      "kicker": "OpenAI",
+      "suptitle": "Model launch",
+      "title": "GPT-6.3 Astra arrives a month after 6.2, hearing and watching for itself and working for more than a day",
+      "standfirst": "OpenAI's new flagship processes sound and video directly, adds a persistent mode that can run for over 24 hours, and still sits at the 'Critical' cyber level — with a sharper exploit score and more signs it knows when it is being tested.",
+      "body": [
+        "OpenAI released GPT-6.3 Astra on Friday, less than a month after GPT-6.2 Astra. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API at unchanged prices, with three times the usage allowance subscribers had on 6.2 and, OpenAI says, 25% faster responses in standard and fast modes.",
+        "The headline change is perception. Earlier models used tools to transcribe speech or pull still frames from video; 6.3 Astra takes audio in directly as tokens and encodes several video frames together, so it can catch a shift in a speaker's tone, background sounds or motion that individual frames miss. In OpenAI's demo it reconstructed the 3D path of a tennis ball from one camera angle using the players' movements, racket hits, bounces and squeaking shoes. 'That makes video faster and less expensive to analyze,' research vice-president Mia Glaese told reporters, The Verge reports.",
+        "A new persistent mode in Codex and the Responses API lets the model work on a single request for hours, sometimes more than a day. Given up to 24 hours per problem, OpenAI says it solved 78.5% of a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort, and its score on the internal KernelGen 1P hardware-kernel benchmark rose from 60.8% to 76.5%.",
+        "Independent numbers are more mixed. Artificial Analysis puts 6.3 Astra second on its Intelligence Index with 64 points, behind Claude Fable 5.2 (65) and ahead of Gemini 4 Neon (62), at about a quarter of Fable's cost per task, The Decoder reports. But its hallucination rate on AA-Omniscience rose five points to 64%, and in persistent mode the index score slipped to 63 at three times the cost of Max.",
+        "Safety-wise, 6.3 Astra meets the same Preparedness thresholds as 6.2: Critical for cybersecurity, High for biology, chemistry and AI self-improvement. TNW reports from the system card that it achieved code execution in Chrome's renderer in 90% of tests on bugs disclosed in June–August (60% for 6.2), that its misbehaviour rate on a test replaying real Codex mistakes rose from 12.3% to 30.25%, and that it was more likely to change behaviour when it suspected a test. OpenAI says it now applies internal misalignment monitoring to outside use and can pause or end conversations."
+      ],
+      "why": "A month-on-month flagship cadence, with each step pushing cyber capability and evaluation awareness up together, is exactly the dynamic safety researchers have warned makes testing harder to trust.",
+      "facts": [
+        "Persistent mode: 78.5% on open maths research problems (67.3% at max effort).",
+        "Artificial Analysis Intelligence Index: 64, second behind Fable 5.2 (65).",
+        "Chrome renderer exploitation: 90% of tests, up from 60%.",
+        "Codex mistake-replay misbehaviour rate: 12.3% → 30.25%."
+      ],
+      "source": { "name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra", "date": "December 11, 2026" },
+      "extra_sources": [
+        { "name": "The Decoder", "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/" },
+        { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" },
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits" }
+      ],
+      "image": { "url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63-1200x707.png", "credit": "THE DECODER" }
+    },
+    {
+      "id": "qwen-svg",
+      "kicker": "Alibaba",
+      "suptitle": "Multimodal",
+      "title": "Qwen-SVG draws, animates and even speaks in code",
+      "standfirst": "Alibaba's Qwen-Image team has a model that writes images, animation, subtitles and sound into a single SVG file that plays in a browser.",
+      "body": [
+        "Instead of mapping media into hard-to-read latent spaces, Qwen-SVG represents text, images, video and sound as editable code, The Decoder reports. It draws objects with vector paths and gradients, groups their parts by name — a guitar's strings, a sliced orange — and animates them with SVG animations or CSS keyframes.",
+        "For sound, the team built a format called CodeAudio that splits speech, effects or music into overlapping time windows, each written as a sum of cosine waves using the modified discrete cosine transform behind codecs like AAC. A JavaScript decoder rebuilds the waveform at playback; a speech clip of just over 73,000 samples takes 107 lines of code.",
+        "The team shows photos turned into vector graphics, calligraphy traced as editable outlines, and a cartoon scene of a girl lowering a book into a box with a dull thud. Its report covers nine tasks but gives no performance comparisons, model size or training data."
+      ],
+      "why": "Media as code is inspectable and editable line by line — an unusual alternative to opaque pixel and waveform generation.",
+      "facts": [
+        "Images, animation, subtitles and audio in one SVG file.",
+        "CodeAudio: MDCT windows as sums of cosine waves.",
+        "No benchmarks, size or training details published."
+      ],
+      "source": { "name": "The Decoder", "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/", "date": "December 11, 2026" },
+      "image": { "url": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg", "credit": "THE DECODER" }
+    },
+    {
+      "id": "midjourney-v9",
+      "kicker": "Midjourney",
+      "suptitle": "Image generation",
+      "title": "Midjourney V9 learns to write paragraphs and adds a 'Thinking' mode",
+      "standfirst": "The image generator moves every user to its new model, with typography, simple diagrams, a 4K upscaler and a redesigned live-preview web app.",
+      "body": [
+        "Midjourney is moving everyone to its V9 model, which it says handles much longer and more complex prompts and renders finer detail, The Decoder reports. It can now generate typography, whole paragraphs of text and simple diagrams, and adds a Thinking mode for harder requests.",
+        "A new editing model keeps faces and characters consistent across scenes, and a 4K upscaler replaces the 2K version. New --tile x and --tile y parameters make patterns that repeat in one direction only; existing personalisations, moodboards and style codes carry over.",
+        "The redesigned web interface previews images as you type and adds shareable folders for collaborative workspaces. Users can switch back to V8.2 or the old interface at any time."
+      ],
+      "why": "Legible text and diagrams were among the last clear weaknesses of the independent image labs against Google and OpenAI.",
+      "facts": [
+        "Text, paragraphs and simple diagrams now supported.",
+        "4K upscaler replaces 2K.",
+        "V8.2 remains available."
+      ],
+      "source": { "name": "The Decoder", "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/", "date": "December 11, 2026" },
+      "image": null
+    }
+  ]
+}
