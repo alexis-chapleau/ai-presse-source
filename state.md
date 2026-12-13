@@ -1,10 +1,40 @@
 # Le Quotidien IA — state
 
 ## Last issue
-- Number: 47
-- Date: 2026-12-12
+- Number: 48
+- Date: 2026-12-13
 
 ## Stories used (last 7 editions)
+
+### 2026-12-13 (No. 48)
+- LEAD [Math] OpenAI 12 manuscripts: Schanuel, abc (explicit bound), extended RH for Dedekind zeta, Mumford–Tate, Leopoldt; Lean Comparator challenges added (openai/math history; OfficeChai; Aaronson) — https://github.com/openai/math/blob/main/history.md
+- [Math] LW djbinder "Have AIs built new mathematical theories?" (opinion) — https://www.lesswrong.com/posts/rWy7PogxomwyYnqHn/have-ais-built-new-mathematical-theories-have-humans
+- [Models] Ai2 Molmo 3 (The Decoder) — https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/
+- [Models] Shared data suppliers study + Google pauses Mercor (Decoder; TechCrunch) — https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/
+- [Practical] Codex Persistent Mode docs (Decoder) — https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/
+- [Practical] WhatsApp on-device scam alert (Wired) — https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
+- [Practical] OpenAI enterprise −42% vs target, WSJ (TechCrunch) — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+- [Eng] VibeMaquis agent-written DMRG (arXiv, Reiher) — https://arxiv.org/abs/2612.15591
+- [Eng] Perplexity Codex fleet, PRs from Slack (OpenAI, Dec 8) — https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+- [Safety] AISI technical best-practice drafts (AISI; Decoder) — https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development
+- [Safety] Apollo embedded scheming assessments (LessWrong) — https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations
+- [Safety] Zvi "Alignment: Fake It Until You Make It" (opinion) — https://thezvi.substack.com/p/alignment-fake-it-until-you-make
+- [Cyber] Maryland state of emergency + Albanese G20 "not an accelerant" (Guardian) — https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore
+- [Cyber] Microsoft: ARTEX in NemesIIS attacks (THN) — https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+- [Cyber] AI agent extracts HDCP 2.x keys from 814 firmwares (Tom's HW) — https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models
+- [Doom] Weinberg (ex-Anthropic) and Wang (ex-OpenAI) join Encode, SB 27; Claude R&D 1%→26% (TechCrunch) — https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+- [Doom] Easterly "closing window of peril" (Wired, opinion) — https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
+- [Hardware] ERCOT: 286/429 DC applicants no customer (Tom's HW) — https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher
+- [Hardware] DePue weight forensics of chip origins (IEEE Spectrum) — https://spectrum.ieee.org/ai-model-forensics-chip-origins
+- [Hardware] Verge on OpenAI water/power numbers (opinion) — https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+- [Bench] Andon Labs MMM-Bench, 0/15 profitable (Andon) — https://andonlabs.com/evals/mmm-bench
+- [Bench] Tracebit game decoys −21% objectives (Verge) — https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+- [Physics] HealDA v2 beats ERA5 initialisation (arXiv) — https://arxiv.org/abs/2612.15734
+- [Physics] Aaronson Q2B "Superhuman Era" talk (opinion) — https://scottaaronson.blog/?p=10487
+- [Science] LeaRes agentic airway flow (arXiv) — https://arxiv.org/abs/2612.13594
+- [Science] AbbVie–Latent Labs partnership (PR Newswire, Dec 10) — https://www.prnewswire.com/news-releases/abbvie-and-latent-labs-announce-ai-partnership-to-advance-design-of-novel-therapeutics-302962201.html
+- Featured: maryland-cyber-emergency (cyber), encode-ex-lab-insiders (doom), mmm-bench-andon (bench). Quote: Easterly "We know how to make these capabilities more powerful. We don't know how to make them safer." Number: 12 (OpenAI manuscripts).
+- arXiv IDs used: 2612.15591, 2612.15734, 2612.13594
 
 ### 2026-12-12 (No. 47)
 - LEAD [Models] GPT-6.3 Astra: native audio/video, persistent mode (78.5% open maths problems), Chrome renderer 90%, Codex misbehaviour 12.3→30.25% (OpenAI; Decoder; Verge; TNW) — https://openai.com/index/introducing-gpt-6-3-astra
@@ -223,7 +253,9 @@ Timeline (all sourced from published editions):
 - 2026-12-09 Anthropic bans all Claude cryptanalysis; Times reports elliptic-curve weakness — https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
 - 2026-12-11 Jacob Aron (New Scientist, opinion): restrictions would entrench the labs — https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/
 - 2026-12-11 100+ cryptographers (Hellman, Rijmen, Daemen, Lyubashevsky) open letter asking OpenAI/Anthropic for safeguarded model access — https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228
-Follow up: which algorithms the joint-statement weaknesses affect; CIRG statement; NSA/Reuters rule details; OpenAI/Google cryptanalysis filters; BN254/BLS12-381 fallout.
+- 2026-12-12 ABC News: NSA 'immediate transition', MI6 'potentially catastrophic risks' — https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864
+- 2026-12-12 Easterly (Wired, opinion): 'closing window of peril' — https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
+Follow up: ABC claim that OpenAI/Anthropic/Google halted AI crypto research (unconfirmed); which algorithms the joint-statement weaknesses affect; CIRG statement; NSA/Reuters rule details; OpenAI/Google cryptanalysis filters; BN254/BLS12-381 fallout.
 
 ### nvidia-huang-affair (section hardware) — The Huang affair: Nvidia, Megaspeed and Washington
 Scope: Jensen Huang's ties to Alice Huang (alleged MSS recruit) and Megaspeed; his resignation and reinstatement; chip
@@ -248,6 +280,7 @@ Timeline (all sourced from published editions):
 - 2026-12-09 10-Q filed: 11 risk factors, export fines, $118bn neocloud guarantees — https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
 - 2026-12-10 House Intel: chips "have been diverted to China"; rent-only Vera Rubin for regional clouds — https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
 - 2026-12-11 After classified House Intel hearing: Fallon 'criminal activity or just incredible negligence'; WSJ: probe widening to Commerce export controls; Lutnick lobbies to share blame with Bessent — https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
+- 2026-12-12 Guardian: devices left unsupervised; board subpoenas and device forensics proposed — https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry
 Follow up: calls for Huang's removal; Warner January testimony; Lutnick Senate Banking Dec 17; SEC review; board inquiry.
 
 ### pause-push (section doom) — The pause push: who wants to slow AI down, and how
@@ -269,9 +302,12 @@ Timeline (all sourced from published editions):
 - 2026-12-11 Krueger's "Stop AI Now" plan — https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1
 - 2026-12-11 Anthropic: Model 7 crosses automated-research threshold; next flagship pretraining delayed to January; 14-day wait trial — https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
 - 2026-12-11 219-scenario paper on Anthropic's site: compute+headcount freeze buys only 3.4 months in explosive scenarios — https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/
+- 2026-12-12 Weinberg (ex-Anthropic) and Wang (ex-OpenAI) join Encode for SB 27 — https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+- 2026-12-12 UK AISI draft technical best practices — https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development
 Follow up: SB 27 / AB 1 progress; hearings on federal pause/moratorium bills; OpenAI's promised concrete limits.
 
 ## Notes for next run
+- Dec 13 run (No. 48): all 11 sections + 3 dossiers written, 0 fallbacks; Step 0 pulls brought nothing new. Follow up: expert reactions to OpenAI's Dec 12 drop (Schanuel/abc/ERH) — Lean Comparator replay results, Pasten quoted by secondary sites (madrobot.blog, not read), Quanta/Tao/Kalai; Alpöge Claude abc release; Albanese–Altman/Amodei/Pichai G20 meetings (Dec 14); Carney "technology stability board"; Lutnick Senate Banking Dec 17; Maryland/Vimo attack attribution; HashiCorp HCP Terraform breach (AI link unknown). Uncovered: Decoder ASRI management research for agent teams (paywalled); TNW Tom Brown share pledge; TNW Apexx/Ryanair breach; Guardian UK breaches wave (Premier Inn, Gumtree, Jet2); techxplore Trump vuln-hunt order (403); Tom's HW TeraFab poaching, Seagate sold out, Amodei horse; LW Nuclear Freeze; arXiv PerturbScope 2612.15571, recoverability 2612.16820. Avoid: TNW "confidently wrong answers" (Bixberry promo); aggregator leaderboards. Workflow: scripts in AppData\Local\Temp\qia-1213; arXiv API returned 429 all morning — arxiv.org/list/<cat>/recent?show=500 + abs pages via curl worked instead. dos.py caught the openai/math Dec 12 commit.
 - Dec 12 run (No. 47): built at 06:40 against an out-of-date local copy (9 sections, old dossiers); both pushes were rejected because the Dec 11 redesign was only on GitHub. Re-merged the same day on top of the redesign: dossier parts rewritten for the three new dossiers; Practical AI and AI for Engineers filled later the same day (2 + 3 stories); edition re-pushed. Note: MIT TR "dim software factories" (Dec 11) is SPONSORED (Sonar) — avoid. Eng leads not used: Perplexity runs Codex across its whole SDLC, PRs from phones/Slack (OpenAI customer story, Dec 8); Sierra 3 months in 2 days with Codex (Dec 4); HF recall-eval agent memory (Dec 9); Decoder single agent vs subagents (Oct 25, paywalled). Follow up: Anthropic primary risk report for Model 7 + 219-scenario paper URL (anthropic.com; only Decoder used); GPT-6.3 Astra system card PDF details and METR/AISI evals; lab replies to cryptographers' letter; Australia attack attribution and Albanese–Amodei/Altman meeting at G20; Kollár–Bhatt resolution-of-singularities release (who is the anonymous prover?), Anthropic invariant-subspace repo; Alpöge abc proofs release; WSJ Commerce export-control probe; Lutnick Senate Banking Dec 17. Uncovered: Trump order for agencies to hunt cyber vulns (techxplore 403); TechCrunch 'nationalizing AI' security clearances; Semafor rogue-agent blame; Guardian AI income inequality; OpenAI missed November targets/IPO (Decoder, TNW); Anthropic joins Nasdaq 100; IBM $30bn quantum; Intel Etherscape; LW Nuclear Freeze blueprint; Zvi 'Pivots, Warnings'; Nature Briefing NeurIPS; techxplore 'Has AI broken internet security?' (mathematician). Workflow: scripts in AppData\Local\Temp\qia-1212 (flt.py Dec 11-12, arx.py cutoff 2026-12-10); Saturday arXiv only Dec 10. openai.com readable with ex.py today; Nature via nat.py.
 - Dec 11 (owner, after No. 46): two new sections, Practical AI [practical] and AI for Engineers [eng], placed after New Models; fill both from tomorrow (2–4 stories each; see the task file). Dossiers replaced: openai-math and astra are retired; the three dossiers above are new and edition No. 46 was re-rendered with them. merge.py now takes its dossier list from the previous edition plus any dossier-<id>.json part file.
 - Dec 11 run (No. 46): all 11 part files written, 0 fallbacks. Follow up: Huang removal calls / Warner January testimony; Nscale financing; Anthropic pretraining-misalignment reactions; GitLab release shipping the reworded block; Klingner—Google response. Uncovered: Colossus 3 6 GW Arizona zoning vote (Tom's HW, URL truncated in feed); Rapidus–Nvidia; Supermicro whistleblower; Wired 'Neuralese'; Register open-weight models vs Mythos (overlaps Dec 10 AISI Kimi); Meta brain foundation model (Decoder); OpenCode fake-CAPTCHA (THN); HF EU AI Office manipulation evals; Zvi AI #198; LW SB 27 analysis; AutoPhysicist-T 2612.16988; ESM-2 correction 2612.16089; ReForge steels 2612.15802. Workflow: scripts in AppData\Local\Temp\qia-1211 (flt.py Dec 10-11, arx.py cutoff 2026-12-09).

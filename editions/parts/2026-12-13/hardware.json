@@ -1,0 +1,63 @@
+{"stories": [
+{
+  "id": "ercot-phantom-data-centers",
+  "brief": "ERCOT: two-thirds of Texas data-centre grid requests have no customer",
+  "kicker": "Texas",
+  "suptitle": "Grid queue audit",
+  "title": "Two-thirds of Texas data centres asking for grid power have no customer yet",
+  "standfirst": "ERCOT's audit of large-load applications found 286 of 429 requesting data centres without a signed tenant, feeding fears that 'phantom' projects will push up household power bills.",
+  "body": [
+    "The Electric Reliability Council of Texas found that 286 of 429 data centres requesting a grid connection did not yet have a customer, 67% of applications, Tom's Hardware reports. The finding comes from ERCOT's Batch Zero Eligibility Verification Report, which audited the first group of proposed large-load projects.",
+    "ERCOT reclassified 18 of the 252 applications in the first batch, including a 400-megawatt project that paused construction as a result.",
+    "The share matches Wood Mackenzie's estimate that two-thirds of the electricity AI data centres have requested will not materialise. Developers often apply at several sites and keep the fastest approval, several projects may chase the same AI tenant, and many applicants are first-time builders less likely to finish.",
+    "The uncertainty makes it hard to plan generation: building too little could stunt AI growth, but building for demand that never arrives could raise utility prices for everyone."
+  ],
+  "why": "Grid planners now have hard numbers on how much of the AI power rush is speculative, which matters for both bills and the pace of the build-out.",
+  "facts": [
+    "286 of 429 applicants (67%) without a customer",
+    "18 of 252 first-batch applications reclassified; one 400 MW project paused",
+    "Wood Mackenzie: two-thirds of requested AI load unlikely to materialise"
+  ],
+  "source": { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher", "date": "December 12, 2026" }
+},
+{
+  "id": "depue-weights-chip-forensics",
+  "kicker": "IEEE Spectrum",
+  "suptitle": "Export-control forensics",
+  "title": "Model weights carry fingerprints of the chips that trained them",
+  "standfirst": "Will DePue's analysis of open-weight models, now verified by the Institute for Progress and another researcher, offers a remote way to tell which GPUs a lab used.",
+  "body": [
+    "Since the US Commerce Department restricted remote access to advanced AI chips in November, enforcing where chips are and who uses them has become a live problem, IEEE Spectrum writes. A November analysis by Will DePue, Sora co-creator and independent researcher, offers a new avenue: inferring training hardware from a model's weights.",
+    "Most developers initialise weights with PyTorch from a random seed. How those numbers are distributed across a GPU's streaming multiprocessors and threads depends on the chip architecture, and some initial values survive training unchanged. DePue concluded that DeepSeek, Moonshot AI, MiniMax and Ant Group trained models on advanced Nvidia chips.",
+    "Remote access was legal until the recent rules, and training could have happened in countries where the chips were allowed, so the finding is not evidence of wrongdoing. 'I think it's an interesting result, a robust result,' said Tim Fist of the Institute for Progress, which has verified it along with at least one other researcher.",
+    "The method adds to other proposed location checks, from chips that report to trusted servers to physical inspection."
+  ],
+  "why": "A verification tool that needs only published weights could matter as much to export-control enforcement as any on-chip mechanism.",
+  "facts": [
+    "Labs identified: DeepSeek, Moonshot AI, MiniMax, Ant Group",
+    "Blackwell: up to 148 SMs, up to 2,048 threads each",
+    "Verified by IFP and at least one other researcher"
+  ],
+  "source": { "name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins", "date": "December 12, 2026" }
+},
+{
+  "id": "verge-openai-water-numbers",
+  "opinion": true,
+  "kicker": "The Verge",
+  "suptitle": "Analysis",
+  "title": "OpenAI's per-query water and power figures leave out the communities next to the data centres",
+  "standfirst": "OpenAI says a median ChatGPT query uses 0.33 watt-hours and a sesame-seed of water; The Verge argues the medians hide where the strain actually falls.",
+  "body": [
+    "OpenAI's technical report this week put a median ChatGPT query at 0.33 watt-hours, about 15 seconds of television, and 0.002 millilitres of water. The average is 2.9 watt-hours, based on a US sample from July 2026.",
+    "The Verge's environment reporter notes OpenAI's own caveat: 'It measures queries, not communities. This study doesn't show our total footprint, or how any particular data center affects a community's water supply or grid.'",
+    "The piece argues that focusing on medians and percentiles makes it easy to dismiss the local impact that motivates environmental reporting in the first place, and calls for facility-level data."
+  ],
+  "why": "Per-query figures are useful, but planning fights like Texas's are about specific sites, which the disclosure does not cover.",
+  "facts": [
+    "Median 0.33 Wh; average 2.9 Wh per query",
+    "Median water 0.002 ml per query",
+    "No facility-level or total footprint disclosed"
+  ],
+  "source": { "name": "The Verge", "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures", "date": "December 12, 2026" }
+}
+]}

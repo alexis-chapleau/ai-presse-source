@@ -1,0 +1,45 @@
+{"stories": [
+{
+  "id": "molmo-3-spatial",
+  "brief": "Ai2's open Molmo 3 beats Gemini 4 Argon on distance estimates",
+  "kicker": "Ai2",
+  "suptitle": "Open vision model",
+  "title": "Ai2's Molmo 3 brings 3D spatial reasoning to small, fully open vision models",
+  "standfirst": "Released in 4B and 8B versions with weights, code and training data, Molmo 3 estimates distances, surface orientation and cross-view correspondences, and can annotate how to operate a device.",
+  "body": [
+    "The Allen Institute for AI has released Molmo 3, a vision-language model specialised in spatial understanding, in 4-billion and 8-billion-parameter versions. Unlike most open-weight releases, Ai2 has published the training data along with the weights and code.",
+    "Molmo 3 estimates distances in metres, works out which way surfaces face, matches points across camera views and says when a point is hidden. It can mark objects with points, trace outlines without a separate segmentation model, and draw 3D bounding boxes.",
+    "In Ai2's technical report its per-point distance estimates land close to the truth 83% of the time against 62% for Gemini 4 Argon, and its lead is largest on multi-view tasks, where GPT-6 Astra trails widely. Gemini 4 Argon still beats it at marking and cutting out objects, and several commercial models score higher on spatial-relationship questions, though Molmo 3 is the best open model there.",
+    "A feature called DoPoints overlays step-by-step operating instructions on a photo, marking the handle or button and whether to press, slide or pull; 552 people annotated the training images. A robot controller built on Molmo 3 succeeded more often on harder spatial tasks and placed objects more reliably on a physical arm."
+  ],
+  "why": "Small, fully open spatial models are what robotics and on-device assistants need, and publishing the data makes the results reproducible.",
+  "facts": [
+    "Sizes: 4B and 8B; weights on Hugging Face, code on GitHub, data released",
+    "Distance estimates: 83% vs 62% for Gemini 4 Argon",
+    "DoPoints instructions annotated by 552 people"
+  ],
+  "source": { "name": "The Decoder", "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/", "date": "December 12, 2026" },
+  "image": { "url": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg", "credit": "THE DECODER" }
+},
+{
+  "id": "shared-data-suppliers-mercor",
+  "kicker": "Training data",
+  "suptitle": "Supply chain",
+  "title": "The big labs lean on the same few data suppliers, as Google reportedly pauses work with Mercor",
+  "standfirst": "A study of 1,950 supplier relationships finds OpenAI, Google and Anthropic depend on overlapping vendors; separately, Forbes reports Google has paused work with Mercor amid a row over Chinese customers.",
+  "body": [
+    "Researchers who mapped 1,950 supplier relationships among 1,386 companies, using public reports, disclosures and technical documents, found that leading developers including OpenAI, Google and Anthropic rely on the same small group of companies to supply and prepare training data, The Decoder reports on the arXiv study.",
+    "They warn that an outage or data tampering at a shared supplier could hit several competing developers at once, and that shared data may help explain why models are converging. The network splits along national lines: Chinese firms rely more on domestic workers and owned suppliers, US developers on independent firms and workers abroad.",
+    "The concentration is in the news. TechCrunch, citing Forbes, says Google, one of Mercor's biggest customers, has paused its work with the data-labelling startup, which has been fighting accusations of helping Chinese labs catch up; sources said the pause was unrelated to China. Mercor's chief executive Brendan Foody called the allegations false and said China accounts for less than 1% of revenue; Mercor told the Economist it is winding down its China business.",
+    "Meta's chief AI officer Alexandr Wang, formerly of rival Scale AI, responded to the Google report with a crude 'find out' post."
+  ],
+  "why": "Frontier models' post-training data is a chokepoint for security and for export-control debates; a few vendors' practices now matter to every lab.",
+  "facts": [
+    "1,950 supplier relationships among 1,386 companies analysed",
+    "Mercor: China under 1% of revenue, business being wound down",
+    "Google spokesperson declined to comment"
+  ],
+  "source": { "name": "The Decoder", "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/", "date": "December 12, 2026" },
+  "extra_sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" } ]
+}
+]}

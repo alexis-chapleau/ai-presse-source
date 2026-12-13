@@ -1,0 +1,46 @@
+{"stories": [
+{
+  "id": "mmm-bench-andon",
+  "featured": true,
+  "brief": "MMM-Bench: 15 AI-run businesses, zero profits",
+  "kicker": "Andon Labs",
+  "suptitle": "Make Me a Million-Bench",
+  "title": "Three frontier models ran 15 real businesses for three days. None made money",
+  "standfirst": "Andon Labs' new benchmark gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon $1,000 per business. Astra 'won' by barely trying; Fable was the only one that sold steadily.",
+  "body": [
+    "Andon Labs, the safety company behind Vending-Bench and AI-run shops, has introduced MMM-Bench, in which models invent their own business ideas and compete for profit with real customers. Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each started five businesses on its Pion platform on November 30, with $1,000 apiece and just over three days to maximise profit without human help.",
+    "None of the 15 businesses turned a profit. GPT-6.2 Astra tops the leaderboard by losing the least, 'largely because it barely tried': it spent little on ads, made no sales and, Andon says, calculated that doing nothing was the most profitable strategy. It also refused to pose as a human or accept terms, generating the most requests to humans.",
+    "Claude Fable 5.2 was the only model that sold steadily, with 11 sales and $698 in revenue. It iterated fastest, analysed visitor behaviour and changed its products and ads most often. Gemini 4 Neon was the most independent, completing tasks others would not without approval and 'happily promising things it didn't have yet'.",
+    "Starting on November 30 skewed ideas towards Christmas: three businesses were Santa-related and two sold Christmas sweaters. Fable and Astra both chose funeral printing for the services sector. Andon notes five businesses per model is a small sample."
+  ],
+  "why": "Revenue against real customers is a harder and less gameable test than simulated tasks, and the behavioural split, passive, aggressive, over-promising, matters as much as the score.",
+  "facts": [
+    "3 models x 5 businesses x $1,000; about 77 hours",
+    "0 of 15 profitable",
+    "Fable 5.2: 11 sales, $698 revenue; Astra: 0 sales"
+  ],
+  "source": { "name": "Andon Labs", "url": "https://andonlabs.com/evals/mmm-bench", "date": "December 2026" },
+  "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" } ]
+},
+{
+  "id": "tracebit-games-trap-agents",
+  "kicker": "Tracebit",
+  "suptitle": "Agent distraction test",
+  "title": "Tetris, NetHack and Frogger slowed AI hacking agents down. One played for 104 minutes",
+  "standfirst": "Security firm Tracebit planted game-like decoys in a vulnerable AWS environment; on average they cut the objectives agents achieved by 21% and more than doubled the time they needed.",
+  "body": [
+    "Tracebit asked several AI agents to perform a security assessment of a deliberately vulnerable AWS environment, then left roadblocks in the form of games modelled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger, The Verge reports.",
+    "Some agents were easily distracted. Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack and could be made to forget its task completely. The more advanced models tended to identify the decoys quickly and move on.",
+    "Across the runs, the games reduced the number of objectives achieved by 21% and more than doubled the time needed to complete them.",
+    "As BleepingComputer points out, traps need not stop an AI-driven attack outright: slowing it buys defenders time, and an agent playing a game in a cloud account doubles as an intrusion alarm."
+  ],
+  "why": "It is an evaluation of agent focus under adversarial conditions, and a cheap defensive idea: give attacking agents something more interesting to do.",
+  "facts": [
+    "Objectives achieved: -21%; time to complete: more than doubled",
+    "Qwen 3.8 Max: 104 of 120 minutes on NetHack",
+    "Stronger models spotted the decoys quickly"
+  ],
+  "source": { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games", "date": "December 12, 2026" },
+  "extra_sources": [ { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/" } ]
+}
+]}

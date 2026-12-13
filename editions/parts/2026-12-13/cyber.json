@@ -1,0 +1,68 @@
+{"stories": [
+{
+  "id": "maryland-cyber-emergency",
+  "featured": true,
+  "brief": "Maryland declares the first state cyber emergency over AI-driven attacks",
+  "kicker": "Maryland",
+  "suptitle": "State of emergency",
+  "title": "Maryland declares a state of emergency over 'AI-driven' attacks on government systems",
+  "standfirst": "Governor Wes Moore is the first US governor to issue an emergency order over the wave of attacks on state systems; in Australia, Anthony Albanese says AI firms must be 'a solution, not an accelerant'.",
+  "body": [
+    "Maryland's governor, Wes Moore, declared a state of emergency on Friday after a wave of cyber-attacks forced several US states to shut government websites. 'As states across the country, including Maryland, face coordinated AI-driven cybersecurity incidents, we are taking a decisive whole-of-government action,' he said. The order lets the state change rules quickly, mobilise resources and activate emergency plans.",
+    "Maryland suspended access to its unemployment insurance portal, leaving residents unable to file claims or weekly certifications, with no timeline for restoration. Moore deployed national guard personnel with cyber expertise and pressed Washington for federal AI regulation.",
+    "The Guardian notes earlier reports of attacks on unemployment systems in at least 17 states over six days, with surges in claims filed under the names of dead people and changes to bank details. The Wall Street Journal reported that nine state health insurance marketplaces had been offline since Thursday night after a potential attack on the platform provider Vimo.",
+    "In Australia, where at least 20 large businesses and two government departments have been disrupted, Anthony Albanese landed in Miami for the G20 on Sunday and said he would tell Sam Altman, Dario Amodei and Sundar Pichai in one-on-one meetings that their companies 'must be a solution, not an accelerant' to global hacking. 'Humans must remain in control of artificial intelligence,' he said."
+  ],
+  "why": "Emergency powers mark a shift from treating AI-assisted attacks as an IT problem to treating them as a civil-protection one, and the G20 meetings put the labs directly in the frame.",
+  "facts": [
+    "First US governor's emergency declaration over the attacks",
+    "At least 17 states' unemployment systems targeted (earlier reports)",
+    "Nine state health marketplaces offline after a suspected attack on Vimo (WSJ)",
+    "Albanese meets Altman, Amodei and Pichai at the G20 in Florida"
+  ],
+  "source": { "name": "The Guardian", "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore", "date": "December 12, 2026" },
+  "extra_sources": [
+    { "name": "The Guardian (Albanese)", "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant" }
+  ]
+},
+{
+  "id": "nemesiis-artex-microsoft",
+  "kicker": "Microsoft",
+  "suptitle": "Agentic offensive framework",
+  "title": "Microsoft watched ARTEX agents comb hacked servers for keys that outlive the patch",
+  "standfirst": "In attacks via the NemesIIS flaw in classic ASP.NET, the agentic framework started searching for machine keys and credentials about a second after the injected code compiled.",
+  "body": [
+    "Microsoft Threat Intelligence said on Friday that it 'directly observed the use of ARTEX, an agentic offensive framework', in many attacks exploiting CVE-2026-142748, known as NemesIIS. The bug lets anyone who can reach an IIS server running classic ASP.NET execute code with a single web request; it also affects Exchange and SharePoint. Microsoft patched it on Tuesday and mass exploitation began within about a day.",
+    "On one server, the IIS worker process compiled the attackers' code and about a second later ran a command echoing 'artex-7421'; ARTEX tends to write its name and a task number into its commands. For the next 21 minutes its agents searched configuration for machineKey settings, queried databases for password hashes, probed a local Azure Arc identity endpoint and tested privilege tools.",
+    "On other servers the agents hunted for HashiCorp Vault references and tokens, tried domain shares, attempted a web shell and tried to run GodPotato, which security controls blocked. Sophos had already confirmed ARTEX use and says attempts to steal machine keys and cloud credentials 'continue at scale'.",
+    "Microsoft's advice: install the .NET Framework update and a second IIS fix, reboot, and replace machine keys on any server suspected of compromise, because patching alone does not remove access gained with stolen keys."
+  ],
+  "why": "It is a detailed, vendor-observed account of an autonomous attack framework doing post-exploitation work in seconds, the speed defenders now have to plan for.",
+  "facts": [
+    "CVE-2026-142748 (NemesIIS), patched Tuesday, mass-exploited within a day",
+    "First ARTEX command ~1 second after compilation; 21 minutes of automated searching on one server",
+    "Fix: patch, reboot, rotate machine keys"
+  ],
+  "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html", "date": "December 12, 2026" }
+},
+{
+  "id": "hdcp-keys-ai-agent",
+  "kicker": "Binary Ninja",
+  "suptitle": "Firmware forensics",
+  "title": "An AI agent combed 814 monitor firmwares and pulled out keys that break HDMI copy protection",
+  "standfirst": "A researcher at Vector 35 says his agent found 12 HDCP 2.x private keys in firmware for 303 monitor models from brands including Samsung, LG and Asus.",
+  "body": [
+    "Xusheng Li of Vector 35, maker of the Binary Ninja reverse-engineering platform, described on the company blog how an AI agent went through 814 firmware images for 303 monitor models and found 12 private keys for HDCP 2.x, the copy protection on HDMI links, Tom's Hardware reports.",
+    "With a development board programmed to pose as a monitor, the keys allow protected video to be decrypted; Tom's Hardware says the work intercepted and recorded 4K Netflix video. Li began by asking ChatGPT whether monitors report on-screen content as some smart TVs do, found no such feature, and stumbled on the first key instead.",
+    "Li recorded handshakes between a MacBook and three monitors to check whether keys were actually in use: the Pixio PX278 Wave and Samsung U32J590 presented matching certificates. Pixio confirmed the exposure and pulled its firmware downloads. He reported the leak to the makers and to DCP, the HDCP licensing body.",
+    "Revoking the keys could cut legitimate owners of affected monitors off from protected playback, which is the dilemma now facing the licensor."
+  ],
+  "why": "Bulk firmware review used to be weeks of specialist work; an agent turned it into a sweep across hundreds of products, which will keep happening to every embedded secret.",
+  "facts": [
+    "814 firmware images, 303 monitor models, 12 private keys",
+    "Keys confirmed in use on two monitors on sale",
+    "Reported to vendors and to DCP; revocation would hit legitimate users"
+  ],
+  "source": { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models", "date": "December 12, 2026" }
+}
+]}

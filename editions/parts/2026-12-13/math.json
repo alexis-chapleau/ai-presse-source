@@ -1,0 +1,50 @@
+{"stories": [
+{
+  "id": "openai-schanuel-abc-erh",
+  "lead": true,
+  "kicker": "OpenAI",
+  "suptitle": "Twelve manuscripts in one drop",
+  "title": "OpenAI posts claimed proofs of Schanuel's conjecture, abc and the extended Riemann hypothesis",
+  "standfirst": "A Saturday update to OpenAI's public maths repository adds twelve unreviewed manuscripts, built on its 'Euclidean geometry of tensors', that claim some of number theory's biggest open problems. Lean checks are posted for the headline results; no outside verdict exists yet.",
+  "body": [
+    "OpenAI added twelve new manuscripts to its public openai/math repository on December 12, all credited only to 'OpenAI' and dated December 11. Eight form a 'transcendence' family: papers on arithmetic tensor geometry, periods and monodromy, the Mumford–Tate conjecture for abelian varieties, the algebraic independence of odd zeta values, the Leopoldt and Gross–Kuz'min conjectures, the p-adic Schanuel conjecture and Schanuel's conjecture itself. Three more treat Diophantine problems, including a paper simply titled 'The abc conjecture', and a single 145-page paper claims the extended Riemann hypothesis for the Dedekind zeta function of every number field, with the classical Riemann hypothesis as the case of the rationals.",
+    "The repository's history log says the work grew out of the 'Euclidean geometry of tensors' OpenAI released on November 24 alongside its matrix-multiplication-exponent claim, which 'developed into a theory of arithmetic tensor geometry that turned out to be useful for studying transcendence'. According to OfficeChai's reading of the Riemann paper, its model is Stepanov's method in the form Bombieri used for curves over finite fields, with a tensor in place of a single determinant.",
+    "The Schanuel paper is 21 pages. If it holds, e, π, log π, e^π and π^e are algebraically independent, which would settle, among much else, whether e + π is irrational. The 82-page abc paper goes beyond the conjecture: it gives an explicit bound (a tower of six exponentials, per OfficeChai), an algorithm to compute the best constant for rational exponents, and a separate proof of the classical statement.",
+    "The same commit adds Lean 'Comparator' challenge files for, among others, the classical and effective abc statements, the extended Riemann hypothesis, Schanuel and the p-adic Schanuel conjecture. The repository warns that not all results are formalised and that 'some of the unformalized results could have issues'; it now counts about 42% of its 719 top-line results as formalised. A Lean check confirms that a formal statement follows from its axioms, not that the formal statement matches the mathematics people care about.",
+    "OpenAI explicitly frames the drop against Anthropic: the history note says Levent Alpöge announced on December 7 that he and a colleague had used Claude on several of the same problems, and that OpenAI 'wanted to share our own approach'. Alpöge's Claude proofs have not been released. Scott Aaronson, writing on Sunday, said a mathematician colleague told him he was 'more amazed by the proof of Schanuel than by all the previous AI math bombshells combined'."
+  ],
+  "why": "If even part of this survives scrutiny, it would be the largest single advance in transcendental and Diophantine number theory in generations, made by a lab rather than a mathematician. The test now is the human read-through and independent replay of the Lean files.",
+  "facts": [
+    "12 manuscripts in three families (382 transcendence, 383 Diophantine, 384 extended RH)",
+    "Riemann paper: 145 pages; abc: 82 pages; Schanuel: 21 pages",
+    "Lean Comparator challenges added for abc, extended RH and Schanuel",
+    "Repository-wide: ~42% of 719 top-line results formalised"
+  ],
+  "source": { "name": "OpenAI (GitHub)", "url": "https://github.com/openai/math/blob/main/history.md", "date": "December 12, 2026" },
+  "extra_sources": [
+    { "name": "OfficeChai", "url": "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/" },
+    { "name": "Shtetl-Optimized", "url": "https://scottaaronson.blog/?p=10487" }
+  ]
+},
+{
+  "id": "ai-new-math-theories-lw",
+  "opinion": true,
+  "kicker": "LessWrong",
+  "suptitle": "Essay",
+  "title": "Have AIs built new mathematical theories? Wrong question, says an essayist: neither have humans, lately",
+  "standfirst": "A LessWrong linkpost argues that the absence of grand new AI-made theories is weaker evidence than it looks, because famous human theory-building has become rare too.",
+  "body": [
+    "The essay, posted on December 12 by the author djbinder, starts from a common sceptical line: that despite the run of AI-proved results, 'we don't yet have compelling evidence that AI can build new theories or propose good conjectures'.",
+    "The author accepts that premise but attacks the baseline. Using Toby Ord's list of famous theories, the most recent entry dates from 1948; the author also ranks about 1,000 theories since 1900 by an Elo procedure and by zbMATH paper counts, and argues that diminishing returns explain much of the drought.",
+    "The piece counts 32 of the 100 most famous open problems as solved since May, more than in 1992–2025 combined, with six more announced in the following two weeks. It cites OpenAI's November 24 tensor theory and Alpöge's abc claim as possible theory-building, while noting both were unsettled at the time of writing.",
+    "Commenters dispute whether these count as new theories; one raises a claim, not established, that OpenAI's tensor manuscript overlaps with earlier work without citation."
+  ],
+  "why": "It landed the same day OpenAI said its tensor geometry had grown into a theory of transcendence, which is exactly the kind of evidence the essay says has been missing.",
+  "facts": [
+    "Posted December 12, 2026 (linkpost)",
+    "32 of 100 famous open problems counted as solved since May; 38 after two more weeks",
+    "About 1,000 theories since 1900 ranked by the author"
+  ],
+  "source": { "name": "LessWrong", "url": "https://www.lesswrong.com/posts/rWy7PogxomwyYnqHn/have-ais-built-new-mathematical-theories-have-humans", "date": "December 12, 2026" }
+}
+]}

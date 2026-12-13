@@ -1,0 +1,63 @@
+{"stories": [
+{
+  "id": "codex-persistent-mode",
+  "kicker": "OpenAI",
+  "suptitle": "Feature worth trying",
+  "title": "Codex's Persistent Mode keeps GPT-6.3 Astra working on a goal, and waiting for feedback, without new prompts",
+  "standfirst": "OpenAI's documentation explains the new mode: switch it on, describe the result you want, and Codex iterates on its own, resting without spending tokens while it waits for comments.",
+  "body": [
+    "Persistent Mode, introduced with GPT-6.3 Astra, lets Codex work towards a goal for long periods and keep iterating when it sees room for improvement instead of waiting for input, The Decoder reports from OpenAI's documentation. It is off by default: turn it on under Settings > General in the ChatGPT desktop app, then pick the infinity icon next to the reasoning slider, or type /persistent or /goal.",
+    "OpenAI's example is migrating a React Native app into native Kotlin and Swift apps feature by feature, acting on feedback about one feature and continuing the rest in the same run. Where the mode is unavailable, /goal starts the older Goal Mode in the desktop app, CLI or IDE extension, with the goal serving as both opening prompt and completion criterion. If the target is fuzzy, OpenAI suggests /plan first to draft measurable success criteria.",
+    "The mode can also hold a task open while it waits: users say what to check, how to respond and when to stop. Between checks Codex sits in a 'Resting' state that, OpenAI says, uses no model tokens; in its example Codex watches for review comments on a page, makes edits, replies and waits for the next round.",
+    "OpenAI warns some tasks can use significantly more tokens, so users may hit usage limits sooner. Normal permissions and approvals still apply."
+  ],
+  "why": "Try it on a task with a clear finish line, a migration, a test suite to green, a page under review, and write the success criteria first with /plan; watch your usage limits.",
+  "facts": [
+    "Enable: ChatGPT desktop app, Settings > General; ∞ icon or /persistent, /goal",
+    "'Resting' state between checks uses no model tokens (OpenAI)",
+    "Use /plan to draft measurable success criteria before /goal"
+  ],
+  "source": { "name": "The Decoder", "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/", "date": "December 12, 2026" }
+},
+{
+  "id": "whatsapp-scam-alert",
+  "kicker": "WhatsApp",
+  "suptitle": "On-device AI",
+  "title": "WhatsApp rolls out an opt-in, on-device scam detector for messages from strangers",
+  "standfirst": "A locally run machine-learning model flags chats from unknown senders that look like scams, pauses the conversation and shows context such as where the message came from.",
+  "body": [
+    "WhatsApp has begun rolling out a 'scam alert' feature that warns users when a message from an unknown sender has the hallmarks of a scam, WIRED reports. The model is downloaded to the phone when the feature is switched on and classifies conversations by their structure and linguistic cues; Meta says it was trained on fraudulent conversations reported by users.",
+    "When it flags a chat, it shows a warning visible only to the recipient, pauses the conversation, and adds context such as the sender's location and groups in common. The user can block, report, or mark the sender as trusted.",
+    "Because it runs on the device, Meta says messages stay end-to-end encrypted and nothing is sent to WhatsApp or third parties. It is in beta, starts in English-speaking countries, and must be turned on manually under Settings > Account > Scam Alert.",
+    "WIRED cites a Kaspersky study finding 43% of messaging-based fraud cases used WhatsApp."
+  ],
+  "why": "Worth switching on for less tech-savvy relatives now that AI-generated lures are common: Settings > Account > Scam Alert.",
+  "facts": [
+    "Opt-in; on-device model; beta in English-speaking countries",
+    "43% of messaging-fraud cases studied used WhatsApp (Kaspersky)",
+    "More languages planned next year"
+  ],
+  "source": { "name": "WIRED", "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/", "date": "December 12, 2026" }
+},
+{
+  "id": "openai-enterprise-slowdown",
+  "kicker": "OpenAI",
+  "suptitle": "Adoption data",
+  "title": "OpenAI's enterprise sales reportedly missed target by 42% as corporate growth slowed to 1% a month",
+  "standfirst": "The Wall Street Journal says OpenAI missed most November revenue targets, with key customers including GitHub, Jane Street and OpenRouter cutting spending.",
+  "body": [
+    "OpenAI missed most of its revenue targets in November and growth has slowed sharply since the summer, according to the Wall Street Journal, as summarised by TechCrunch. Enterprise sales reportedly missed their target by 42%, and consumer subscriptions and large-advertiser spending also fell short.",
+    "Sales to corporate customers grew only 1% month over month and the consumer business 6%. The Journal says spending among key customers such as GitHub, Jane Street and OpenRouter fell sharply; an earlier report put annualised revenue at about $50 billion at the end of November.",
+    "Possible reasons cited include price cuts earlier this year and a weak reception for GPT-6.2; Sam Altman acknowledged, 'Clearly, there was stuff people didn't like about 6.2.' The company is hoping GPT-6.3 Astra turns things around.",
+    "The Decoder and TNW report the company is still eyeing a 2027 IPO."
+  ],
+  "why": "Customer spending is the most honest adoption signal there is: teams appear to be shopping between models release by release rather than standardising on one vendor.",
+  "facts": [
+    "Enterprise: 42% below target; corporate sales +1% MoM; consumer +6%",
+    "Annualised revenue ~$50bn at end of November (earlier WSJ report)",
+    "GitHub, Jane Street, OpenRouter spending reportedly down sharply"
+  ],
+  "source": { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/", "date": "December 12, 2026" },
+  "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/" } ]
+}
+]}

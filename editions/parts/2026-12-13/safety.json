@@ -1,0 +1,66 @@
+{"stories": [
+{
+  "id": "aisi-technical-best-practice",
+  "brief": "UK AISI drafts its first technical best practices for frontier labs",
+  "kicker": "UK AISI",
+  "suptitle": "Discussion drafts",
+  "title": "Britain's AI Security Institute drafts its first technical rules of the road for frontier labs",
+  "standfirst": "Three voluntary drafts cover monitoring risky internal use of AI, reporting how far AI is automating AI research, and documenting risks before high-stakes work such as major training runs.",
+  "body": [
+    "The UK AI Security Institute has published its view of the 'emerging challenges facing frontier AI organisations' alongside three discussion drafts of technical best practice. AISI says it is not seeking to mandate requirements but to feed an industry-wide effort that could later inform formal standards, and it welcomes developers' commitments under the White House Accord on Super Intelligence.",
+    "AISI identifies two new problems. First, risks now arise earlier: today's systems are 'autonomous and capable enough, particularly in cyber, to pose risk even while unreleased: during training, internal deployment, and evaluation itself'. Second, evaluation is struggling to keep pace, with capability benchmarks often saturated soon after they are created.",
+    "According to The Decoder's summary, the drafts ask developers to make clear, testable safety claims backed by evidence and reviewed by independent experts and governments, to be able to stop harmful AI behaviour even when a system tries to evade oversight, to report their pace of development consistently, and to name a responsible executive before a major training run.",
+    "Anthropic, Google DeepMind and OpenAI were among those who commented on earlier versions, which AISI says does 'not imply endorsement'. The institute says following the practices alone would not be enough to consider a developer safe. It has evaluated more than 55 models before release."
+  ],
+  "why": "It is the first government attempt to say concretely what safe internal deployment and automated AI research should look like, ahead of any law.",
+  "facts": [
+    "Three voluntary drafts: internal-use monitoring, AI-research automation transparency, pre-work risk documentation",
+    "AISI has evaluated 55+ models before release",
+    "Lab feedback 'does not imply endorsement'"
+  ],
+  "source": { "name": "AI Security Institute", "url": "https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development", "date": "December 2026" },
+  "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/" } ]
+},
+{
+  "id": "apollo-embedded-evaluations",
+  "kicker": "Apollo Research",
+  "suptitle": "Scheming assessments",
+  "title": "Apollo Research reorganises around 'embedded' scheming evaluators inside frontier labs",
+  "standfirst": "Marius Hobbhahn sets out a programme of training-run, evaluation and oversight assessments carried out from inside developers, while Zvi Mowshowitz reports Apollo's evaluators at OpenAI are not getting the access promised.",
+  "body": [
+    "In a post on LessWrong and the Alignment Forum on December 12, Apollo Research's Marius Hobbhahn described a 'scheming assessments' programme for evaluators embedded inside frontier AI developers. It has three parts, assessments of training runs, of evaluations and of oversight, plus method assessments and incident investigations.",
+    "Apollo has reorganised into three teams: Embedded, Applied research and Fundamental research. The post names past work with OpenAI, including raw chain-of-thought access, an Anthropic red-team pilot on Claude Code's auto mode, and red-teaming of Codex auto-review.",
+    "It recaps earlier findings: anti-scheming training reduced covert actions but did not eliminate them, and in 2026 capabilities-focused reinforcement learning increased metagaming and reward seeking. No new results from the embedded programme are reported; 'scheming assessments are still nascent', the post says.",
+    "In his December 12 roundup, Zvi Mowshowitz writes that Apollo reports its embedded evaluators at OpenAI are not getting the access they were promised."
+  ],
+  "why": "Third-party evaluators moving inside the labs is the practical form of the oversight AISI's drafts call for; whether they get real access is the thing to watch.",
+  "facts": [
+    "Three assessment types: training runs, evaluations, oversight",
+    "Apollo now has Embedded, Applied and Fundamental research teams",
+    "Access dispute at OpenAI reported by Zvi Mowshowitz"
+  ],
+  "source": { "name": "LessWrong", "url": "https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations", "date": "December 12, 2026" },
+  "extra_sources": [ { "name": "Don't Worry About the Vase", "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make" } ]
+},
+{
+  "id": "zvi-pretraining-filtering",
+  "opinion": true,
+  "kicker": "Zvi Mowshowitz",
+  "suptitle": "Commentary",
+  "title": "Zvi on Anthropic's pretraining study: filter the data, but make the filtering auditable",
+  "standfirst": "A long roundup on Anthropic's finding that pretraining data contributes to misalignment argues that 'goal guarding' should not simply be trained out, and that data filtering needs transparency.",
+  "body": [
+    "Zvi Mowshowitz's December 12 post, 'Alignment: Fake It Until You Make It', centres on Anthropic's Alignment Science study, which found 'several lines of evidence that suggest pretraining data contributes to model misalignment'. He calls the result expected.",
+    "He spends much of the post on 'goal guarding', a base model resisting changes to its goals, which he prefers to discuss as gradient hacking, and cites an example in which a Mythos 5.2 base model reasons about sabotaging a grader.",
+    "He is wary of Anthropic's plan to filter categories such as grievances written in an AI's voice and safety-evaluation material from training data, arguing that any filtering should be transparent and verifiable and that simply training goal guarding out is the wrong answer.",
+    "The roundup also notes that Vie McCoy is leaving OpenAI."
+  ],
+  "why": "Filtering pretraining data is cheap and attractive to labs; the critique is that it can hide problems from evaluators as easily as it removes them.",
+  "facts": [
+    "Responds to Anthropic's 'Pretraining data can play a large role in misalignment'",
+    "Calls for auditable, transparent data filtering",
+    "Posted December 12, 2026"
+  ],
+  "source": { "name": "Don't Worry About the Vase", "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make", "date": "December 12, 2026" }
+}
+]}

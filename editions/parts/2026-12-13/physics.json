@@ -1,0 +1,43 @@
+{"stories": [
+{
+  "id": "healda-v2-weather",
+  "kicker": "Weather",
+  "suptitle": "Data assimilation",
+  "title": "An AI trained to mimic weather reanalysis now gives better forecast starts than the reanalysis itself",
+  "standfirst": "HealDA v2 builds the atmosphere's initial state straight from about 200 million observations; forecasts started from it gained over three hours of lead time against ERA5 starts across three AI forecast models.",
+  "body": [
+    "AI weather models now rival numerical weather prediction in medium-range skill, but most still depend on expensive physics-based data assimilation for their starting conditions. HealDA v1 showed analyses learned from observations alone could initialise AI forecast models, but lost 12–24 hours of effective lead time against ERA5, the reference reanalysis.",
+    "HealDA v2, from Aayush Gupta, Karthik Kashinath and colleagues (arXiv, December 9), scales up with an expanded observation suite, a redesigned 'video' data-assimilation architecture using about 200 million observations over 48 hours, 104 fields on a regular 0.25-degree grid, and training directly on archives of operationally available observations.",
+    "At 06 and 18 UTC in 2025–2026, when HealDA v2 and ERA5 see the same observations, forecasts initialised from HealDA gained more than three hours of lead time over ERA5-initialised forecasts in FourCastNet3, Aurora 1.5 and WeatherNext 2, verified against ERA5; checks against in situ observations with Aurora 1.5 agree.",
+    "The authors say this is, to their knowledge, the first time a modular AI observation-to-state method has beaten ERA5 initialisation end to end across multiple independently trained forecast models, a case of a model outperforming its own training target."
+  ],
+  "why": "Cutting physics-based assimilation out of the loop would let new observations reach forecasts much faster and more cheaply.",
+  "facts": [
+    "~200 million observations over 48 hours per analysis",
+    "+3 hours of lead time vs ERA5 starts in three AI models",
+    "v1 had lost 12–24 hours vs ERA5"
+  ],
+  "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.15734", "date": "December 9, 2026" }
+},
+{
+  "id": "aaronson-q2b-superhuman-era",
+  "opinion": true,
+  "kicker": "Scott Aaronson",
+  "suptitle": "Talk at Q2B",
+  "title": "Aaronson to the quantum industry: 'a tsunami is coming'",
+  "standfirst": "At the Q2B conference in Chicago, the complexity theorist described long-standing quantum-computing theory problems recently solved with AI and urged humility from labs and policymakers.",
+  "body": [
+    "Scott Aaronson posted on Sunday the slides of his Q2B talk, 'The Superhuman Era in Quantum Computing Theory', given in the same session as Illinois governor JB Pritzker. He says he spoke about the 'Mathocalypse' and why one should not be in denial about it.",
+    "He listed longstanding open problems in quantum computing theory that were recently solved, such as QMA=QMA1 and an oracle separation between QMA and QMA(2), discussed the Unitary Synthesis Problem and the Aaronson–Ambainis conjecture, and pointed to results such as the 2D area law as potentially of wider interest.",
+    "He closed by urging the audience to 'understand that a tsunami is coming over the next couple years, wiping away much of what we cared about', and to press labs and policymakers to act with humility.",
+    "In the same post he notes OpenAI's new Schanuel claim and that its abc proof is out while Levent Alpöge's Claude proof is not yet released."
+  ],
+  "why": "Quantum theory is a field where AI results are arriving fast; a leading insider telling the industry to prepare for upheaval is a signal in itself.",
+  "facts": [
+    "Q2B now merged with the Chicago Quantum Summit",
+    "Cited solved problems: QMA=QMA1, QMA vs QMA(2) oracle separation",
+    "Slides public; talk not recorded"
+  ],
+  "source": { "name": "Shtetl-Optimized", "url": "https://scottaaronson.blog/?p=10487", "date": "December 13, 2026" }
+}
+]}

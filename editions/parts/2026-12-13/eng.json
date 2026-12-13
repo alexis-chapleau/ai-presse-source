@@ -1,0 +1,43 @@
+{"stories": [
+{
+  "id": "vibemaquis-dmrg-agents",
+  "brief": "AI agents wrote a GPU quantum-chemistry code faster than rivals",
+  "kicker": "Quantum chemistry",
+  "suptitle": "Agent-written scientific software",
+  "title": "Coding agents wrote a GPU quantum-chemistry package in months that outruns hand-built rivals",
+  "standfirst": "Kalman Szenes and Markus Reiher describe VibeMaquis, an open-source DMRG program 'written entirely by AI agents' under expert guidance, and what it means for training domain experts.",
+  "body": [
+    "In an arXiv paper dated December 6, Kalman Szenes and Markus Reiher present VibeMaquis, an open-source, spin-adapted, GPU-accelerated density matrix renormalization group (DMRG) program for quantum chemistry 'written entirely by AI agents'.",
+    "Guided by domain expertise 'with comparatively little effort', the agents built the package from scratch in a few months, a task the authors say has traditionally taken years of dedicated development.",
+    "On standard benchmark systems run on a single node with four GH200 GPUs, VibeMaquis was several times faster than other open-source multi-GPU DMRG programs and more than an order of magnitude faster than a CPU alternative running on 1,024 cores.",
+    "The authors spend the final part of the paper on what this mode of development, prompted by a domain expert and carried out by agents, means for future scientific software and for how domain experts are trained."
+  ],
+  "why": "The lesson for engineers: in specialised domains the scarce input is now the expert who can specify and verify, not the code; invest in benchmarks and reference results the agents must hit.",
+  "facts": [
+    "From scratch to working GPU DMRG code in a few months",
+    "Benchmarks on one node with 4 GH200 GPUs",
+    ">10x faster than a CPU code on 1,024 cores"
+  ],
+  "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.15591", "date": "December 6, 2026" }
+},
+{
+  "id": "perplexity-codex-fleet",
+  "kicker": "Perplexity",
+  "suptitle": "Engineering workflow",
+  "title": "Perplexity engineers trigger Codex from phones and Slack and get pull requests back",
+  "standfirst": "In an OpenAI customer story, Perplexity's VP of engineering says the team runs Codex across a fleet of remote dev instances for all development, including code review and security checks on pull requests.",
+  "body": [
+    "Perplexity's engineering team uses Codex and OpenAI models such as GPT-6 Astra 'for all software development', including writing code and tests, reviewing code and examining the security implications of a pull request, according to Nate Kupp, its VP of Engineering for Enterprise and Infrastructure, in a case study published by OpenAI on December 8.",
+    "Engineers mainly run Codex on a fleet of remote development instances. 'Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,' Kupp says. The team can increasingly 'take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents'.",
+    "Its security team has been testing OpenAI's Cyber models and the Daybreak platform for reviews across product and infrastructure; Kupp says Daybreak helps 'connect the dots across many systems' where no single system looks vulnerable on its own.",
+    "It is a vendor-published account with no productivity numbers, but it shows the shape of a team that treats agents as the default implementer."
+  ],
+  "why": "The takeaway is architectural: agents on remote instances, kicked off from chat, returning PRs into normal review, so humans stay on review and security rather than typing.",
+  "facts": [
+    "Codex used for code, tests, review and PR security analysis",
+    "Runs on a fleet of remote dev instances; triggered from phones and Slack",
+    "Vendor case study; no metrics given"
+  ],
+  "source": { "name": "OpenAI", "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex", "date": "December 8, 2026" }
+}
+]}
