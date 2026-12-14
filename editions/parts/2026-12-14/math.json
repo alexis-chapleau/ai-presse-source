@@ -1,0 +1,84 @@
+{"stories": [
+{
+ "id": "jacobson-conjecture-counterexample",
+ "lead": true,
+ "brief": "Claude disproves Jacobson's 1956 conjecture on noetherian rings",
+ "kicker": "Ring theory",
+ "suptitle": "A 70-year-old question falls",
+ "title": "Claude finds a counterexample to Jacobson's conjecture, open since 1956",
+ "standfirst": "Two Waterloo mathematicians post a two-sided noetherian algebra whose Jacobson radical has a nonzero intersection of powers, a construction and proof they say were discovered by Claude Fable 5.2.",
+ "body": [
+  "Jason Fang and Jason Bell of the University of Waterloo posted 'A counterexample to Jacobson's conjecture' to arXiv on December 11. They construct a left and right noetherian complex algebra whose Jacobson radical J has a nonzero intersection of all its powers, which disproves the conjecture.",
+  "The abstract is unusually direct about credit: 'The construction and proof were discovered by Claude Fable 5.2 using research notes generated with the assistance of ChatGPT-6 Astra.' Bell is a long-established specialist in noncommutative algebra.",
+  "The question goes back to Nathan Jacobson in 1956. For commutative noetherian rings, the Krull intersection theorem forces the intersection of the powers of the radical to be zero; Jacobson asked whether the same holds for noncommutative noetherian rings. Lance Small's 1965 triangular-matrix rings answered the one-sided version negatively, as Herstein noticed at the time, but those examples are not noetherian on both sides, and the two-sided question has stood since.",
+  "The paper builds the counterexample from idealizer subrings, a coefficient ring of difference operators and a Borel transform, techniques from the noncommutative projective geometry literature. As with every AI-credited result this season, the proof now needs independent checking by ring theorists; no Lean formalisation is mentioned in the abstract."
+ ],
+ "why": "Unlike many recent AI claims, this is a classic, well-known textbook problem settled by a short, conventional paper with an expert co-author, which makes it easy for specialists to check quickly.",
+ "facts": [
+  "Question posed by Jacobson in 1956; one-sided case settled by Small and Herstein in 1965",
+  "Authors: Jason Fang and Jason Bell (Waterloo), arXiv 2612.17947, Dec 11",
+  "Credited: Claude Fable 5.2, with notes prepared using ChatGPT-6 Astra"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.17947", "date": "December 11, 2026"}
+},
+{
+ "id": "saha-psychedelic-dream-erh", 
+ "kicker": "OpenAI",
+ "suptitle": "Reactions to the Dec 12 drop",
+ "title": "OpenAI's extended Riemann hypothesis proof passes Lean checks but reads like 'a psychedelic dream'",
+ "standfirst": "Number theorist Abhishek Saha says the 150-page proof rests on an alien theory; MIT's Andrew Sutherland reports that its Lean statements passed every check he ran.",
+ "body": [
+  "OpenAI's proposed proof of the extended Riemann hypothesis, one of 12 manuscripts it released on December 12, runs about 150 pages and relies on two other AI-generated papers of more than 200 and more than 100 pages, The Decoder reports.",
+  "'This OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,' Saha wrote on X. Unlike Levent Alpöge's work with Claude, he argues, it seems to draw on a new mathematical theory the models developed in papers on computational complexity. 'Yes, it is very, very weird.'",
+  "MIT's Andrew Sutherland used Claude Code to check OpenAI's Lean files independently. The extended Riemann hypothesis passed every test, as did several versions of the abc conjecture; one other statement failed a comparison because of a difference in a supporting lemma. Sutherland notes the tests check only the Lean statements, not whether they match the manuscripts' claims.",
+  "Alpöge, by contrast, has still released only 41 uncompiled Lean files ending in 'sorry'. Critics say both labs are outrunning scientific standards: a problem is not solved until people can follow the proof."
+ ],
+ "why": "Machine-checked correctness is arriving faster than human understanding; the gap between 'verified' and 'understood' is now the field's central problem.",
+ "facts": [
+  "ERH manuscript about 150 pages, leaning on two further AI papers",
+  "Sutherland's Lean checks: ERH and abc variants passed; one statement failed a comparison",
+  "Alpöge's Claude claims still backed only by 41 'sorry' files"
+ ],
+ "opinion": false,
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/", "date": "December 13, 2026"},
+ "image": {"url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png", "credit": "THE DECODER"}
+},
+{
+ "id": "gleaner-rh-proof-catalogue",
+ "kicker": "Formal proofs",
+ "suptitle": "17.4 million lines, no index",
+ "title": "Gleaner turns the 17-million-line Riemann proof into a searchable catalogue",
+ "standfirst": "A new open-source tool indexes over 81,000 theorems buried in November's Lean proof of the Riemann hypothesis, so humans and agents can reuse them instead of recomputing.",
+ "body": [
+  "Keyao Shen, Junzhe Shi and Yuan Gan note that the Lean proof of the Riemann hypothesis released in November first shipped as 17.4 million lines and about 825,000 theorems, with no source comments or searchable index. They estimate producing it used up to the annual electricity of about 160 US households.",
+  "Their framework, Gleaner, combines dependency analysis, the Lean proof checker and language models to record what each theorem states, what reusing it requires, whether existing libraries already have it and which applied fields rely on it.",
+  "Applied to the RH proof, it catalogues more than 81,000 theorems, most of which can be extracted with their proofs. It also checks facts that 30 applied fields depend on, and finds some stated in full, such as Hadamard's inequality, used in post-quantum cryptography.",
+  "With the catalogue, AI agents found most theorems they were asked for, more often than when searching the raw source."
+ ],
+ "why": "If giant AI proofs are to become cumulative knowledge rather than one-off artefacts, releasing them should come with indexes like this.",
+ "facts": [
+  "RH proof: 17.4M Lean lines, ~825,000 theorems",
+  "Gleaner catalogues 81,000+ reusable theorems",
+  "Energy estimate: up to ~160 US households' annual use"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.18066", "date": "December 11, 2026"}
+},
+{
+ "id": "erdos-matching-kogaion",
+ "kicker": "Combinatorics",
+ "suptitle": "AI harness, Lean check",
+ "title": "Erdős matching case settled for all n with Opus, Fable and Gemini in the loop",
+ "standfirst": "A new paper proves the Erdős Matching Conjecture bound for families with no three pairwise disjoint sets, for every n once r is large, crediting an in-house harness running Anthropic and Google models.",
+ "body": [
+  "The paper proves that a family of r-element subsets with no three pairwise disjoint members has at most C(n,r) − C(n−2,r) sets, for every r and every n ≥ 3r + 10√r, settling that case of the Erdős Matching Conjecture for all n when r is sufficiently large.",
+  "Its declaration says the research was 'carried out with substantial use of AI systems', an internal harness called kogaion running Opus 5.5 and Fable 5.2 from Anthropic and Gemini 4 Neon from Google, under the author's direction.",
+  "The models were used to search for numerical certificates, develop and check proofs, write the Lean formalisation and ancillary scripts, and draft the text. Vertex enumerations are reproduced by a script shipped with the paper."
+ ],
+ "facts": [
+  "Bound: |F| ≤ C(n,r) − C(n−2,r) for n ≥ 3r + 10√r",
+  "Models: Opus 5.5, Fable 5.2, Gemini 4 Neon",
+  "Lean formalisation and check scripts included"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.18564", "date": "December 11, 2026"}
+}
+]}

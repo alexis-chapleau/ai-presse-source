@@ -1,0 +1,58 @@
+{"stories": [
+{
+ "id": "openai-mazda-drag",
+ "kicker": "Engineering design",
+ "suptitle": "When the AI's fix backfired",
+ "title": "OpenAI agents cut a Mazda SUV's drag 9.3% in simulation, after a first fix made it worse",
+ "standfirst": "Astra's redesigned nose looked better on its own but raised the whole car's drag; four teams of agents sharing a message board then found the 9.3% gain.",
+ "body": [
+  "OpenAI says teams of its AI agents reshaped a 2017 Mazda CX-5 for an estimated 9.3% less drag in computer simulations, the first results from a research partnership with Mazda announced in November. It has not said whether any design will reach a real car.",
+  "The work showed the limits of optimising one part at a time. Astra reshaped the panel between grille and bonnet and, in about 24 hours, found a design that lost 12.8% less energy over the nose. But when Mazda simulated the whole car, total drag went up: air leaving the nose kept more energy and disrupted the wake behind the vehicle.",
+  "OpenAI then ran four teams of four agents, led by an unreleased internal model, sharing results on a common message board. One team adopted another's rear-spoiler change and added its own nose and wheel tweaks, giving the 9.3% figure.",
+  "Astra also built a fast drag predictor trained on the public DrivAerML dataset, off by 0.95% on average, and tried more than 1,200 designs in four hours. OpenAI warned that agents may exploit errors in such surrogate models rather than truly reduce drag. With Mazda's crash team, Astra designed a crash can that absorbed nearly twice the energy of its starting block in simulation while weighing less."
+ ],
+ "why": "A rare published case where the AI's local optimum was wrong and the full-physics check caught it, a reminder that surrogate wins need end-to-end validation.",
+ "facts": [
+  "Single-part fix: −12.8% nose losses, but higher total drag",
+  "Multi-agent result: −9.3% drag (simulation only)",
+  "Surrogate model: 0.95% mean error; 1,200 designs in 4 hours"
+ ],
+ "source": {"name": "TNW", "url": "https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation", "date": "December 9, 2026"}
+},
+{
+ "id": "pdbench-agentic-protein-design",
+ "kicker": "Protein design",
+ "suptitle": "Agents as model builders",
+ "title": "Agents built protein design models that beat published specialists, but ranked candidates only modestly",
+ "standfirst": "PDBench splits agentic protein design into two tracks: training a model, and picking which of 12,970 lab-tested designs to try.",
+ "body": [
+  "Junde Xu and colleagues introduce the Protein Design Benchmark (PDBench). In its model-development track, nine agent configurations curated their own training data and adapted a shared ProteinMPNN checkpoint across eight design tasks, under data-source restrictions and mandatory deduplication.",
+  "All 72 runs produced working models. One configuration beat the aggregate reference score of published specialist models, 54.55 against 50.00, and outperformed the corresponding specialist on the main metric in five of eight tasks.",
+  "In the second track, agents ranked candidates in 24 pools comprising 12,970 designs that the original studies had tested experimentally, with assay results withheld. Every configuration beat random ranking on average, but captured only 13–23% of the available improvement, and five pools accounted for 66% of the net gain."
+ ],
+ "why": "Agents can already do the computational modelling work of a specialist group; deciding what to synthesise and test remains the harder, less solved step.",
+ "facts": [
+  "Best agent score 54.55 vs specialists' 50.00",
+  "12,970 experimentally tested designs in the ranking track",
+  "Ranking gains: 13.36–23.04% of possible improvement"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.18048", "date": "December 11, 2026"}
+},
+{
+ "id": "owl-auraid-2",
+ "kicker": "Automated labs",
+ "suptitle": "Closed-loop characterisation",
+ "title": "AuraID 2.0 lets agents read images and spectra and decide the next measurement",
+ "standfirst": "The framework drives SEM, micro-CT, TEM/EDS and XRD workflows, choosing acquisitions from what it has just seen.",
+ "body": [
+  "A 26-author team presents AuraID 2.0, a multimodal agentic framework for autonomous scientific characterisation that combines data interpretation, parameter recommendation, workflow management and instrument execution in one closed loop.",
+  "By continuously interpreting acquired images and spectra, it judges measurement quality, finds regions of interest and decides the next acquisition, acting either through computer-use agents or through programmatic instrument interfaces.",
+  "Demonstrations include SEM target localisation and focusing, micro-CT specimen centring, TEM/STEM particle tracking with EDS acquisition, and XRD rescanning guided by analysis."
+ ],
+ "facts": [
+  "Instruments: SEM, micro-CT, TEM/STEM, EDS, XRD",
+  "Control via computer use or instrument APIs"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.17965", "date": "December 11, 2026"}
+}
+]}

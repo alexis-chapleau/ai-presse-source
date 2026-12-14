@@ -1,0 +1,77 @@
+{"stories": [
+{
+ "id": "baidu-b300-b30z",
+ "brief": "Deleted GitHub lines suggest Baidu trained ERNIE on 6,144 banned B300s",
+ "kicker": "Export controls",
+ "suptitle": "A 'B30Z' by any other name",
+ "title": "Deleted GitHub posts suggest Baidu trained an ERNIE model on 6,144 banned Nvidia B300s",
+ "standfirst": "A PaddlePaddle developer mentioned '768 B30Z nodes' in a bug report and scrubbed it minutes later; the specs match Nvidia's Blackwell Ultra.",
+ "body": [
+  "A developer working on PaddlePaddle, Baidu's AI framework, revealed the hardware behind a training run in public GitHub bug-report posts and deleted the lines minutes later, Tom's Hardware reports, after an OpenAI researcher spotted the edits. One line read '768 节点 B30Z' (768 B30Z nodes).",
+  "B30Z is not an Nvidia name, but Chinese firms often run restricted chips under aliases; Alibaba lists B300s as 'L20D' in public code. A deleted line also tagged the hardware 'SM 10.3', a compute capability Nvidia gives only to the B300 and GB300, and Baidu's documentation puts B30Z at 275GB per chip, close to the B300's 288GB and ruling out the China-specific B30A.",
+  "At eight GPUs per node, that is 6,144 chips, three times the 2,048 H800s DeepSeek used for V3. The run was training ERNIE-5.5-Omni-Flash. Where the GPUs sit is unknown: renting servers abroad was legal until the US moved last month to restrict that too.",
+  "The posts are gone, but B30Z still appears in PaddlePaddle's main repository, where a submitted change reports tests passing on that hardware."
+ ],
+ "why": "It is the most direct public evidence yet that a major Chinese lab is training on Blackwell-class chips that Washington meant to keep out of reach.",
+ "facts": [
+  "768 nodes × 8 GPUs = 6,144 B300-class chips",
+  "Black-market B300 racks reportedly reach $2.8M",
+  "Model: ERNIE-5.5-Omni-Flash"
+ ],
+ "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3", "date": "December 13, 2026"}
+},
+{
+ "id": "wikimedia-hardware-bills-tripled",
+ "kicker": "Wikimedia",
+ "suptitle": "The memory squeeze",
+ "title": "AI demand tripled Wikimedia's hardware bill to $13 million",
+ "standfirst": "The non-profit behind Wikipedia says the AI datacentre boom has sent memory, CPU and storage prices soaring, and scrapers add their own load.",
+ "body": [
+  "The Wikimedia Foundation, which runs Wikipedia and 12 other projects on about 2,500 of its own servers, says its hardware bills have tripled in a year with 'no sign of easing in the near future', The Register reports.",
+  "'For the last couple of years, we have spent $4 to $5 million annually on hardware purchases alone, now rising to $13 million this fiscal year,' the foundation wrote, blaming a global shortage of memory, processors and storage driven by AI datacentres.",
+  "Part of the spend serves AI bots and scrapers; even with better filtering, spikes of automated traffic 'threaten to consume a disproportionate share of resources'.",
+  "The foundation is buying ahead, adding suppliers, substituting less constrained parts and keeping servers longer, while planning self-hosted LLMs, including an AI Source Verifier that checks whether citations support claims, which will need GPUs too."
+ ],
+ "facts": [
+  "Hardware spend: $4–5M a year → $13M this fiscal year",
+  "~2,500 self-hosted servers"
+ ],
+ "source": {"name": "The Register", "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307", "date": "December 14, 2026"}
+},
+{
+ "id": "huawei-4096-bit-custom-hbm",
+ "kicker": "Huawei",
+ "suptitle": "Wide and slow",
+ "title": "Huawei will show a 4,096-bit custom HBM to sidestep China's process limits",
+ "standfirst": "Twice HBM4's width, built-in memory controllers and five-layer wafer-on-wafer hybrid bonding: bandwidth without top-end transfer rates.",
+ "body": [
+  "Huawei plans to present 'A 64-Channel 4096-DQ Custom HBM with Memory Controllers and 5-Layer Wafer-on-Wafer Hybrid Bonding' at ISSCC 2027 in February, Tom's Hardware reports.",
+  "Where rivals move to narrow-and-fast custom HBM4E, Huawei goes wide-and-slow: twice the I/O pins and channels of HBM4 and four times Marvell's custom HBM. HBM4 needs about 8 GT/s per pin for 2 TB/s; a 4,096-bit interface would reach the same peak at roughly 4 GT/s.",
+  "That matters because Chinese DRAM makers lack the advanced processes needed for very high per-pin rates. Integrated memory controllers could also simplify Huawei's host processors. The programme does not disclose capacity, speed, power or process.",
+  "Wafer-on-wafer bonding of five layers is demanding: a defective die on any wafer can ruin a stack."
+ ],
+ "facts": [
+  "4,096-bit interface, 64 channels",
+  "Paper due at ISSCC 2027, February"
+ ],
+ "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits", "date": "December 13, 2026"}
+},
+{
+ "id": "fcc-starmind-space-datacenters",
+ "kicker": "SpaceX",
+ "suptitle": "Orbital compute",
+ "title": "FCC approves a million SpaceX orbital datacentres with no environmental review",
+ "standfirst": "The agency says space is not US territory, so NEPA does not apply to Starmind; advocates call the decision reckless.",
+ "body": [
+  "The FCC granted SpaceX a 15-year permit for Starmind, a network of up to a million orbital datacentres, without an environmental review under the National Environmental Policy Act, the Guardian reports. Its order says 'extraterrestrial activities' do not trigger NEPA because they do not take place in US territory.",
+  "'The lack of comprehensive – or any – environmental review is reckless,' said Isabella Dietz of Public Employees for Environmental Responsibility, which has petitioned the FCC and may sue.",
+  "Launches and re-entries release black carbon, nitrogen oxides, aluminium oxide and rare metals; a 2023 NOAA-sponsored flight found satellite metals in stratospheric aerosols. Active satellites have grown from about 1,400 in 2015 to about 15,000.",
+  "The FCC's press release said Starmind 'promises to bring the human race closer to a Kardashev II civilization'. Blue Origin and others are seeking similar authorisations."
+ ],
+ "facts": [
+  "Up to 1,000,000 orbital datacentres, 15-year permit",
+  "Active satellites: ~1,400 (2015) → ~15,000 today"
+ ],
+ "source": {"name": "The Guardian", "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say", "date": "December 13, 2026"}
+}
+]}

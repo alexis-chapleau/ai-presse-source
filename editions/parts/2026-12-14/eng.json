@@ -1,0 +1,63 @@
+{"stories": [
+{
+ "id": "vite-backdoor-coding-agent-credentials",
+ "brief": "Vite bug exploited to steal Claude Code and Codex logins",
+ "kicker": "Security",
+ "suptitle": "Dev servers as the target",
+ "title": "Attackers exploit a critical Vite bug to steal Claude Code, Codex and Gemini CLI logins",
+ "standfirst": "An implant hides an endpoint inside exposed dev servers, goes for AI coding-tool credentials first, then escalates to root through sudo or the Docker socket.",
+ "body": [
+  "Threat actors are exploiting CVE-2026-140097 (CVSS 9.1), a recently patched improper-escaping flaw in Vite, to plant an implant that steals credentials for AI coding tools, The Hacker News reports. Exploitation requires a Vite dev server reachable from the network via --host or server.host.",
+  "Per Lupovis, the implant 'listens on a hidden path, /_sw_rpc, inside the developer's own dev server, and it goes after the credentials of AI coding tools before anything else: the Claude Code login, including the copy macOS keeps in the Keychain, OpenAI Codex tokens, and Google OAuth tokens held by Antigravity and the Gemini CLI.' It also targets OpenCode, OpenClaw and API relay configs such as cli-proxy-api.",
+  "It escalates via passwordless sudo or, failing that, by starting a privileged container through /var/run/docker.sock and editing the host's sudoers, then plants an SSH key and takes the victim's private key. 'There is no C2: results come back inside the attacker's own requests,' said Lupovis CEO Xavier Bellekens. Three versions appeared within seven hours on December 12; 48 addresses across 20 countries carry the implant.",
+  "Lupovis says the logins are valuable because subscriptions and API quota can be resold through relay tools and often carry access to company repositories and cloud accounts. CISA added the flaw to its KEV catalogue with a December 14 deadline."
+ ],
+ "why": "Do now: never expose a Vite dev server beyond localhost; if one was exposed, kill it, remove unknown SSH keys, revoke Claude Code/Codex/Gemini sessions and rotate every secret in env vars and configs.",
+ "facts": [
+  "Credential paths hit: ~/.claude/.credentials.json, ~/.claude.json, ~/.codex/auth.json, Gemini oauth_creds.json",
+  "Escalation via passwordless sudo or the Docker socket",
+  "CISA KEV deadline: Dec 14"
+ ],
+ "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html", "date": "December 13, 2026"}
+},
+{
+ "id": "kyiv-2027-claude-code",
+ "kicker": "Game development",
+ "suptitle": "One developer, 25 days",
+ "title": "A Kyiv resident built a 200,000-line air-defence game in under 25 days with Claude Code",
+ "standfirst": "Oleksandr Berdyshev says the 1:1 city simulator would have taken eight years to write by hand; the project now has some 30 contributors.",
+ "body": [
+  "Ukrainian developer Oleksandr Berdyshev told Reuters he used Claude Code to build Kyiv 2027, a city air-defence game, in under 25 days. Writing its 200,000 lines of code by hand would have taken him eight years, he said, Tom's Hardware reports.",
+  "The game uses a 1:1 map of Kyiv from OpenStreetMap data and Copernicus terrain, with day-night cycles, weather, fires and emergency services, and 35 air-defence types to place and prioritise against waves of drones and cruise missiles.",
+  "The Steam page acknowledges AI-generated content. As interest grew, about 30 other people, including testers, have joined the project; release on Steam is expected on December 31.",
+  "Berdyshev says playing gives him 'an illusion of control' that makes real air raids easier to cope with."
+ ],
+ "why": "Takeaway: one domain-motivated person with an agent can now reach a scope that used to need a studio; the bottleneck moves to testing, which is why the team grew around the code.",
+ "facts": [
+  "~200,000 lines in under 25 days",
+  "Open data: OpenStreetMap + Copernicus DEM",
+  "~30 contributors after launch of the project"
+ ],
+ "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually", "date": "December 13, 2026"},
+ "extra_sources": [{"name": "Reuters", "url": "https://www.reuters.com/business/aerospace-defense/more-than-just-game-ukrainian-brings-defence-kyivs-skies-computer-screens-2026-12-12/"}]
+},
+{
+ "id": "saiga-autodiff-skills",
+ "kicker": "Scientific computing",
+ "suptitle": "Skills for coding agents",
+ "title": "SAIGA gives coding agents reusable skills to add autodiff to 221,000-line MPI codes",
+ "standfirst": "Japanese researchers package rules for MPI communication and gradient testing so agents can retrofit automatic differentiation into legacy C++ and Fortran.",
+ "body": [
+  "Yuki Nagai, Akio Tomiya and colleagues introduce SAIGA, a skill-based infrastructure that lets coding agents add automatic differentiation to existing large-scale MPI simulation codes and test the resulting derivatives.",
+  "They demonstrate it on TeNeS and Bridge++, two MPI-parallel C++ codes, and on a serial Fortran Lattice Tool Kit calculation, with codebases from about 16,000 to 221,000 lines. Enzyme differentiates local routines at the LLVM level; SAIGA supplies reusable rules for MPI communication and converged solutions plus procedures for checking derivatives of the energy or action.",
+  "The resulting code computes tensor-network energy gradients and fermion-action derivatives, verified against finite differences. In Bridge++ the agent also chose a modification of the fermion operator and ran MPI-parallel hybrid Monte Carlo with the autodiff force. The simulations then run as compiled code with no further model calls."
+ ],
+ "why": "Pattern to copy: encode the hard, domain-specific rules once as agent skills with a built-in verification step (here, finite differences), then let agents apply them across codebases.",
+ "facts": [
+  "Codebases: ~16k to 221k lines, C++ and Fortran",
+  "Tools: Enzyme (LLVM) + SAIGA skill rules",
+  "Verification against finite differences"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.18337", "date": "December 11, 2026"}
+}
+]}

@@ -1,0 +1,74 @@
+{"stories": [
+{
+ "id": "todd-messy-tasks", 
+ "kicker": "Analysis",
+ "suptitle": "Verifiability and progress",
+ "title": "Messy, hard-to-grade tasks are not the wall critics expect, Benjamin Todd argues",
+ "standfirst": "Across METR, Upwork-based and lab data, models score lower on vaguely specified work but improve at roughly the same rate.",
+ "body": [
+  "Benjamin Todd's analysis, summarised by The Decoder, argues that AI is improving at hard-to-measure skills such as judgment and strategy about as fast as at maths and programming. METR data show the length of tasks models can handle doubling every few months even with messy, vague instructions.",
+  "Models score worse overall on messy tasks, he finds, but improve at about the same rate as on clearly specified ones, a pattern he also sees in benchmarks built from real Upwork jobs and in OpenAI and Google DeepMind data.",
+  "He groups doubling times into three bands: one to two months for easily verified tasks such as maths, two to five months for digital knowledge work and agent tasks, and three to ten months for open-ended, creative or physical work. Extrapolating Redwood Research's LMCA philosophy benchmark, he estimates human-expert level in early 2028.",
+  "For Todd, the main bottleneck is continual learning from experience, but algorithm improvement is itself easy to verify; if AI starts optimising its own algorithms, he thinks five years of research could compress into less than six months."
+ ],
+ "facts": [
+  "METR task-length doubling: every 3–5 months since 2024, faster for Anthropic's internal models",
+  "Doubling bands: 1–2, 2–5 and 3–10 months by task type",
+  "Cost at fixed quality falls ~90% a year"
+ ],
+ "opinion": true,
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/", "date": "December 13, 2026"}
+},
+{
+ "id": "illusion-of-progress-one-bit",
+ "kicker": "Methodology",
+ "suptitle": "Benchmark overfitting",
+ "title": "One bit of feedback per round is enough to overfit a fixed benchmark",
+ "standfirst": "On random labels, benchmark accuracy climbed from 48.93% to 57.13% in eight rounds while true test accuracy stayed at chance.",
+ "body": [
+  "Mateusz Gniewkowski and colleagues track what happens when a benchmark repeatedly guides model choices, using random changes or classifier code written by Qwen3.8-27B. With only one bit of feedback per round, whether a candidate beats the current model, benchmark accuracy on a random-label Transformer task rose from 48.93% to 57.13% in eight rounds; independent test accuracy stayed near chance.",
+  "Showing the Qwen agent public test scores alongside validation scores widened the gap between public and private test accuracy by 2.60 to 8.51 points on four of five tasks.",
+  "Drawing fresh validation batches each round shrank the gap; the 'Ladder' rule reduced score inflation on a fixed batch. Their recommendation: when you can sample new labelled data, validate on successive batches and draw the final test set only after choosing the model."
+ ],
+ "why": "Agent-driven model search makes leaderboard leakage cheap and automatic; static benchmarks need fresh data to stay honest.",
+ "facts": [
+  "48.93% → 57.13% benchmark accuracy on random labels",
+  "Public/private gap widened by 2.60–8.51 points"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.18423", "date": "December 11, 2026"}
+},
+{
+ "id": "cyberplayground-benchmark",
+ "kicker": "Security evals",
+ "suptitle": "Synthetic but realistic bugs",
+ "title": "CyberPlayground: best model finds only 61.7% of planted vulnerabilities across 90 real projects",
+ "standfirst": "The benchmark synthesises 501 new vulnerabilities rather than reusing known CVEs, avoiding pre-training contamination.",
+ "body": [
+  "CyberPlayground comprises 178 audit tasks and 501 synthesised vulnerabilities in 90 real open-source projects, from local flaws to project-level bugs that require connecting clues scattered across a codebase. The authors verify the realism of each synthesised flaw.",
+  "Using fresh vulnerabilities avoids the contamination risk of testing on known CVEs and lets researchers control where bugs sit, what patterns they follow and how they interact.",
+  "Of nine frontier models evaluated, the strongest reached 61.7% verified recall. The analysis points to bottlenecks in exploration scaling, vulnerability identification and audit exhaustiveness."
+ ],
+ "facts": [
+  "178 tasks, 501 vulnerabilities, 90 projects",
+  "Top verified recall: 61.7%"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.18102", "date": "December 11, 2026"}
+},
+{
+ "id": "swingstate-forecasting",
+ "kicker": "Forecasting",
+ "suptitle": "Midterms test",
+ "title": "Polymarket beat every AI forecaster on 506 midterm races",
+ "standfirst": "SwingState logged 121,236 forecasts from seven models; agents stopped researching too early, and one more search cut their error.",
+ "body": [
+  "William Watson, Chip Huyen and co-authors had seven language models predict 506 races in the 2026 US midterms over the five weeks to Election Day, archiving every search, market quote and forecast.",
+  "Polymarket's prices achieved a lower average Brier loss than every agent, even after agents saw those prices. Agents often failed to make and follow concrete search plans and stopped researching prematurely; forcing one more search reduced Brier loss by 0.92 points.",
+  "Claude Opus 5.5 forecast best but searched poorly; pairing GPT-6 Luna's searching with Opus's reading beat any single model on hard races. The data are public."
+ ],
+ "facts": [
+  "506 races, 121,236 forecasts, 23,465 search records",
+  "Best single forecaster: Claude Opus 5.5"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.17741", "date": "December 10, 2026"}
+}
+]}
