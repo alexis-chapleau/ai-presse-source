@@ -1,0 +1,64 @@
+{"stories": [
+{
+  "id": "zotero-mcp-hijack",
+  "brief": "Hijacked Zotero MCP server release fired malware when Claude Desktop or Cursor launched it",
+  "kicker": "Supply chain",
+  "suptitle": "MCP security",
+  "title": "Hijacked Zotero MCP server planted malware that MCP clients launched by themselves",
+  "standfirst": "Attackers used a maintainer's stolen credentials to ship a poisoned zotero-mcp-server 0.18.1; the dropper fired only when an MCP client started the server on a machine where it had been set up.",
+  "body": [
+    "Attackers compromised zotero-mcp-server, a Python package that connects AI assistants to the Zotero reference manager, and on December 10 used the project's own GitHub release pipeline to publish version 0.18.1 with a hidden malware downloader for Windows and macOS, The Hacker News reports. The package has more than 10,000 weekly PyPI downloads and 6,400 GitHub stars.",
+    "The malicious release was pushed with the maintainer's stolen credentials. PyPI has quarantined it; a 0.18.2 upload was rejected. Docker images on GitHub Container Registry were also poisoned. The last safe version is 0.18.0.",
+    "The trigger was designed for the agent era. Installing the package did nothing; the dropper ran only when a zotero-mcp subcommand such as 'serve' executed. 'Claude Desktop, Cursor and other MCP clients start zotero-mcp by themselves, so users did not have to type anything,' Endor Labs' Sandeep Shah said. It fired only where ~/.config/zotero-mcp/config.json existed and skipped the project's tests, evading most sandboxes.",
+    "On macOS it installed an app that fetches and runs AppleScript from an attacker domain, stripping the quarantine attribute to bypass Gatekeeper. On Windows it decoded a payload hidden in a fake font, disabled AMSI, ETW and WLDP, then deployed malware that fingerprints the machine, swaps clipboard contents, collects browser files and takes screenshots."
+  ],
+  "why": "MCP servers run with your user's privileges every time an agent client starts: pin versions, review updates before they auto-install, and prefer running servers in containers with no access to browser profiles.",
+  "facts": ["Bad version: 0.18.1 (Dec 10); safe: 0.18.0", "Fired only on configured machines, skipping tests and sandboxes", "Also poisoned GHCR Docker images", "Researchers: StepSecurity, Endor Labs, Socket, SafeDep"],
+  "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html", "date": "December 2026"}
+},
+{
+  "id": "ai-tests-verify-nothing",
+  "kicker": "Research",
+  "suptitle": "Testing",
+  "title": "Agent-written tests look thorough but often verify little",
+  "standfirst": "A study of eight industrial repositories finds up to 30% of assertions only check that a value exists, and files with full line coverage that kill no mutants.",
+  "body": [
+    "AI coding agents now write a large share of the tests guarding production code, yet those tests are usually judged only by coverage, which rewards executing lines rather than checking behaviour, argues Gustavo Pinto in a new arXiv paper.",
+    "Across eight agent-assisted industrial repositories, the study measured twenty verification metrics. Up to 30% of assertions checked only that a value was present. Some files with full line coverage killed zero mutants in mutation testing, and one project's mutation score sat below its own stated threshold.",
+    "The conclusion is blunt: coverage certifies execution, not verification, so a harness that trusts it will accept tests that 'prove nothing'. Pinto proposes replacing coverage gates with mutation testing and checking assertion strength, mock scope and order dependence."
+  ],
+  "why": "If agents write your tests, add a mutation-testing gate (for example in CI on changed files) and flag presence-only assertions; coverage alone will not catch hollow tests.",
+  "facts": ["8 agent-assisted industrial repos, 20 verification metrics", "Up to 30% of assertions are presence-only checks", "Fully covered files killing zero mutants", "Fix: mutation score + assertion strength + mock scope checks"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.22284", "date": "December 14, 2026"}
+},
+{
+  "id": "pdftex-rust-rewrite",
+  "kicker": "Research",
+  "suptitle": "Legacy code",
+  "title": "Rewriting TeX in Rust: four prompts or 38, and very different code",
+  "standfirst": "A case study translating pdfTeX's 1980s WEB/Pascal core with AI agents compared a parser-led approach with letting the agent translate end to end.",
+  "body": [
+    "Elliott Wen, Yu-Cheng Tu and Ewan Tempero used AI agents to modernise pdfTeX, still widely used in scientific publishing but written in WEB, a literate-programming dialect of Pascal from the early 1980s. The aim was a Rust rewrite fully compatible with the original engine.",
+    "They compared two strategies. A rule-based route used a lexer and parser for syntax-directed translation, followed by targeted AI refinement. An end-to-end route let an agent translate the source directly into idiomatic Rust.",
+    "Neither won outright. The rule-based approach needed 38 human turns but used 3.4 times fewer AI tokens and reached near-parity performance. The end-to-end approach needed only four human turns and produced more maintainable code, with 130 times fewer Clippy warnings per thousand lines."
+  ],
+  "why": "For a legacy port, decide what you are optimising: a deterministic translator plus AI clean-up saves tokens and keeps performance; letting the agent rewrite idiomatically saves your time and yields cleaner code.",
+  "facts": ["Target: pdfTeX core (WEB/Pascal) → Rust", "Rule-based: 38 human turns, 3.4x fewer tokens, near-parity speed", "End-to-end: 4 human turns, 130x fewer Clippy warnings/kLOC"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.21108", "date": "December 13, 2026"}
+},
+{
+  "id": "coderabbit-designer-codex",
+  "kicker": "CodeRabbit",
+  "suptitle": "Workflow",
+  "title": "A designer who ships her own pull requests",
+  "standfirst": "At CodeRabbit, product designer Isabella Wang goes from Figma to production with Codex — her first PR was on day one.",
+  "body": [
+    "Before joining code-review company CodeRabbit, Isabella Wang's design work ended with a handoff to engineers. Now, according to an OpenAI customer story, she brings a Figma design into Codex, creates a live preview she can annotate and edit, then uses Codex to open a pull request and ship it.",
+    "On her first day she asked Codex 'Hi, how do I make a PR?' and shipped her first production change by the end of the day.",
+    "For a redesign of CodeRabbit's review comments she explored about 30 visual directions with Codex before settling on an ASCII rabbit that hops to a carrot and back. She estimates exploration and animation took about two hours, with roughly 20 minutes on the final version, versus a week or more by hand. It shipped as a GIF inside GitHub Markdown, whose limits shaped the wider redesign. Every PR still goes through CodeRabbit's own review tooling."
+  ],
+  "why": "Letting designers open PRs works when review is automated and mandatory: pair agent-written changes from non-engineers with code review on every pull request.",
+  "facts": ["Figma → Codex live preview → PR → production", "~30 directions explored; ~2 hours total, ~20 minutes on final animation", "Vendor customer story (OpenAI)"],
+  "source": {"name": "OpenAI", "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex", "date": "December 2026"}
+}
+]}

@@ -1,0 +1,98 @@
+{
+ "stories": [
+  {
+   "id": "openai-skydive",
+   "featured": true,
+   "brief": "OpenAI's Skydive streams your screen to GPT-6.1 Terra and drives your Mac by voice",
+   "kicker": "OpenAI",
+   "suptitle": "Computer use",
+   "title": "OpenAI's Skydive takes the wheel of your Mac, 17 times faster",
+   "standfirst": "A new ChatGPT desktop interface watches a live video feed of the screen and acts on spoken or typed instructions; OpenAI says it finishes desktop tasks in about two minutes instead of eleven.",
+   "body": [
+    "OpenAI has launched Skydive, an interface in the ChatGPT desktop app for macOS that lets the model see the screen and click, type and switch between apps on the user's behalf. Users can speak or type, watch every step, and take over at any moment; moving the mouse is enough to interrupt it.",
+    "The speed comes from a rebuilt pipeline. Instead of the old loop of requesting a screenshot, analysing it, acting and checking with another screenshot, Skydive streams live video of the whole desktop to GPT-6.1 Terra while the user's voice streams in as audio tokens. OpenAI says the model often starts on the first step while the user is still describing the task.",
+    "OpenAI measured the time from new information appearing on screen to the model clicking on it: 17 times faster than ChatGPT's previous computer use on the Default tier, and 26 times faster on a pricier 'Fastest' tier reserved for Pro 500 subscribers. On the OSWorld 2.1 desktop benchmark, it says a task took about two minutes, down from 11, with similar accuracy.",
+    "Skydive can also draw on the screen, circling buttons or annotating apps — OpenAI's example is teaching layer masks in a photo editor. It pauses for review before sensitive actions such as sending a message or deleting files. OpenAI says screen video and audio are never stored, but if its real-time safety checks flag something it may keep a command log, a text summary of the screen and a record of actions.",
+    "The rollout covers Pro users outside the EEA, UK and Switzerland and all Business Premium users; Windows support is promised. Usage draws on the same allowance as ChatGPT and Codex, even while Skydive is only listening."
+   ],
+   "why": "Computer use has been too slow to be practical for most people; a model that acts on a live video feed at human speed or faster changes what delegating to an AI on your own machine looks like — and what can go wrong there.",
+   "facts": [
+    "Response time: 17x faster (Default), 26x (Fastest) vs previous ChatGPT computer use",
+    "OSWorld 2.1: ~2 minutes per task vs 11",
+    "Runs on GPT-6.1 Terra; macOS first, Windows later",
+    "Stops with the on-screen button, Esc twice, or the launch shortcut"
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "December 14, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+   ]
+  },
+  {
+   "id": "gemini-agent",
+   "kicker": "Google",
+   "suptitle": "Assistants",
+   "title": "Google puts a free, always-on agent inside the Gemini app",
+   "standfirst": "The new Gemini agent keeps one continuous conversation, watches the inbox, juggles the calendar and even phones businesses, starting in the US, Canada, Australia and South Korea.",
+   "body": [
+    "Google has introduced the Gemini agent, a new 'Agent' tab in the Gemini app that it describes as a step towards a universal assistant. Instead of separate chats and modes, quick questions, ongoing plans and background errands live in one thread that remembers where the user left off.",
+    "Connected to Gmail, Calendar, Drive and other Google apps, the agent can flag urgent emails, draft replies, reorganise a schedule, compare prices on the web and place orders through Google's Universal Commerce Protocol. Using new voice models, it can also call businesses to check stock, get quotes or book appointments, then summarise what it did. It keeps working when the phone is locked and sends updates.",
+    "Gemini Live gets agentic features in more than 70 languages: users can show it a camera or screen feed, ask about what it sees, build a shopping list from a video, or assign tasks hands-free. A Google Messages connector on Android in the US lets the agent summarise texts and draft replies.",
+    "The agent is free and rolling out on Android, iOS, web, macOS and Windows in four countries, with more next year. TechCrunch notes Google's crowded lineup — an enterprise Gemini agent, 'Minis' avatars with their own email addresses, and Tasks for work automation — and pitches the launch against Meta's Muse and the Instinct assistant."
+   ],
+   "why": "Google is giving away, at consumer scale, the kind of proactive agent that rivals charge for, and doing it with access to the inbox and calendar that most people already keep in Google.",
+   "facts": [
+    "Free; US, Canada, Australia, South Korea first",
+    "Can call businesses using new Google voice models",
+    "Gemini Live agent features in 70+ languages",
+    "Orders via Universal Commerce Protocol"
+   ],
+   "source": {
+    "name": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "date": "December 14, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    }
+   ]
+  },
+  {
+   "id": "deepseek-v41-flash-1214",
+   "kicker": "DeepSeek",
+   "suptitle": "Open weights",
+   "title": "DeepSeek's Flash update calls tools in parallel — and admits it still trails",
+   "standfirst": "V4.1-Flash-1214, released under the MIT licence, speeds up agents with parallel tool calls and longer computer control, but DeepSeek concedes it lags comparable proprietary models.",
+   "body": [
+    "DeepSeek has released V4.1-Flash-1214, an update to its open-weight Flash model now live on its web app, mobile app and API, with weights on Hugging Face and ModelScope under the MIT licence.",
+    "The headline change is speed: the model can call several tools at once instead of one after another, cutting intermediate steps and waiting time while keeping total output about the same length. DeepSeek reports better results in less time on DeepSWE v1.1 and Terminal-Bench 4.1, and notes that it used Claude Code as the harness for its agentic coding evaluations.",
+    "DeepSeek says the model is much better at operating a computer over long periods given a suitable agent framework and permissions, can recreate moving 3D scenes from video, and is improving at kernel development and framework design — skills it frames as steps towards self-improvement, without details. It also published DeepSeek-recipe, Rust libraries with Python bindings that translate Messages, Chat Completions and Responses API requests into its internal format.",
+    "The company puts the model on par with open models many times its size but acknowledges it still trails comparable proprietary systems. The Decoder notes the gap is closing more slowly than with earlier releases. Separately, DeepSeek's release notes say V4.1-Flash was jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips (see AI Hardware)."
+   ],
+   "why": "DeepSeek remains the open-weight benchmark for cheap agentic models; its own admission that the frontier gap is widening is a notable data point in the export-control debate.",
+   "facts": [
+    "API name: deepseek-flash; older Flash names now route here at the same price",
+    "MIT licence, weights on Hugging Face and ModelScope",
+    "Parallel tool calls; longer background computer control",
+    "Agentic coding evals run in Claude Code"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+    "date": "December 14, 2026"
+   }
+  }
+ ]
+}

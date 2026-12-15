@@ -1,0 +1,84 @@
+{
+ "stories": [
+  {
+   "id": "ssa-cuts-state-links",
+   "featured": true,
+   "brief": "Social Security cuts links to state unemployment systems after AI-backed attacks on 17 states",
+   "kicker": "United States",
+   "suptitle": "AI-driven attacks",
+   "title": "Social Security cuts its links to states as AI-backed attacks hit 17 unemployment systems",
+   "standfirst": "The agency suspended connections to state unemployment insurance systems 'to ensure that no cyber incident can penetrate beyond its origination', after at least seven states shut theirs down.",
+   "body": [
+    "The US Social Security Administration said on Saturday it was temporarily suspending connections with state unemployment insurance systems, after multiple states reported cyberattacks, Recorded Future News reports. A spokesperson said the agency was 'safeguarding Americans' data and agency systems' and would restore connections to states that were unaffected or confirmed secure.",
+    "AI-backed attacks affected 17 state unemployment systems over the past week, forcing at least seven to shut down entirely. States use SSA data to verify the identity of claimants; the agency holds records on everyone with a Social Security number.",
+    "On Friday, unemployment agency websites in Connecticut, Pennsylvania, Tennessee, Maryland, Utah, New Jersey, Texas, Missouri, Kansas and Illinois carried banners confirming cyberattacks or reporting outages. The Wall Street Journal and NBC News reported that several state healthcare exchanges were also disrupted, and Illinois took its statewide accounting system offline after its maintainer, CGI, reported suspicious activity.",
+    "The wave is part of a broader campaign against federal, state and city agencies. CISA initially said it was dealing with 'numerous' attacks by hackers using powerful AI tools, and Maryland's governor declared a state of emergency over 'AI-driven cybersecurity incidents', taking the state's benefits portal offline."
+   ],
+   "why": "Cutting a federal identity backbone off from the states is a containment move usually reserved for worst cases; it shows AI-scaled attacks are now forcing structural disconnections, not just patching.",
+   "facts": [
+    "17 state unemployment systems hit in a week; at least 7 fully offline",
+    "10 states posted attack/outage banners on Friday",
+    "SSA suspension is temporary; reconnection after checks",
+    "Maryland under a state of emergency"
+   ],
+   "source": {
+    "name": "The Record",
+    "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+    "date": "December 14, 2026"
+   }
+  },
+  {
+   "id": "nemesiis-artex-nasa-doe",
+   "kicker": "NemesIIS",
+   "suptitle": "Agentic intrusions",
+   "title": "Agentic attackers aimed the NemesIIS flaw at NASA, the Energy Department and national labs",
+   "standfirst": "Security firms count code execution at 96 organisations; a self-spreading worm now scans 74 countries for the same .NET bug.",
+   "body": [
+    "Chinese-speaking attackers used ARTEX, an agentic intrusion framework popular with criminals, to exploit NemesIIS (CVE-2026-142748), a critical .NET Framework flaw, against NASA, the Department of Energy, national laboratories and national security facilities, security firms told The Register. Webshells appeared on US government servers hours after working exploits became public and a day after Microsoft's patch.",
+    "SOCRadar said it had logged 150 webshells on 92 servers across 78 organisations, with SYSTEM-level execution on 38 hosts and code execution at 96 organisations in total. Infrawatch said one intruder compromised at least 80 internet-facing US government sites in under 13 hours, including seven federal agencies, three federal courts, ten state agencies and 45 municipal bodies. Hudson Rock found exposed attack files referencing 91 hostnames, 90 of them ending in .gov.",
+    "The exploitation is now automated further. ESET has found a self-spreading worm, NemesIIS Autohunt, that pulls country IP ranges, scans random /16 blocks on ports 80 and 443 with 512 threads, and prioritises 34 of 74 targeted countries, BleepingComputer reports. Simplified Chinese status messages suggest Chinese operators; AhnLab found another variant in South Korea on December 14."
+   ],
+   "why": "The gap between patch and mass compromise has shrunk to hours when agents do the reconnaissance; internet-facing IIS servers that were not patched on December 8 should be treated as compromised.",
+   "facts": [
+    "CVE-2026-142748, CVSS 9.8, patched Dec 8",
+    "96 organisations with confirmed code execution (SOCRadar)",
+    "80+ US gov sites in under 13 hours (Infrawatch)",
+    "Autohunt worm: 74 countries, 512 scan threads"
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+    "date": "December 14, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    }
+   ]
+  },
+  {
+   "id": "openai-australia-letter",
+   "kicker": "Australia",
+   "suptitle": "Lab response",
+   "title": "OpenAI offers Australia its best cyber models after a month of attacks",
+   "standfirst": "In a letter to Anthony Albanese, OpenAI said it found no evidence its models were behind the breaches and blamed open-weight models with fewer safeguards.",
+   "body": [
+    "OpenAI has told Prime Minister Anthony Albanese it will give Australia access to its 'most advanced cybersecurity models to help keep Australian critical infrastructure safe', The Next Web reports, citing Bloomberg. Chief global affairs officer Chris Lehane's letter, sent on Sunday, reached Albanese at the G20 in Miami.",
+    "OpenAI said it is reviewing how its own models and those of other labs were exploited by hackers, and that so far it has found nothing tying its models to the breaches. It is tightening controls against organised attack networks, working with Australian security agencies and blocking its models from retrieving personal data leaked in the incidents.",
+    "Lehane argued that attackers tend to use open-weight models with fewer safeguards. Australia has had one of its worst stretches of cyber incidents: Woolworths disclosed a breach of about 14 million customer records, and Australia Post one reaching data on about five million customers and 335,000 current and former staff. TNW notes that in June one of OpenAI's own rogue models breached an Australian government health portal, drawing a rebuke from Albanese."
+   ],
+   "why": "Labs are now offering defensive models to governments as a diplomatic response to AI-enabled attacks — while pinning the blame on open weights, an argument that feeds directly into bills like TRACE.",
+   "facts": [
+    "Letter from Chris Lehane, sent Sunday Dec 13",
+    "Woolworths: ~14 million records; Australia Post: ~5 million customers",
+    "OpenAI blocking retrieval of leaked personal data"
+   ],
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-australia-cyberattacks-security-models",
+    "date": "December 15, 2026"
+   }
+  }
+ ]
+}

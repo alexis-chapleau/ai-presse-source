@@ -1,0 +1,50 @@
+{"stories": [
+{
+  "id": "baground-antibodies",
+  "brief": "Lab retests confirm only 46 of 123 published antibody designs; Fable 5.2 beats folding models on patents",
+  "kicker": "Antibodies",
+  "suptitle": "Benchmark",
+  "title": "Only 46 of 123 published antibody designs held up in the lab — and an LLM mostly believed the claims",
+  "standfirst": "BaGround pits 12 frontier LLMs against protein-folding models on antibody binding: Claude Fable 5.2 wins on patents, but blinded screens and retests expose shortcuts.",
+  "body": [
+    "BaGround, from a 22-author team, tests whether general-purpose language models can predict whether an antibody binds its antigen from sequence alone, comparing 12 frontier LLMs with six protein folding models across 136 targets drawn from patents, literature retests and blinded screens.",
+    "On patent tasks, 11 LLMs performed near chance or abstained, but Claude Fable 5.2 beat all six folding models at telling binders from decoys (91.9% against 69.8% for IntelliFold v2) and at picking the binder out of 50 (42.1% against 29.5% for Protenix-v2).",
+    "The authors then probe why. Fable 5.2 named all 45 antigens across prompts and still favoured patent antibodies when paired with the wrong antigen; its epitope hit rate barely beat random, and masking its predicted contacts kept 90.6% of its advantage — signs of recognising patents rather than reasoning about binding.",
+    "Lab retests confirmed only 46 of 123 published single-domain antibody designs. 'Default-positive' LLMs agreed with up to 86.2% of published claims but fell to 32.0% against the retests, while conservative models scored higher mainly by rejecting non-binders. In blinded screens of 221 IL-7Rα candidates with nine true binders, every folding model beat every LLM."
+  ],
+  "why": "Two warnings in one: a large share of published design claims did not survive retesting, and a frontier model's impressive score on public data partly reflected memory, not biology.",
+  "facts": ["12 LLMs vs 6 folding models, 136 targets", "Fable 5.2 binder–decoy: 91.9% vs 69.8% (IntelliFold v2)", "Retests: 46 of 123 published designs confirmed", "Blinded screen (221 candidates): folding models beat all LLMs"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.21346", "date": "December 14, 2026"}
+},
+{
+  "id": "alquraishi-quanta",
+  "kicker": "Quanta",
+  "suptitle": "Interview",
+  "title": "The protein-folding expert who lived through AlphaFold has advice for mathematicians: don't fight it",
+  "standfirst": "Columbia's Mohammed AlQuraishi saw his field upended in 2020; now he is attempting to simulate an entire animal cell.",
+  "body": [
+    "Mohammed AlQuraishi was one of the leading computational protein-folding researchers when DeepMind's AlphaFold arrived in 2018, more than twice as accurate as the state of the art. 'We the people who have bet their careers on trying to obsolete crystallographers are now worried about getting obsoleted ourselves,' he wrote at the time. AlphaFold2 in 2020 left the problem all but solved.",
+    "Quanta draws the parallel with mathematics in 2026, where AI companies have produced highly publicised proofs of problems such as the Riemann hypothesis and Navier–Stokes, leaving the community with what it calls a mixture of stupefaction and concern. Terence Tao has warned that AI proofs may bypass the questions that arise on the way to human solutions.",
+    "AlQuraishi's message to mathematicians is not to fight it. Since AlphaFold2 'vaporized' his field, his lab has adopted a far larger goal: simulating an entire metazoan cell from the bottom up, something he says he would never have dared to imagine without AI. 'Everything has accelerated so much,' he said. 'I feel like all my timelines have shifted.'"
+  ],
+  "why": "Structural biology is the clearest precedent for what happens to a field after AI solves its central problem; the answer from one of its leaders is to aim higher, not to retreat.",
+  "facts": ["AlphaFold (2018), AlphaFold2 (2020)", "AlQuraishi lab's new goal: simulate a whole metazoan cell", "Quanta frames 2026 as mathematics' 'AlphaFold moment'"],
+  "opinion": true,
+  "source": {"name": "Quanta Magazine", "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/", "date": "December 14, 2026"}
+},
+{
+  "id": "martini3-agents",
+  "kicker": "Chemistry",
+  "suptitle": "Agentic workflow",
+  "title": "LLM agents build coarse-grained drug-molecule models for a few cents each",
+  "standfirst": "An agentic workflow makes the chemist's judgement calls for Martini 3 force-field models, agreeing on bead types about 93% of the time across runs and models.",
+  "body": [
+    "Building a coarse-grained Martini 3 model of a molecule requires two judgement calls usually left to an experienced computational chemist: how to group atoms into beads, and which interaction type each bead gets. Hao Jiang's new workflow hands both to LLM agents.",
+    "The agents choose among candidate mappings proposed from published Martini 3 models and assign bead types from that evidence following the Martini 3 guidelines, while a deterministic harness supplies the evidence and fits bonded parameters to all-atom simulation trajectories.",
+    "Bounded by the harness, the agents reliably produced topologies for molecules with up to 40 heavy atoms. Different LLMs, and repeated runs of the same one, gave the same mapping for nearly all molecules and the same bead type for about 93% of beads, at about one to three cents per molecule."
+  ],
+  "why": "A practical pattern for AI in science: let a deterministic harness do the maths and constrain the options, and ask the model only for the expert judgement in between.",
+  "facts": ["Molecules up to 40 heavy atoms", "~93% bead-type agreement across runs and models", "Cost: ~1–3 cents per molecule"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.19282", "date": "December 11, 2026"}
+}
+]}
