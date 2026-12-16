@@ -1,0 +1,71 @@
+{"stories": [
+{
+ "id": "gemini-decision-2",
+ "brief": "Google's Gemini Decision 2 scores in milliseconds at $0.10 per million tokens",
+ "kicker": "Google DeepMind",
+ "suptitle": "Decision models",
+ "title": "Google's Gemini Decision 2 answers hundreds of questions in one step, with no output fees",
+ "standfirst": "The second version of Google's 'decision model' ties for first on the Artificial Analysis Decision Index and cuts API latency to 120–170 ms, at the same $0.10 per million input tokens.",
+ "body": [
+  "Google DeepMind has released Gemini Decision 2, the second model in a category that has quickly become a staple of agent pipelines. Unlike a generative model, a decision model takes an input (text, images, audio, video or PDFs) together with a fixed set of questions and returns probability scores for each option in a single step, instead of writing out an answer token by token.",
+  "Google says the new model ties for the top spot on the Artificial Analysis Decision Index with a score of 79, up 13 points on its predecessor, and lowers end-to-end API latency to 120–170 milliseconds. It keeps the price of $0.10 per million input tokens, with no charge for output, and is available in Google AI Studio and in public preview in Gemini for business.",
+  "The biggest gains, according to Google, are in long-context checks (dozens of compliance or rubric questions over contracts or agent histories of up to 256,000 tokens), image and video judgement (an agent verifying screen state before clicking), routing and tool selection, and reranking for search. Google says teams have scored more than 30 billion decisions through the Gemini Decisions API since it launched last month.",
+  "The same day Nvidia released Nemotron 3.5 Decision, an open-weight 8-billion-parameter decision model that users can post-train on their own data, TechCrunch reports. The category was defined in September by startup TypeSafe AI's Jev model; by November decision models, mostly Jev, accounted for a quarter of requests on Vercel's AI gateway. Amazon, Microsoft, Cloudflare and Perplexity also offer their own."
+ ],
+ "why": "Cheap, millisecond scoring models are becoming the 'judgement layer' that sits between agents and their actions, which makes their accuracy a quiet but important part of agent safety and cost.",
+ "facts": [
+  "Artificial Analysis Decision Index: 79 (tied first), +13 points",
+  "Latency 120–170 ms; $0.10 per 1M input tokens, $0 output",
+  "Context up to 256K tokens; text, image, audio, video, PDF",
+  "Nvidia Nemotron 3.5 Decision: open-weight, 8B parameters"
+ ],
+ "opinion": false,
+ "source": {"name": "Google DeepMind", "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/", "date": "December 15, 2026"},
+ "extra_sources": [{"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"}]
+},
+{
+ "id": "lyria-4",
+ "kicker": "Google DeepMind",
+ "suptitle": "Music generation",
+ "title": "Lyria 4 plans a song's structure first, so musicians can edit one section at a time",
+ "standfirst": "Google's new music model maps out timestamps, tempo, instruments and lyrics before generating, takes users' own riffs and hums as input, and produces songs of up to five minutes.",
+ "body": [
+  "Google DeepMind has released Lyria 4, a music model built around editing rather than one-shot generation. Earlier models produced finished clips and had to regenerate the whole thing if a user wanted a change, The Decoder reports. Lyria 4 first lays out the song's structure, including timestamps, tempo, instruments and lyrics, then generates songs of up to five minutes at 48 kHz.",
+  "Users can upload their own recordings, such as a guitar riff or a hummed melody, as a starting point, then use text prompts to replace individual sections, swap lyrics, change genre or replace isolated instrument stems. Songs can also be translated into six languages while keeping the voice, melody and rhythm.",
+  "The model is rolling out in Google Flow Music, Google AI Studio, YouTube Shorts and the Gemini API, with YouTube Studio to follow; in the Gemini app, AI Ultra subscribers get it first. Google says the model still struggles with very short edits, time-signature changes and pronunciation.",
+  "Google says Lyria 4 does not copy artists directly, but that artists' names act as rough style cues. Every song carries an inaudible SynthID watermark that can be checked in the Gemini app or a verification portal."
+ ],
+ "why": "Section-level editing is what turns AI music from a novelty into a production tool, and it raises the stakes of the style-imitation question Google sidesteps.",
+ "facts": [
+  "Songs up to 5 minutes at 48 kHz",
+  "Edit sections, lyrics, genre and individual stems by prompt",
+  "Translation into six languages keeping voice and melody",
+  "SynthID watermark on every output"
+ ],
+ "opinion": false,
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/", "date": "December 16, 2026"},
+ "extra_sources": [{"name": "Google DeepMind", "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"}],
+ "image": {"url": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg", "credit": "THE DECODER"}
+},
+{
+ "id": "kling-4-5-preview",
+ "kicker": "Kling AI",
+ "suptitle": "Video generation",
+ "title": "Kling 4.5 Preview generates 45-second videos with sound in a single pass",
+ "standfirst": "The Chinese video model takes prompts of up to 16,000 tokens and adds a cheap 480p draft mode before final 1080p renders.",
+ "body": [
+  "Kling AI has launched a preview of Kling 4.5, its new video model, for all subscribers on web and desktop, with the mobile app to follow, The Decoder reports. The model generates clips of 3 to 45 seconds from text or images in one pass and accepts prompts of up to 16,000 tokens.",
+  "The company says the model handles rapid motion, complex camera moves and scene physics much better than before. It also generates stereo music, sound effects and lip-synced dialogue in dozens of languages, plus dialects and accents.",
+  "Business customers can use a 'Precision Mode' through the API to make the model stick to a fixed script or storyboard. A 'Draft Mode' lets users test ideas in 480p before generating the final 1080p video.",
+  "Prices start at $0.014 per second for 480p drafts and $0.072 per second for 1080p, with launch-week discounts of up to 50 percent."
+ ],
+ "why": "Forty-five seconds of coherent, scored video in one pass moves AI video from clips toward complete scenes.",
+ "facts": [
+  "3–45 second clips from text or images",
+  "Prompts up to 16,000 tokens",
+  "$0.014/s (480p draft) to $0.072/s (1080p)"
+ ],
+ "opinion": false,
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/", "date": "December 15, 2026"}
+}
+]}

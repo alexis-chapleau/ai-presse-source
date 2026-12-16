@@ -1,0 +1,93 @@
+{"stories": [
+{
+ "id": "openai-dynamic-weird-machines",
+ "featured": true,
+ "kicker": "OpenAI",
+ "suptitle": "Exploitation",
+ "title": "OpenAI puts a model inside a running exploit, and it adapts to the target until it works",
+ "standfirst": "With 'dynamic weird machine programming', GPT-6 Cyber reads leaked memory mid-attack and picks a new route; against an NGINX HTTP/2 bug it achieved code execution every time, where the fixed exploit failed.",
+ "body": [
+  "OpenAI has described a technique it calls 'dynamic weird machine programming', in which an AI model sits in the loop of a live exploit and customises the payload to the target as it runs, The Register reports. The name extends 'weird machine programming', a 2011 framing by Sergey Bratus and colleagues for chaining a program's unintended computational fragments, of which return-oriented programming is one example.",
+  "OpenAI's researchers tested it on an NGINX HTTP/2 vulnerability that let exploit code read live heap memory. A conventional exploit script found its own objects in the heap but halted on an unexpected byte in the object it meant to modify, the point where a human would normally step in. With GPT-6 Cyber added to the loop, the model read the leaking memory, mapped it to NGINX's source code, found other objects it could manipulate and chose a different approach. The model-assisted exploit achieved code execution every time; the unassisted one failed.",
+  "'Skilled exploit writers used to work out the exploit and then run it,' OpenAI wrote. 'Now with modern cyber models, the exploit can keep working itself out while it runs.' An attacker no longer needs one exploit that works for every configuration.",
+  "Feross Aboukhadijeh, chief executive of Socket, told The Register this 'could turn a much larger class of memory safety bugs into vulnerabilities that are reliably exploitable for remote code execution', and that the lack of a reliable public exploit has long given defenders 'breathing room to patch'. He advised security teams to revisit bugs previously deprioritised because they looked hard to exploit."
+ ],
+ "why": "Patch prioritisation has long leaned on exploit difficulty; if a model can finish an exploit at run time, many 'hard to weaponise' memory bugs become urgent.",
+ "facts": [
+  "Model in the loop: GPT-6 Cyber",
+  "Test target: NGINX HTTP/2 heap-read vulnerability",
+  "Model-assisted exploit: code execution in every trial; unassisted: failed",
+  "Builds on 2011 'weird machines' work (Bratus et al.)"
+ ],
+ "opinion": false,
+ "source": {"name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880", "date": "December 16, 2026"},
+ "extra_sources": [{"name": "OpenAI", "url": "https://openai.com/index/dynamic-weird-machine-programming"}]
+},
+{
+ "id": "allstate-ai-driven-attacks",
+ "brief": "Allstate's SEC filing blames its November outage on AI-driven cyberattacks",
+ "kicker": "Allstate",
+ "suptitle": "Disclosure",
+ "title": "Allstate admits its weeks-long outage came from AI-driven cyberattacks",
+ "standfirst": "An SEC filing says suspicious activity began on November 18; the insurer still calls the incident immaterial while paying agents an average of about $2,000 each for lost business.",
+ "body": [
+  "After telling employees its systems outage was 'necessary', Allstate disclosed in an SEC filing on Tuesday that it had been hit by what it now believes were AI-driven cyberattacks, TechCrunch reports. The company had to take applications offline and suspend access to other systems.",
+  "'Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,' the filing says. The outage became public just before US Thanksgiving, when the website stopped serving customers. Allstate says it is still investigating the full scope and impact and is working with law enforcement and responding to regulators.",
+  "The insurer says it does not expect a material financial impact, but its agents lost business and customers were left in the dark. At an internal meeting, leadership offered agencies between $500 and $15,000 each, about $2,000 on average, TechCrunch's sources say. Public companies must file within four business days of deciding an incident is material; Allstate filed only now.",
+  "It is not alone: insurer Athene said on Monday that hackers stole data on a 'substantial number' of people, and MetLife confirmed a breach after a November attack."
+ ],
+ "why": "A Fortune 100 insurer formally attributing a major outage to AI-driven attacks in an SEC filing marks the shift from vendor warnings to disclosed corporate losses.",
+ "facts": [
+  "Suspicious activity from November 18, 2026",
+  "Agent compensation: $500–$15,000, ~$2,000 average",
+  "Allstate still says impact is not material",
+  "Athene and MetLife also disclosed breaches this week"
+ ],
+ "opinion": false,
+ "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/", "date": "December 15, 2026"},
+ "extra_sources": [{"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"}]
+},
+{
+ "id": "airbus-65-priority-zero",
+ "kicker": "Airbus",
+ "suptitle": "Defenders",
+ "title": "Airbus logged 65 'all hands' vulnerabilities by August, against ten in all of 2025",
+ "standfirst": "Its digital chief says AI has cut time-to-exploit from 20 days two years ago to hours, and expects one hour at most by year end; Airbus fights back with Mistral and Gemini.",
+ "body": [
+  "Airbus recorded 65 'priority zero' security vulnerabilities, the kind that trigger an all-hands response, by the end of August, compared with ten in the whole of 2025, digital executive vice president Catherine Jestin told The Register. She linked the surge to AI and called its impact 'massive'.",
+  "'If you look at the time to exploit vulnerabilities, it went from 20 days two years ago. It was around one to two days at the beginning of the year, and it's now in hours,' Jestin said. 'And we think that by the end of the year, it will be one hour max.' She said the volume of publicly disclosed flaws in Q3 had roughly tripled year on year.",
+  "Airbus is also using AI defensively, with tools from Mistral, with which it announced a partnership in May, and Google's Gemini, to find weaknesses in its own code and speed up patches. It does not use Anthropic's Mythos.",
+  "That does not mean handing decisions to autonomous agents: in a May analysis, Airbus Protect argued that human experts should keep control over high-impact actions."
+ ],
+ "why": "A one-hour window between disclosure and exploitation would make weekly or monthly patch cycles obsolete for anything internet-facing.",
+ "facts": [
+  "Priority-zero vulnerabilities: 10 (2025) vs 65 (to end of August 2026)",
+  "Time to exploit: ~20 days (2024) → hours; forecast ≤1 hour",
+  "Disclosed flaws ~3x in Q3 year on year",
+  "Defensive AI: Mistral and Gemini"
+ ],
+ "opinion": false,
+ "source": {"name": "The Register", "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379", "date": "December 16, 2026"}
+},
+{
+ "id": "citrix-ai-pentest-agent",
+ "kicker": "Citrix NetScaler",
+ "suptitle": "In the wild",
+ "title": "A suspected AI agent spent six hours inside Citrix appliances after a public exploit dropped",
+ "standfirst": "Defused Cyber says a single 'AI pentest agent' rotating across three IPs ran the CVE-2026-141110 proof of concept, then did recon, config theft, egress tests, bind shells and tampering.",
+ "body": [
+  "An agentic threat actor is exploiting a newly patched critical flaw in Citrix NetScaler Service Virtual Machine, according to Defused Cyber, The Hacker News reports. CVE-2026-141110 (CVSS 9.4) lets an unauthenticated attacker bypass authentication on the appliance, provided they can reach the SVM management interface.",
+  "'A single AI pentest agent, rotating across three IPs ran the public CVE-2026-141110 PoC, then spent six hours on recon, config theft, egress tests, bind shells, and tampering,' Defused Cyber said.",
+  "Citrix patched the flaw last week across NetScaler ADC, Gateway and SVM 13.1 and 14.1 branches, including FIPS and NDcPP builds.",
+  "Organisations are advised to patch immediately, restrict access to the SVM management interface and make sure it is not exposed to untrusted networks."
+ ],
+ "why": "It shows the pattern Airbus describes in practice: a public proof of concept turned into a long, autonomous intrusion within days of the patch.",
+ "facts": [
+  "CVE-2026-141110, CVSS 9.4, auth bypass",
+  "One agent, three rotating IPs, six hours of activity",
+  "Fix: patch and lock down the SVM management interface"
+ ],
+ "opinion": false,
+ "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html", "date": "December 15, 2026"}
+}
+]}

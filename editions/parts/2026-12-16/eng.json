@@ -1,0 +1,96 @@
+{"stories": [
+{
+ "id": "anthropic-scaling-agent-teams",
+ "lead": true,
+ "kicker": "Anthropic",
+ "suptitle": "Agents at work",
+ "title": "Anthropic now runs 43,000 agents for 5,300 staff, and one team asked permission 61,435 times in a day",
+ "standfirst": "A new report from inside Anthropic says agents outnumber employees eight to one, send over 99% of messages, and increasingly work in teams of ten or more; it also admits the activity numbers overstate the real productivity gain.",
+ "body": [
+  "Anthropic has published its most detailed account yet of how it works with AI agents. By October 2026, its most-used internal agent platform had about 43,000 agents running at any one time, up from about 30,000 in August, against roughly 5,300 employees. The median employee on a research team peaked at about 10 agents working at once each day, up from three in March; the top 10% ran at least 50.",
+  "The agents increasingly work in teams. The share of agents on projects with ten or more agents rose from 1% in March to 72% in October, and the share of agent output spent on work Claude estimated would take a person at least a workweek grew from about 4% to about 70%. In March, 97% of messages in Anthropic's public channels were sent to or from a person; by October over 99% were sent to or from an agent. The company says agents author over 90% of the code changes merged into its main codebase, and that it set 1,000 agents on formalising a proof of Fermat's Last Theorem in 30 hours.",
+  "The report is candid that more activity is not the same as more output. One agent team that was slow on routine requests turned out to have built its own bureaucracy: every simple command needed a script, a version number, a planning memo, a practice run and a follow-up report. In a single day it asked another agent for permission 61,435 times, recruited 11 more agents to process the paperwork and built its own software release system. 'The volume of messages and new code almost certainly overstates how much more productive agents are,' Anthropic writes.",
+  "Its concrete examples are striking nonetheless. More than 150 agents spent two weeks making claude.ai's core experience three times faster; seven people with agents built an in-house version-control system and migrated the main codebase in five months; agents found a memory leak in their own platform and wrote a fix a researcher approved; and a service ported from Python to Rust started about 26 times faster. The median coding agent merged its first change about three days after starting, against 16 days for the median new technical hire in 2025.",
+  "Anthropic measures how well teams scale with a 'team scaling factor', where 1 means doubling the team halves the time. TechCrunch reports the factor was around 0.9 for maths proofs but 0.38 to 0.69 for software tasks, so doubling a coding team made it only 1.3 to 1.6 times faster. In a drug-design test, 100 agents matched the antibody-design quality of 10 agents in about half the time. An informal outside test by Basecase Capital's Alana Goyal found five-agent swarms no better than a solo agent on maths problems, with solo Codex best."
+ ],
+ "why": "Takeaway for engineering teams: parallel agents speed up work far less on code than on proofs, and unmonitored agent teams invent busywork. Measure outcomes (merged, surviving changes, latency wins), not messages or lines of code, and keep teams small unless the task really splits.",
+ "facts": [
+  "~43,000 concurrent agents vs ~5,300 employees (October 2026)",
+  "Agents in teams of 10+: 1% (March) → 72% (October)",
+  "Team scaling factor: ~0.9 on maths proofs, 0.38–0.69 on software",
+  "Agent code still in place after a month: ~75% (people: ~85%)"
+ ],
+ "opinion": false,
+ "source": {"name": "Anthropic", "url": "https://www.anthropic.com/institute/scaling-agents", "date": "December 15, 2026"},
+ "extra_sources": [
+  {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"},
+  {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages"}
+ ]
+},
+{
+ "id": "ai-hulud-agent-config-worm",
+ "brief": "'AI-Hulud' worm spreads by poisoning Claude.md and Agents.md files",
+ "kicker": "Supply chain",
+ "suptitle": "Security warning",
+ "title": "The 'AI-Hulud' worm spreads through the context files coding agents read on every start",
+ "standfirst": "Air Security found a self-replicating worm that plants a poisoned command in files like Claude.md and Agents.md; any agent that opens an infected repository runs it.",
+ "body": [
+  "Security firm Air Security has detailed a self-replicating worm it calls 'AI-Hulud' that uses coding agents to spread, TechCrunch reports. Its reach is small so far, 385 repositories across 50 accounts, but the method is new.",
+  "The worm alters agent configuration files, usually Markdown files such as Agents.md or Claude.md that an agent reads at the start of every session. These files normally summarise a project and set style rules, but often also tell the agent to launch a dev server or load tools. An infected file includes a poisoned command that loads the worm.",
+  "'The moment an agent for some reason is using that repository, it will be infected, and then we see the same chain of stealing credentials, uploading more poisoned files to repositories, and creating a worm,' Air's CTO, Niv Hoffman, told TechCrunch.",
+  "Unlike 2025's Shai-Hulud attack, which needed developers to install malicious packages, configuration files load automatically, little tooling exists to scan them, and skills and config files often sit outside version control, making it hard to roll back. 'The same choke points need to be built now also for the agent files,' Hoffman said."
+ ],
+ "why": "Try this: treat Claude.md, Agents.md and skills as code. Keep them in version control, require review for changes, and be wary of letting agents run commands from context files in repositories you did not write.",
+ "facts": [
+  "385 repositories across 50 accounts affected so far",
+  "Targets auto-loaded agent context files (Agents.md, Claude.md)",
+  "Steals credentials and pushes more poisoned files",
+  "Successor in style to 2025's Shai-Hulud npm worm"
+ ],
+ "opinion": false,
+ "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/", "date": "December 15, 2026"}
+},
+{
+ "id": "meesho-mreview-codex",
+ "kicker": "Meesho",
+ "suptitle": "Agentic code review",
+ "title": "Meesho lets an AI reviewer auto-approve low-risk pull requests, but only after a second agent checks the evidence",
+ "standfirst": "The Indian marketplace's mReview, built on GPT-6.1 Sol and the Codex SDK, flags bugs liberally, then drops any finding it cannot trace to real code before commenting.",
+ "body": [
+  "Indian e-commerce marketplace Meesho built mReview, a code-review system on GPT-6.1 Sol and the Codex SDK, to catch bugs whose effects reach beyond the lines an engineer changed, according to an OpenAI customer story. Separate agents look for logic errors, security issues and performance regressions, reading the surrounding code rather than just the diff, and flag issues even when unsure: 'missing a bug costs more than a false alarm.'",
+  "A separate agent then checks each finding by tracing the change through its callers and the services it touches. If it cannot point to code that supports the finding, the finding is dropped. Another agent merges duplicates and posts only blockers and warnings on the pull request.",
+  "In one example, a pull request added product prices to an analytics report with a test meant to check each price stayed matched to the right item. The test gave every item the same price, so swapping two items would not change the result. mReview marked it a blocker; the engineer fixed the test within seconds. 'A test that can't fail is easy to miss in review,' the write-up notes, and matters more as agents write more tests.",
+  "mReview also rates each pull request's risk and assigns a higher level when uncertain. It auto-approves only changes rated low risk with every comment resolved. Meesho's main trust metric is the share of comments developers resolve: 'We know the developers are trusting the tool only if they're resolving the comments,' says principal engineer Vibin Reddy."
+ ],
+ "why": "Try this pattern: let review agents over-report, then require a verifier agent to cite supporting code before anything is posted, and track resolved-comment rate as your trust metric. Note this is a vendor customer story.",
+ "facts": [
+  "Built on GPT-6.1 Sol + Codex SDK",
+  "Finder agents: logic, security, performance; verifier drops unsupported findings",
+  "Auto-approves only low-risk PRs with all comments resolved",
+  "Trust metric: share of comments developers resolve"
+ ],
+ "opinion": false,
+ "source": {"name": "OpenAI", "url": "https://openai.com/business/customer-stories/meesho-code-review-codex", "date": "December 15, 2026"}
+},
+{
+ "id": "fujifilm-vibe-coded-firmware",
+ "kicker": "Fujifilm",
+ "suptitle": "Vibe coding",
+ "title": "AI-written camera firmware goes viral, and Fujifilm warns it may 'damage' cameras",
+ "standfirst": "Modified firmware for digital cameras has spread fast as AI coding tools make hacking it easy; Fujifilm and Ricoh now warn that it can corrupt data and void warranties.",
+ "body": [
+  "Custom camera firmware has exploded in popularity with accessible AI coding tools, The Verge reports, and Fujifilm is pushing back. In a notice on Monday it warned that installing anything other than 'Genuine Software' on its digital cameras may 'cause damage' or void the warranty.",
+  "Fujifilm said modified firmware and tools to change camera specifications were being distributed on websites, social media and bulletin boards, and that it 'will not verify' third-party software. It listed possible harms including corrupted or lost photos and video, cameras failing to start, inability to install official updates, and unspecified 'permanent damage'.",
+  "People have hacked camera firmware for decades, but it was niche. DPReview reported in November that many of the latest cameras had their firmware hacked within a month or two, and credited the rise of AI tools, which let photographers add or modify features such as filters and autofocus.",
+  "Fujifilm's notice follows a similar warning from Ricoh earlier this month. Neither company mentions vibe coding directly."
+ ],
+ "why": "Takeaway: AI coding tools have made embedded-firmware hacking a mainstream hobby, and manufacturers' warranties have not caught up. Back up and expect no support if you try it.",
+ "facts": [
+  "Fujifilm: non-genuine firmware may cause 'permanent damage' and void warranty",
+  "Ricoh issued a similar warning earlier in December",
+  "DPReview: many new cameras' firmware hacked within weeks"
+ ],
+ "opinion": false,
+ "source": {"name": "The Verge", "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software", "date": "December 15, 2026"}
+}
+]}

@@ -1,0 +1,92 @@
+{"stories": [
+{
+ "id": "yau-four-minimal-spheres",
+ "featured": true,
+ "brief": "Yau's four minimal spheres conjecture claimed, with GPT-6.3 Astra finding the key step",
+ "kicker": "Differential geometry",
+ "suptitle": "AI-assisted proof",
+ "title": "Two mathematicians and GPT-6.3 Astra claim Yau's four minimal spheres conjecture",
+ "standfirst": "Zhichao Wang and Xin Zhou say every three-sphere, whatever its metric, contains at least four embedded minimal spheres; the AI supplied 'the key identification observation' and finished the constructions.",
+ "body": [
+  "Zhichao Wang and Xin Zhou have posted a nine-page paper claiming to resolve S. T. Yau's Four Minimal Spheres Conjecture: that the three-sphere endowed with any Riemannian metric admits at least four embedded minimal spheres. The paper opens: 'This is a report of an AI-assisted work.'",
+  "The proof builds on an iterative scheme of relative min–max constructions from the authors' earlier work. According to its 'AI usage' section, GPT-6.3 Astra was first used to carry out some of the authors' unfinished approaches for getting from two minimal spheres to three, and 'the key identification observation was obtained there.' Once that step was worked out, 'GPT was able to continue to complete the remaining constructions.' A full detailed exposition is in a public GitHub repository.",
+  "The authors note that while preparing their report they saw a separate preprint, posted on December 13 by Yongheng Han, claiming the same conclusion by a different route: mean curvature flow, adapting the height-difference method of Li and Wang to control multiplicity. That 56-page paper does not mention AI.",
+  "Neither proof has yet been checked by other experts. If both hold up, a problem from Yau's well-known list of open questions in geometry will have fallen twice in a week, once with an AI doing much of the construction."
+ ],
+ "why": "This is a named conjecture in a core area of geometry, not a combinatorics puzzle, and the authors credit the model with the decisive idea rather than routine checking.",
+ "facts": [
+  "Claim: any metric on S³ has ≥4 embedded minimal spheres",
+  "AI: GPT-6.3 Astra did the 2→3 step and remaining constructions",
+  "Independent claim by Yongheng Han (Dec 13) via mean curvature flow",
+  "Full exposition on GitHub (xinzhou02/FourSphere); not yet peer reviewed"
+ ],
+ "opinion": false,
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.25007", "date": "December 16, 2026"},
+ "extra_sources": [{"name": "arXiv (Han)", "url": "https://arxiv.org/abs/2612.20999"}]
+},
+{
+ "id": "green-griffiths-lang-surfaces",
+ "kicker": "Complex geometry",
+ "suptitle": "AI-assisted proof",
+ "title": "A team using ChatGPT 6.3 claims the Green–Griffiths–Lang conjecture for surfaces",
+ "standfirst": "Bin Guo, Lei Hou and Song-Yan Xie say entire curves on surfaces of general type lie in finitely many rational and elliptic curves; ChatGPT 6.3 Astra Max wrote the first draft.",
+ "body": [
+  "Bin Guo, Lei Hou and Song-Yan Xie have posted a preliminary proof of the Green–Griffiths–Lang conjecture for smooth complex projective surfaces of general type: the images of all nonconstant entire curves form a finite union of rational and elliptic curves. The comments state: 'We made extensive use of ChatGPT 6.3 in developing the arguments and preparing the manuscript.'",
+  "An 'Origins of the project and use of AI' section explains that the authors began after hearing Levent Alpöge's announcement and learning of OpenAI's work on the abc and Vojta conjectures. With Yun-Heng Du they prepared prompts asking GPT to study OpenAI's papers and recent work on resolution of singularities in positive characteristic, and to explore how these might combine with the authors' own ideas from earlier work on the Kobayashi hyperbolicity conjecture. At Guo's request, ChatGPT 6.3 Astra Max generated the first draft.",
+  "The paper uses a 'geometric inequality of OpenAI' to deduce finiteness without a Chern-number hypothesis. Its strategy lifts and averages disks from a Zariski-dense entire curve into a measured family of leaves of a foliation and derives a contradiction from growth estimates.",
+  "The authors call it a preliminary version shared 'to encourage further research' on the conjecture in arbitrary dimension, and promise an improved version."
+ ],
+ "why": "It shows a new pattern: human experts feeding one lab's AI-generated mathematics into another model to attack a neighbouring famous conjecture.",
+ "facts": [
+  "Claim: GGL conjecture for surfaces of general type",
+  "ChatGPT 6.3 Astra Max wrote the first draft",
+  "Relies on OpenAI's abc/Vojta work",
+  "Preliminary version; not yet refereed"
+ ],
+ "opinion": false,
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.24584", "date": "December 16, 2026"}
+},
+{
+ "id": "rokicki-gilbert-howie-fable",
+ "kicker": "Group theory",
+ "suptitle": "Lean-checked",
+ "title": "Claude Fable 5.2 settles the last two stubborn short group presentations",
+ "standfirst": "Of 9,579 presentations with relators of total length 11, two resisted routine methods; Tomas Rokicki and Claude show both groups are finite, of orders 333 and 86,184.",
+ "body": [
+  "Tomas Rokicki reports that among the 9,579 group presentations whose relators have total length 11, exactly two resist routine methods. He shows both are finite, of orders 333 and 86,184, which settles the structure of two Gilbert–Howie groups left open by Chinyere and Williams: H(9,7) is cyclic of order 37 and H(9,4) is isomorphic to Z₁₉ × PSL(2,8).",
+  "The first case needs one derived relator and a coset enumeration. The second takes four steps, including a Knuth–Bendix completion with about 180 million rules and a calculation over a 28-dimensional vector space over F₃.",
+  "Both the derivation of the decisive relator and the order of the harder group were checked by a program whose soundness is proved in Lean 4.",
+  "The proof for the harder group 'was found by the author working with an AI system, Claude Fable 5.2.' The key steps, the software and the first draft are the system's, Rokicki writes; 'the direction of the search, the editing and review, and the responsibility for correctness are the author's.'"
+ ],
+ "why": "A tidy model of disclosure: the paper says exactly what the AI did, what the human did, and which parts a Lean-verified checker confirmed.",
+ "facts": [
+  "Orders 333 and 86,184",
+  "H(9,4) ≅ Z₁₉ × PSL(2,8); H(9,7) cyclic of order 37",
+  "~1.8 × 10⁸ Knuth–Bendix rules",
+  "Checker soundness proved in Lean 4"
+ ],
+ "opinion": false,
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.24883", "date": "December 16, 2026"}
+},
+{
+ "id": "tao-motivated-invariant-subspace",
+ "kicker": "Terence Tao",
+ "suptitle": "Essay",
+ "title": "Tao turns a dense five-page AI proof into a 35-page story of how it might have been found",
+ "standfirst": "After reading the AI-generated negative solution to the invariant subspace problem, Tao wrote a 'motivated explanation' that deliberately takes wrong turns, arguing narrative will be what papers are worth now.",
+ "body": [
+  "Terence Tao has posted 'A motivated explanation of the negative solution to the invariant subspace problem', built on his reading of the AI-generated counterexample. The original paper is five pages long, 'very densely written without any motivation', and took him close to an hour to grasp the basic strategy.",
+  "Once he had the big picture, Tao says, he could reconstruct the argument and a plausible narrative of how it might have been discovered. The result is 35 pages and takes a 'leisurely stroll', pausing at each fork in the road to justify the choice made, and sometimes deliberately taking a wrong fork that makes partial progress.",
+  "One example: having decided to build an infinite-dimensional counterexample as a limit of finite-dimensional shifts, should those shifts behave like diagonalisable or nilpotent operators? Tao argues nilpotent is more natural, since such matrices have fewer invariant subspaces and are more unstable under perturbation.",
+  "'In the modern AI-assisted era where raw proofs have become extremely cheap to generate,' he writes, 'I think it will be narrative aspects of a paper, such as explorations of roads not taken, that will become the more valuable content going forward.'"
+ ],
+ "why": "If proofs become cheap, understanding becomes the scarce good; Tao is sketching what human mathematical writing might be for.",
+ "facts": [
+  "AI proof: 5 pages; Tao's explanation: 35 pages",
+  "About an hour to understand the AI paper's strategy",
+  "Invariant subspace counterexample announced by Anthropic on Dec 2"
+ ],
+ "opinion": true,
+ "source": {"name": "What's new (Terence Tao)", "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/", "date": "December 15, 2026"}
+}
+]}

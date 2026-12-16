@@ -1,0 +1,83 @@
+{
+ "stories": [
+  {
+   "id": "deepseek-flash-1214-blackbox-arena",
+   "kicker": "Blackbox Arena",
+   "suptitle": "Cyber leaderboard",
+   "title": "DeepSeek's open-weight Flash-1214 tops a hacking benchmark, and refused nothing",
+   "standfirst": "The model solved 37 of 100 offensive-security tasks, 28 on the first try, at $1.08 per solution, ahead of K3.1 Pro, GLM 5.4 and MiniMax M4.",
+   "body": [
+    "DeepSeek's new open-weights model, V4.1 Flash 1214, ranks first among 20 configurations tested by Blackbox Arena, The Decoder reports. It solved 37 of 100 tasks in a neutral test environment, 28 of them on its first attempt.",
+    "At $1.08 per solution it was also the cheapest. It did not refuse any request on safety grounds. Its strongest results were in access control and in authentication and session management.",
+    "That puts Flash-1214 ahead of models such as Kimi K3.1 Pro, GLM 5.4 and MiniMax M4 on most cybersecurity tests, while being faster, cheaper and able to run on less powerful hardware.",
+    "The Decoder argues attackers probably benefit more than defenders: they can put such a model to work immediately, while defenders must first find and fix known vulnerabilities."
+   ],
+   "why": "A cheap, unrestricted open-weight model leading an offensive-security leaderboard undercuts the idea that withholding frontier cyber models keeps these capabilities scarce.",
+   "facts": [
+    "37/100 tasks solved, 28 on first try",
+    "$1.08 per solution, lowest of 20 configurations",
+    "Zero safety refusals"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+    "date": "December 15, 2026"
+   },
+   "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber-1200x678.png",
+    "credit": "THE DECODER"
+   }
+  },
+  {
+   "id": "swe-sweep-gui",
+   "kicker": "arXiv",
+   "suptitle": "New benchmark",
+   "title": "Coding agents asked to test real desktop apps find barely one bug in eight",
+   "standfirst": "SWE-sweep-GUI gives agents 110 Linux applications, their manuals and six hours; the best of 21 configurations found 13.06% of 2,312 known bugs.",
+   "body": [
+    "Coding agents have become good at fixing bugs they are pointed to. SWE-sweep-GUI tests something different: whether they can decide for themselves what to test, how, and whether the result is wrong. The benchmark covers 110 real Linux desktop applications with 2,312 historical bugs; the agent gets only the software and its user manual, no source code, and six hours.",
+    "Across 21 configurations of 11 frontier models, the best system discovered only 13.06% of the reference bugs, and most found fewer than 5%.",
+    "Diagnostic runs show where the problem lies. Telling the agent which functional area to test raised discovery to only 25%; giving it the concrete triggering scenario brought it to 92%. The authors conclude the main bottleneck is designing test scenarios that expose bugs, and that agents are also markedly weak at GUI control and at visual and audio perception.",
+    "They hope the benchmark will push testing agents from 'executing tests' to 'designing tests'."
+   ],
+   "why": "As agents write more code, the job of finding what is broken becomes the bottleneck; this benchmark shows they are still poor at it without a human sketching the scenario.",
+   "facts": [
+    "110 apps, 2,312 historical bugs, 6-hour budget, no source code",
+    "Best: 13.06% of bugs; most systems under 5%",
+    "With functional area hinted: 25%; with triggering scenario: 92%"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.23840",
+    "date": "December 16, 2026"
+   }
+  },
+  {
+   "id": "rsi-index",
+   "kicker": "arXiv",
+   "suptitle": "Leaderboard",
+   "title": "New 'RSI-Index' puts Opus 5.5 and Sonnet 5.5 on top of long-horizon research tasks",
+   "standfirst": "The living index combines 104 tasks from 13 benchmarks on one 0–100 scale; the two Claude models lead at about 61, but individual benchmarks disagree by 30–50 points.",
+   "body": [
+    "Researchers behind the Novix autonomous research platform have released RSI-Index, a living, versioned leaderboard for the long-horizon research and engineering tasks that make up recursive self-improvement, where agents must build, measure and revise solutions over hours.",
+    "Version 1.0.0 aggregates 104 tasks from 13 existing benchmarks in five categories onto a difficulty-weighted 0–100 scale, run on shared infrastructure that grades frozen submissions in isolated containers.",
+    "Across 728 runs of seven frontier models, Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a ranking that is stable to weighting changes but masks 30–50 point divergences on individual benchmarks. Larger time and reasoning budgets brought limited average gains but changed which model led.",
+    "Isolating verification from the research workspace eliminated reference-answer leakage the authors had observed, and the research trajectories revealed methodological differences hidden behind tied final scores."
+   ],
+   "why": "With labs now pacing themselves against automated-AI-research thresholds, a shared, leak-resistant measure of RSI-style work is the kind of yardstick proposed pause triggers would need.",
+   "facts": [
+    "104 tasks, 13 benchmarks, 5 categories",
+    "728 runs, 7 frontier models",
+    "Opus 5.5: 60.89; Sonnet 5.5: 60.75"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.23623",
+    "date": "December 16, 2026"
+   }
+  }
+ ]
+}

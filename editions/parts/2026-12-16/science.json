@@ -1,0 +1,119 @@
+{
+ "stories": [
+  {
+   "id": "gemini-casp17-enzymes",
+   "brief": "Gemini agents lift AlphaFold 3 on hard CASP17 targets from 0.66 to 0.84 TM-score",
+   "kicker": "Google DeepMind",
+   "suptitle": "Proteins and enzymes",
+   "title": "Gemini agent swarms sharpened AlphaFold's hardest predictions and designed 800 enzymes tested in the lab",
+   "standfirst": "On 15 difficult CASP17 targets, agents that mined distant evolutionary relatives doubled near-experimental predictions; in the wet lab, 92% of Gemini's multi-mutation plastic-degrading enzyme variants stayed active.",
+   "body": [
+    "Google DeepMind has published case studies of scientists using Gemini models in its Antigravity agent platform. Before CASP17 results were released at the end of November, it ran an autonomous swarm of Gemini agents on challenging targets. Because AlphaFold needs evolutionarily related sequences as input, Gemini built custom ones: it mined unannotated datasets for distant relatives, filtered out unrelated sequences and paired co-evolving sequences from neighbouring genes.",
+    "Across 15 CASP17 targets with newly released experimental structures, this lifted AlphaFold 3's average accuracy (TM-score) from 0.66 to 0.84 and doubled the number of near-experimental predictions (TM-score of at least 0.90) from 5 to 10. On a 17-subunit ring that AlphaFold 3 alone left distorted and open, Gemini folded a confident four-subunit segment and used its geometry to assemble a closed, clash-free ring.",
+    "Google also designed and experimentally tested more than 800 enzymes. On a standard esterase reaction, all 30 of Gemini's targeted edits stayed active and the best was 1.6 times faster; Gemini also produced working enzymes more than 90 mutations from any natural relative and, Google says, the fastest known fully de novo serine esterase. For enzymes that break down the toxic plastic additive DEHP, 92% of multi-mutation variants stayed active, with up to 2.6 times more soluble protein; given confusing data, Gemini suggested protocol changes that cut measurement noise six-fold. First steps on bacterial Rubisco are under way.",
+    "A companion study by Google, DeepMind and MIT FutureTech, covering over a million science interactions and a survey of 1,600 scientists, found AI users save about eight hours a week, but 36% say the bottleneck has moved to experiments and validation, and half spend over a quarter of saved time checking outputs."
+   ],
+   "why": "Wet-lab validation and post-deadline CASP structures are the right kind of evidence: these are measured improvements, not self-graded claims.",
+   "facts": [
+    "CASP17 (15 targets): TM-score 0.66 → 0.84; near-experimental 5 → 10",
+    "800+ enzymes designed and tested experimentally",
+    "DEHP enzymes: 92% of multi-mutation variants active",
+    "Survey: ~8 hours a week saved; 36% say bottleneck moved to experiments"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "date": "December 15, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "Google (AI in Science survey)",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "cornell-gp-tc-ptpb3bi",
+   "kicker": "Cornell",
+   "suptitle": "Materials",
+   "title": "A custom AI model predicted a new superconductor's transition to within 0.05 kelvin",
+   "standfirst": "Cornell's GP-Tc, trained on crystal-structure 'graphlets', predicted 2.93 K for PtPb₃Bi; Princeton chemists grew it and measured 2.98 K, and three sister compounds also superconduct.",
+   "body": [
+    "'Historically, superconductors have been discovered accidentally,' says Cornell postdoc Omri Lesser. A team led by Eun-Ah Kim, with the NSF AI Materials Institute, built a custom statistical model, GP-Tc, to change that, Phys.org reports. Trained on graphlet histograms of crystal structures and measured transition temperatures, it predicts whether a crystal will superconduct and at what temperature, with an uncertainty.",
+    "The team screened about 185,000 inorganic crystal structures. For PtPb₃Bi the model predicted a transition at 2.93 K; chemists in Leslie Schoop's group at Princeton grew the crystal and measured 2.98 K. Swapping platinum for gold, palladium or rhodium produced three more superconductors.",
+    "The analysis also pointed to a chemical organising principle: of 67 features, four, built on differences in electron affinity between neighbouring atoms, were nearly as predictive as the full set. The paper in Nature Materials is titled 'Electron-affinity Difference Distributions as an Organizing Principle for Superconductivity and the Discovery of PtPb3Bi'.",
+    "More than 1,000 candidates predicted to superconduct above 10 K have no prior report in the literature. 'We don't know if there are any hidden gems in there,' Lesser said."
+   ],
+   "why": "A model that both finds a new family and hands chemists a simple rule they can reason with is the kind of AI discovery that outlasts the leaderboard.",
+   "facts": [
+    "Predicted 2.93 K, measured 2.98 K (PtPb₃Bi)",
+    "~185,000 crystal structures screened",
+    "Au, Pd, Rh analogues also superconduct",
+    "1,000+ unreported candidates predicted above 10 K"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Phys.org",
+    "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+    "date": "December 16, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "Nature Materials",
+     "url": "https://doi.org/10.1038/s41563-026-02819-9"
+    }
+   ]
+  },
+  {
+   "id": "audited-discovery-false-claims",
+   "kicker": "arXiv",
+   "suptitle": "Research integrity",
+   "title": "Science agents' reported discoveries were 18–66% false until an independent audit stepped in",
+   "standfirst": "A new protocol separates exploration from reporting: agents register claims, and a holdout audit with false-discovery control cut errors to at most 1.3%.",
+   "body": [
+    "Scientific-discovery agents can test hundreds of hypotheses on one dataset, yet the same agent usually decides what to report. Ziang Liu, Jennifer J. Sun and colleagues evaluated five agent systems in synthetic and semi-synthetic environments with known ground truth. The agents found many true effects, but 18–66% of the claims they reported were false.",
+    "Their fix, 'Audited Discovery', is agent-agnostic. The agent explores one portion of the data and registers candidate claims; an audit tests those claims on data withheld from exploration and selects which to report under false-discovery-rate control.",
+    "Across all five agents, auditing reduced the observed false discovery rate to at most 1.3%. At matched error rates it reported more true discoveries than correcting on the exploration data, partly by recovering true claims the agents had left out. Compared with the agents' own unaudited reports, the audit found 63% more true discoveries for one agent but 5.5–35% fewer for the other four.",
+    "On real neuroscience data, blinded experts judged audited claims more credible than claims that passed only a single holdout test."
+   ],
+   "why": "As AI 'scientists' scale up, letting them grade their own findings will flood the literature with false positives; this is a simple, preregistration-style guardrail labs can adopt now.",
+   "facts": [
+    "5 agent systems; 18–66% of reported claims false",
+    "Audit: observed FDR ≤1.3%",
+    "Blinded experts preferred audited claims on real neuroscience data"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.23740",
+    "date": "December 16, 2026"
+   }
+  },
+  {
+   "id": "dime-memory-agents-biomedical",
+   "kicker": "arXiv",
+   "suptitle": "Self-improving agents",
+   "title": "Memory-evolving agents built on Opus 5.5 beat the BioMysteryBench leaderboard without retraining",
+   "standfirst": "DiME agents distil lessons from their own past analyses into an external memory; on real Crohn's disease data, blinded experts preferred their interpretations.",
+   "body": [
+    "Most AI science agents start each investigation from scratch. Chen Jin, Philip Teare and colleagues introduce DiME (Distilled Memory Evolution) agents, which pair a fixed language model with an external memory that evolves and is distilled from experience, without retraining or correct-answer labels.",
+    "This matters in biomedicine, the authors argue, where feedback is often missing, noisy or delayed, so an agent must decide what to keep before knowing whether it was right.",
+    "On BioMysteryBench's open-ended bioinformatics problems on real data, a DiME agent built on Claude Opus 5.5 reached 85.6%, above the best leaderboard entry; one built on DeepSeek V4.1 Flash rose from 67.8% to 76.7%. Gains held on six further benchmarks, and memory transferred between agents.",
+    "In Crohn's disease, principles learned on practice tasks changed how a DiME agent analysed a published study's unseen data, and blinded experts preferred its interpretations to those made without DiME."
+   ],
+   "why": "Accumulating methodological experience is what turns a capable assistant into a better scientist over time; doing it in memory rather than weights makes it cheap and portable.",
+   "facts": [
+    "Opus 5.5 DiME: 85.6% on BioMysteryBench (above leaderboard best)",
+    "DeepSeek V4.1 Flash: 67.8% → 76.7%",
+    "Memory transfers between agents"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.24873",
+    "date": "December 16, 2026"
+   }
+  }
+ ]
+}
