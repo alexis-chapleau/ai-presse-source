@@ -1,0 +1,75 @@
+{"stories": [
+{
+ "id": "zhang-gpt-ecdl-l-half",
+ "lead": true,
+ "brief": "Tsinghua postdoc and GPT-6.3 Astra publish an L[1/2] attack on elliptic-curve discrete log",
+ "kicker": "Cryptography",
+ "suptitle": "Elliptic curves",
+ "title": "A postdoc and GPT-6.3 publish a faster-than-ever attack on elliptic-curve cryptography",
+ "standfirst": "Tsinghua's Kaiyi Zhang says GPT-6.3 Astra found an L[1/2]-time algorithm for the elliptic-curve discrete logarithm before OpenAI banned his account. It is not yet practical against Bitcoin's 256-bit curve, but cryptographers call it a real crack in the armour.",
+ "body": [
+  "Kaiyi Zhang, a postdoc in theoretical computer science at Tsinghua University, has posted preprints claiming a classical algorithm that solves the elliptic-curve discrete logarithm problem (ECDLP) in L[1/2] time, with a running time of roughly exp((√12 + o(1))·√(ln q · ln ln q)). ECDLP is the maths behind the signatures used by Bitcoin and much of the web. Until very recently the best general attack was Pollard's rho, which takes about the square root of the group size.",
+  "Zhang writes that he worked with GPT-6.3 Astra from its December 11 launch until December 15, when OpenAI banned his account under its new restrictions on cryptanalysis. He used Codex's persistent mode with 32 subagents and a 500,000-token context, and puts his usage at about nine times the normal weekly limit of a $200 Pro plan. His key prompt asked for an L[1/2] discrete-log algorithm 'that makes no use whatsoever of smoothness'; GPT first produced a new finite-field method based on 'lattice Gaussian sums', then a polynomial-time algorithm for discrete logs in fields of characteristic two, then the elliptic-curve results.",
+  "The 37-page paper says the method is deterministic and works on arbitrary curves over finite fields, including the prime field under Bitcoin's secp256k1. One result, that some L[1/2] algorithm exists, has a Lean 4 proof; the explicit constant √12 rests on a written proof without end-to-end Lean verification. The repository says no part of the work 'has been both checked and understood by a human' and that the preprints 'await independent review'.",
+  "The practical threat is nil for now. Zhang estimates about 2^151 operations against a 256-bit curve versus about 2^128 for Pollard's rho, and Blockstream's Tim Ruffing says the proof's own bounds give 'time above 2^2000'. Cryptographer Paul Miller said the Lean proof 'seems real' and that secp256k1's GLV endomorphism could lower the constant to √6. Bitcoin developer Matt Corallo called it a substantial 'theoretical chink in the armor' that can be 'a first pass at much worse attacks'.",
+  "Scott Aaronson, who blogged the result, asked 'how little would need to improve at this point, for Bitcoin to be in danger?' Zhang's own advice: 'Don't panic', but move to longer keys such as P-384 or RSA-3072 in the short term and to post-quantum schemes in the long term. Bitcoin traded near $42,600 on Wednesday morning, its lowest since early December."
+ ],
+ "why": "It is the first public, partly machine-checked algorithm that beats the square-root barrier for elliptic curves by this much, and it came from a single researcher with a consumer subscription, which sharpens the question of what the labs themselves are holding back.",
+ "facts": [
+  "Claimed running time: L[1/2] with constant √12 ≈ 3.46 (Lean proof covers existence of some L[1/2] algorithm)",
+  "At 256 bits: ~2^151 operations (Zhang's estimate) vs ~2^128 for Pollard's rho",
+  "Work done Dec 11–15 with GPT-6.3 Astra in Codex, 32 subagents, until OpenAI banned the account",
+  "Not yet independently reviewed; Zhang: 'Don't panic', none of the algorithms is a practical threat today"
+ ],
+ "source": {"name": "Shtetl-Optimized (Scott Aaronson)", "url": "https://scottaaronson.blog/?p=10496", "date": "December 16, 2026"},
+ "extra_sources": [
+  {"name": "Kaiyi Zhang", "url": "https://www.kaiyizhang.com/articles/discrete-logarithms.html"},
+  {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin"},
+  {"name": "Preprint (GitHub)", "url": "https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/paper.pdf"}
+ ],
+ "image": {"url": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/AI-Built-Paper-Claims-New-Method-for-Bitcoins-Elliptic-Curve-Keys-Author-Sees-No-Practical-Threat.jpg", "credit": "BITCOIN MAGAZINE"}
+},
+{
+ "id": "google-gemini-titanium",
+ "brief": "Google's Gemini Titanium: 140 new Chrome bugs, 100+ zero-days in 48 hours for partners",
+ "kicker": "Google DeepMind",
+ "suptitle": "Cyber models",
+ "title": "Google launches Gemini Titanium, a dedicated cyber-defence model for vetted partners",
+ "standfirst": "Google says its first frontier cyber model found 140 previously unknown Chromium vulnerabilities and helped five research groups find more than 100 zero-days in 48 hours. Access is limited to a new, tightly vetted 'Fairwind Beacon' tier.",
+ "body": [
+  "Google has introduced Gemini Titanium, which it calls its frontier cybersecurity model, and made it available only to approved partners through Fairwind Beacon, a new tier of its Fairwind cyber-defence programme that requires additional vetting and its strongest security controls. TechCrunch reports that Beacon participation is limited to select government bodies, red teams and infrastructure operators.",
+  "Google's examples are striking. Run inside the CodeMender patching agent on Chromium, Titanium found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones, and produced better patches than other leading models in over 97% of cases. Wiz says it chained a buried JavaScript route through a proxy-allowlist bypass to unauthenticated cloud access in 15 minutes, where 370-plus prior agent-hours had found nothing critical.",
+  "Mandiant says that on a nine-machine, multi-domain test network with 37 vulnerabilities, Titanium found all known privilege-escalation paths in under two hours, and that it rebuilt about 99% of a standalone program byte-for-byte, against under 1% for Google's previous cyber model. Google told TechCrunch that five outside researchers given the model found more than 100 zero-days in 'critical systems across the internet' within 48 hours.",
+  "Google claims Titanium beats OpenAI's GPT Astra and Anthropic's Claude Fable on WebExploitBench, SRE Bench and SEC-bench Pro. It is designed for seven areas: vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations and AI red teaming."
+ ],
+ "why": "Every major lab now has a gated offensive-grade cyber model; the question is shifting from whether they exist to who gets access, and how fast defenders can patch what they find.",
+ "facts": [
+  "140 previously unknown Chromium vulnerabilities; Chrome landed over 2,000 security fixes in 2026",
+  "100+ zero-days in 48 hours by five partner groups (Google, via TechCrunch)",
+  "Access: Fairwind Beacon tier only, not public"
+ ],
+ "source": {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/", "date": "December 16, 2026"},
+ "extra_sources": [{"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"}]
+},
+{
+ "id": "doj-alert-system-artex",
+ "kicker": "United States",
+ "suptitle": "AI-assisted intrusion",
+ "title": "AI-assisted hackers broke into a Justice Department emergency-alert system",
+ "standfirst": "Attackers left their own logs on a server running the multi-model attack tool Artex, revealing that they had copied data from a DOJ system used to alert federal personnel.",
+ "body": [
+  "Hackers broke into a US Justice Department system used to send emergency alerts to federal personnel, The Hacker News reports, citing Forbes, Politico and Reuters. Files copied from its databases are believed to include employees' phone numbers and text communications. The department says the 'legacy system' was being decommissioned and has been taken offline.",
+  "The intrusion was found by Eyal Sela of Israeli firm Gambit Security after the attackers left their own logs on a server running Artex, an open tool that uses multiple AI models to carry out attacks. According to the report reviewed by Politico, the attackers copied files on December 10 and used AI to study the system's weaknesses and pick further targets. The server, hosted on Amazon's GovCloud, was offline by December 13.",
+  "The breach came during the wave of attacks on Microsoft IIS servers through the NemesIIS flaw (CVE-2026-142748), which lets an attacker run code with a single unauthenticated web request. In Switzerland, the National Cyber Security Centre said on Wednesday that critical-infrastructure operators filed 101 incident reports in the first two weeks of December, against 82 in all of November and 47 in October, and attributed 'at least part' of the volume to AI agents using free frameworks such as Artex, CyberStrikeAI and PentAGI.",
+  "The Swiss agency urged operators to follow the principle 'better down than pwned' and to be ready to take systems offline, and said it had found evidence of more than 1,000 incidents involving AI agents."
+ ],
+ "why": "Open AI attack frameworks are now turning known bugs into breaches at machine speed, and even well-run agencies are finding out from the attackers' own logs.",
+ "facts": [
+  "Data copied Dec 10; server offline by Dec 13",
+  "Swiss NCSC: 101 reports Dec 1–14 vs 82 in November and 47 in October",
+  "Swiss NCSC notified 17 affected companies among 1,000+ AI-agent incidents"
+ ],
+ "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html", "date": "December 16, 2026"},
+ "extra_sources": [{"name": "The Record", "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure"}]
+}
+]}

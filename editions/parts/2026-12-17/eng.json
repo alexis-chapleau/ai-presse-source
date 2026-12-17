@@ -1,0 +1,57 @@
+{"stories": [
+{
+ "id": "ieee-vericoding-formal-verification",
+ "kicker": "Software engineering",
+ "suptitle": "Formal methods",
+ "title": "Step aside, vibe coding: AI is making formal verification practical",
+ "standfirst": "IEEE Spectrum reports that AI provers are cutting the cost of mathematically proving code correct, the most promising answer yet to the flood of AI-generated code.",
+ "body": [
+  "As AI tools produce code faster than developers can review it, and AI models expose hidden vulnerabilities at scale, software is entering what IEEE Spectrum calls its 'vericoding' era: writing a mathematical proof that code is correct and safe, with AI doing much of the work.",
+  "'Formal verification was too expensive in the past with humans trying to do it, and AI makes it much cheaper,' says Leonardo de Moura of AWS, creator of the Lean proof assistant. Stanford's Clark Barrett says scalable formal methods used to require 'this army of experts working for years'. Swarat Chaudhuri of UT Austin and Google DeepMind sees an opportunity to take models' maths-proving skills 'to the real world'.",
+  "The approach is not foolproof. Challenges remain in specifying precisely what code should do, scaling verification to whole repositories, and speeding up the process; the article's example maps and verifies a project that converts markdown to other formats."
+ ],
+ "why": "Takeaway for teams: the bottleneck moves from writing proofs to writing specifications. Start with small, security-critical modules where a precise spec is easy to state, and let the model write the proof.",
+ "facts": [
+  "Lean, used for maths proofs, is now being applied to software correctness",
+  "Main open problems: specification, repository scale, speed"
+ ],
+ "source": {"name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/formal-verification-code", "date": "December 16, 2026"}
+},
+{
+ "id": "brex-daybreak-appsec",
+ "kicker": "Brex",
+ "suptitle": "Security review",
+ "title": "Brex tests OpenAI's Daybreak to keep security review at the speed of shipping",
+ "standfirst": "The fintech's trust team started with application security, using AI findings to triage alerts while a human decides on every fix.",
+ "body": [
+  "Brex's head of trust, Eileen Filmus, says her team needs to review software changes 'as fast as developers can ship them', an OpenAI customer story reports. 'It's really important for us to keep up with the speed that developers are shipping at, let alone attackers.'",
+  "Brex chose application security for its first tests of Daybreak, OpenAI's suite of cybersecurity tools, because that is where she sees the widest gap between writing and reviewing code. Enterprise data controls on retention and no training on Brex data helped the decision.",
+  "One proposed test starts with a known issue in a single repository: an engineer uses Daybreak's findings to decide whether a fix is needed, then checks that the fix works. 'The AI proposes, and a human decides,' Filmus says. She was surprised by the accuracy; with fewer false alarms, experienced engineers spent more time on complex investigations."
+ ],
+ "why": "A pattern worth copying: pilot an AI security reviewer on a known, already-fixed issue first, measure false-alarm rates, and keep the fix decision human.",
+ "facts": [
+  "First use case: application security on a single repository",
+  "Workflow: AI finding → engineer decides → engineer verifies the fix",
+  "Vendor customer story; no numbers published"
+ ],
+ "source": {"name": "OpenAI", "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews", "date": "December 2026"}
+},
+{
+ "id": "cognition-acquires-zellic",
+ "kicker": "Cognition",
+ "suptitle": "Coding agents",
+ "title": "Devin maker Cognition buys Zellic as coding-agent firms pivot to security",
+ "standfirst": "Its second security acquisition in two months brings in a crypto-audit specialist and the autonomous AppSec agent V12.",
+ "body": [
+  "Cognition, maker of the AI coding agent Devin, has acquired Zellic, a security firm best known for audits of Zcash, the Solana Foundation and Polymarket, TechCrunch reports. The deal includes V12, an autonomous application-security agent spun off from Zellic. Terms were not disclosed.",
+  "'For the next 6-12 months, the most urgent threat every company will face is cybersecurity,' Cognition said. 'We're preparing our customers and ourselves for a world where swarms of malicious agents are constantly attacking every single endpoint and system.'",
+  "It follows Cognition's purchase of Corridor Security, which secures code written by AI agents, less than two months ago; Alex Stamos joined as chief security officer earlier this year. Its product in this area is Devin Red Team."
+ ],
+ "why": "Coding-agent vendors are betting that the same agents that write code must also attack and audit it; expect security review to become a built-in step of agent pipelines.",
+ "facts": [
+  "Second security acquisition in two months (after Corridor Security)",
+  "Includes the V12 autonomous AppSec agent"
+ ],
+ "source": {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/", "date": "December 16, 2026"}
+}
+]}

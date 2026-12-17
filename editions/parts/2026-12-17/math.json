@@ -1,0 +1,63 @@
+{"stories": [
+{
+ "id": "norin-3t-2-colours-hadwiger",
+ "featured": true,
+ "brief": "GPT-6.3 Astra proves graphs without a K(t+1) minor need at most 3t−2 colours",
+ "kicker": "Graph theory",
+ "suptitle": "Hadwiger's conjecture",
+ "title": "GPT-6.3 Astra finds a linear colouring bound on the road to Hadwiger's conjecture",
+ "standfirst": "Sergey Norin posts a proof, obtained by OpenAI's model, that every graph with no K(t+1) minor can be coloured with 3t−2 colours.",
+ "body": [
+  "Hadwiger's conjecture, one of the central open problems in graph theory, predicts that any graph with no K(t+1) minor can be properly coloured with t colours. For general t it remains open, and for decades the best proven bounds grew faster than linearly in t.",
+  "In a short arXiv paper titled '3t−2 colours suffice', McGill combinatorialist Sergey Norin proves that if a graph has no K(t+1) minor then its chromatic number is at most 3t−2, a bound within a constant factor of the conjecture.",
+  "The abstract states plainly that 'the proof was obtained by GPT-6.3 Astra' and builds on an argument of Reed and Seymour for fractional colouring, the relaxed version of the problem that they settled with a factor-of-two bound in 1998.",
+  "The paper is a fresh posting and has not yet been refereed; no Lean formalisation is mentioned. Reactions from structural graph theorists will decide how quickly it is accepted."
+ ],
+ "why": "If it holds, a linear bound for Hadwiger's conjecture would be one of the most significant combinatorics results credited to an AI, and the proof's reliance on a classical fractional argument makes it relatively checkable.",
+ "facts": [
+  "Claim: no K(t+1) minor ⇒ χ(G) ≤ 3t−2",
+  "Conjecture: χ(G) ≤ t",
+  "Proof 'obtained by GPT-6.3 Astra'; author Sergey Norin",
+  "Not yet peer reviewed"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.26943", "date": "December 2026"}
+},
+{
+ "id": "granville-claude-carmichael",
+ "kicker": "Number theory",
+ "suptitle": "Carmichael numbers",
+ "title": "Andrew Granville, 'with Claude', gives a new proof that Carmichael numbers are nearly as common as possible",
+ "standfirst": "The number theorist credits Claude as co-author on a second proof of Erdős's conjecture and a route to Pomerance's sharper prediction.",
+ "body": [
+  "Andrew Granville, one of the co-authors of the 1994 proof that there are infinitely many Carmichael numbers, has posted a paper whose author line reads 'Andrew Granville with Claude'.",
+  "It gives a second proof of Erdős's conjecture that C(x), the number of Carmichael numbers up to x, is x^(1−o(1)), following a Lean proof cited in the abstract. It also shows that Pomerance's more precise conjecture for C(x) follows from a good lower bound on the number of primes p for which p−1 is smooth.",
+  "Carmichael numbers are composites that fool Fermat's primality test. The paper reduces a decades-old counting conjecture to a single, well-studied question about smooth shifted primes."
+ ],
+ "why": "A leading analytic number theorist listing an AI on the byline signals how routine credited collaboration has become at the top of the field.",
+ "facts": [
+  "Second proof of C(x) = x^(1−o(1)) (Erdős)",
+  "Pomerance's conjecture reduced to smooth-shifted-prime lower bounds"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.25606", "date": "December 2026"}
+},
+{
+ "id": "khan-opus-curve-shortening",
+ "kicker": "Geometry",
+ "suptitle": "Curve shortening flow",
+ "title": "Claude Opus 5.5 proves that curve shortening flow untwists twisted curves",
+ "standfirst": "Gabriel Khan says Opus 5.5 devised the mathematical arguments and wrote a Lean 4 formalisation of a 73-page result in geometric analysis.",
+ "body": [
+  "A closed curve in three-dimensional space is 'twisted' if its curvature and torsion are positive everywhere. Gabriel Khan's paper proves that every closed twisted curve evolving by curve shortening flow forms an inflection point, where curvature vanishes, strictly before its singular time.",
+  "The proof uses a curvature–torsion entropy and analyses the complexified curvature in complex arclength. It has been formalised in Lean 4, assuming standard properties of curve shortening flow.",
+  "The paper is explicit about credit: 'The mathematical arguments in this paper were devised by Claude Opus 5.5 (Anthropic), which also wrote the Lean formalization.' Khan posed the problem, proposed the entropy-based approach and rewrote the text for clarity.",
+  "In the same batch, Paul Winkler posted a three-page proof of Maddux's 1994 flexible atom conjecture in relation algebras; ChatGPT 6.3 Astra found an initial proof that Winkler revised, and ChatGPT formalised the revision in Lean 4."
+ ],
+ "why": "Two more cases of the emerging division of labour: the human chooses the problem and the strategy, the model supplies the argument and the machine-checked proof.",
+ "facts": [
+  "Khan: 73 pages, Lean 4 formalisation (assuming standard CSF facts)",
+  "Winkler: Maddux flexible atom conjecture (1994), representation on O(n^14) points, Lean file included"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.26293", "date": "December 2026"},
+ "extra_sources": [{"name": "arXiv (Winkler)", "url": "https://arxiv.org/abs/2612.27020"}]
+}
+]}

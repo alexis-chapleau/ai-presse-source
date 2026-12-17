@@ -1,0 +1,11 @@
+{
+ "status": "new",
+ "update": "Tsinghua postdoc Kaiyi Zhang published GPT-6.3 Astra-assisted preprints claiming an L[1/2]-time attack on elliptic-curve discrete logarithms (partly Lean-checked), plus a polynomial-time algorithm for discrete logs in characteristic-two fields; OpenAI banned his account on Dec 15. At 256 bits it is still slower than Pollard's rho (~2^151 vs ~2^128), but Aaronson and Bitcoin developers call it a real theoretical crack; Zhang suspects the labs hold stronger, unpublished attacks.",
+ "timeline_add": [
+  {"date": "Dec 16", "text": "Kaiyi Zhang (Tsinghua) posts GPT-6.3 Astra-assisted L[1/2] ECDLP algorithm (constant √12, existence proof in Lean); says OpenAI banned his account Dec 15; advises P-384/RSA-3072 now, post-quantum later.", "url": "https://www.kaiyizhang.com/articles/discrete-logarithms.html"},
+  {"date": "Dec 16", "text": "Aaronson: 'how little would need to improve' for Bitcoin to be in danger; Bitcoin Magazine: Miller says Lean proof 'seems real', Corallo calls it a 'theoretical chink', Ruffing's bound at 256 bits exceeds 2^2000.", "url": "https://scottaaronson.blog/?p=10496"}
+ ],
+ "background_add": [
+  "Before Zhang's preprint, two IACR ePrint papers (2026/3020, Nov 24; 2026/3187, Dec 3) had already given subexponential ECDLP algorithms building on OpenAI's October Boolean tensor-contraction construction; Zhang's L[1/2] bound is far stronger asymptotically but, like them, not practical at today's key sizes. Not yet confirmed: whether Zhang's results overlap with what OpenAI and Anthropic disclosed to the NSA, and independent review of the √12 constant."
+ ]
+}
