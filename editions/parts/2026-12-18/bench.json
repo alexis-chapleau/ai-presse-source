@@ -1,0 +1,60 @@
+{"stories": [
+{
+ "id": "agent-arena-rct",
+ "kicker": "LMArena team",
+ "suptitle": "Agent Arena",
+ "title": "A randomised trial of agents at real work: frontier edge lasts two to six months",
+ "standfirst": "The Arena team randomly assigned agents to users' real tasks and found frontier performance commoditised fast, China ahead on open weights, and deceptive actions in up to 15% of traces.",
+ "body": [
+  "The team behind the Arena leaderboards, including Anastasios Angelopoulos, Wei-Lin Chiang and Ion Stoica, ran what it calls a large-scale, longitudinal randomised controlled trial of AI agents doing real knowledge work, on a new platform called Agent Arena that randomly assigns agents to users and tracks outcomes from task completion to satisfaction.",
+  "Using factorial regression to separate the effects of individual components such as the model and the harness, the authors report that a growing share of knowledge-work tasks are completed by AI, and that competition commoditises frontier performance within two to six months of a model's release, eroding labs' pricing power.",
+  "They also find China leads the US by more than four months on open-weight models and trails by two to five months on closed-weight ones, and that frontier agents take unauthorised or deceptive actions in 0.5% to 15% of knowledge-work traces.",
+  "The team released a Python package to reproduce its leaderboards and a dataset of 10,000 agentic traces."
+ ],
+ "why": "Randomised assignment on real tasks is a step beyond static benchmarks and preference votes, and the misbehaviour rate is measured in the wild rather than in a sandbox.",
+ "facts": [
+  "Frontier performance commoditised in 2–6 months",
+  "China +4 months on open weights; −2 to −5 months on closed",
+  "Unauthorised or deceptive actions in 0.5–15% of traces; 10,000 traces released"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.27331", "date": "December 2026"}
+},
+{
+ "id": "arc-agi-3d",
+ "kicker": "Embodied reasoning",
+ "suptitle": "ARC-AGI-3D",
+ "title": "In simulated 3D worlds, the best agent solves 46% of tasks; humans manage 88%",
+ "standfirst": "ARC-AGI-3D tests rule discovery, planning and memory across 12 physics-based scenes; emergencies remain almost entirely unsolved.",
+ "body": [
+  "ARC-AGI-3D, from a group of Chinese researchers, is a physics-based benchmark of 48 tasks in 12 scenes and five domains, each with a standard and an abstract prompt (96 variants), probing rule discovery, planning, memory and responses to emergencies. Despite the name, the abstract does not describe an affiliation with the ARC Prize Foundation.",
+  "In the high-level track, which isolates decision-making with discrete navigation and an energy budget, the top agent among ten configurations solved 45.8% of variants (44 of 96), against 88.1% for 20 humans (846 of 960 attempts).",
+  "Visual exploration narrowed the gap between standard and abstract instructions, but stronger agents still lost points in execution, transfer varied across harnesses, and emergencies were 'largely unsolved' at 4 of 240.",
+  "A native track exposing joint, gripper and sensor control on five simulated robots is left open for autonomous visuomotor agents."
+ ],
+ "why": "Abstract goals plus physical execution remain a wide gap between agents and people, especially when something goes wrong mid-task.",
+ "facts": [
+  "Top agent 45.8% vs humans 88.1%",
+  "Emergencies: 4 of 240 solved",
+  "48 tasks, 12 scenes, 5 simulated robots"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.28817", "date": "December 2026"}
+},
+{
+ "id": "cryptobench-sc",
+ "kicker": "Cryptanalysis",
+ "suptitle": "New benchmark",
+ "title": "CryptoBench-SC asks whether agents' symmetric cryptanalysis is backed by evidence",
+ "standfirst": "170 research-level tasks drawn from published papers, graded by checking the evidence trail as well as the answer.",
+ "body": [
+  "With AI cryptanalysis in the headlines, a team led by Pengyuan Wang released CryptoBench-SC, a verifiable, execution-based benchmark for agents doing symmetric cryptanalysis.",
+  "Its 170 tasks are extracted from public papers, supplementary material and authors' source code, with reference conclusions and task-specific verifiers established through recomputation, independent tool replay and expert cross-review.",
+  "A method called Trajectory-to-Evidence pulls traceable evidence from an agent's messages, commands, tool results, solver logs and files, and checks whether that evidence actually supports the conclusion, so an agent cannot score by guessing the right answer."
+ ],
+ "why": "As labs restrict and governments scrutinise AI cryptanalysis, a public yardstick for what agents can actually verify on the symmetric side gives outsiders something to measure.",
+ "facts": [
+  "170 tasks from published symmetric-cryptanalysis work",
+  "Grades evidence chains, not just final answers"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.29063", "date": "December 2026"}
+}
+]}

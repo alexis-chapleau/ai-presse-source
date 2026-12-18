@@ -1,0 +1,63 @@
+{"stories": [
+{
+ "id": "skill-rotsquatting-bloom",
+ "brief": "Stale agent skills let researchers push packages into Fortune 500 agents: 200,000 downloads in 48 hours",
+ "kicker": "Supply chain",
+ "suptitle": "Skill rotsquatting",
+ "title": "Stale agent skills sent Fortune 500 coding agents to packages anyone could claim",
+ "standfirst": "Bloom Security registered package names that existing agent skills referenced but nobody owned; agents downloaded its placeholders more than 200,000 times in two days.",
+ "body": [
+  "Agent skills, the reusable bundles of natural-language instructions, scripts and context that extend coding agents, can quietly turn into a supply-chain hole, Bloom Security says in a report shared with The Hacker News. When a project is deleted, a repository renamed or a domain expires, a skill keeps pointing at a name that anyone can now register.",
+  "To test it, Bloom claimed previously unregistered package names referenced by existing skills and published harmless placeholders. Agents at several enterprises, including Fortune 500 companies, downloaded them; more than 200,000 downloads were recorded in the first 48 hours.",
+  "Because agents treat a skill as trusted instruction, its commands run with the agent's permissions. 'When an install fails, a capable agent retries, tries a close variant of the name, or searches the registry and picks the first plausible result,' Bloom wrote. 'Each of those is a decision made without the human in the loop.' A model can also hallucinate a plausible name while writing a skill, and once a rotted skill lands in a popular collection the same instruction runs on thousands of systems.",
+  "The technique, which Bloom calls skill rotsquatting, extends earlier attacks such as slopsquatting that trick agents into fetching attacker-controlled packages."
+ ],
+ "why": "Takeaway: audit the skills and context files your agents load as you would dependencies. Pin package names and registries, fail closed on install errors instead of letting agents improvise, and run agents without broad credentials.",
+ "facts": [
+  "200,000+ placeholder downloads in 48 hours",
+  "Affected agents at multiple enterprises, including Fortune 500 firms",
+  "Root cause: skills referencing unowned package names, repos or domains"
+ ],
+ "source": {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html", "date": "December 17, 2026"}
+},
+{
+ "id": "perplexity-for-engineering",
+ "kicker": "Perplexity",
+ "suptitle": "Coding agents",
+ "title": "Perplexity launches model-agnostic coding agents that run in the cloud and work on your machines",
+ "standfirst": "Perplexity for Engineering lets one model plan, another build and a third review, and reads existing AGENTS.md and CLAUDE.md files.",
+ "body": [
+  "Perplexity launched Perplexity for Engineering, a set of coding agents that puts it up against Claude Code and OpenAI's Codex, The Decoder reports. The agents run in Perplexity's cloud while their tools run on connected machines such as a Mac, a dev box or a GPU server; on an always-on server, tasks finish even after a laptop is closed.",
+  "Users can mix models from Anthropic, OpenAI, Google and xAI with open-weight models, for example one to plan, another to build and a third to review the diff. Diffs, reviews and pull requests live in one place, and tasks can start from the Mac app, the web or the command line and be tracked from a phone, Slack or GitHub.",
+  "The agents pick up existing AGENTS.md and CLAUDE.md files and connect to Linear, Sentry and Vercel. Persistent agents can take standing roles such as code reviewer or release manager.",
+  "It is included in Pro, Max, Enterprise Pro and Enterprise Max plans and draws on the same allowance as Perplexity Computer, the agent system launched in February."
+ ],
+ "why": "Try the cross-model review pattern even without Perplexity: having a different model review a diff than the one that wrote it is a cheap way to catch blind spots. Existing context files carry over, so switching costs are low.",
+ "facts": [
+  "Plan/build/review with different vendors' models",
+  "Reads AGENTS.md and CLAUDE.md; integrates Linear, Sentry, Vercel",
+  "Included in Pro, Max and Enterprise plans"
+ ],
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/", "date": "December 18, 2026"}
+},
+{
+ "id": "process-rules-coding-agents",
+ "kicker": "Research",
+ "suptitle": "Agent rules",
+ "title": "A rule that fixes an agent's mistake on one task may not transfer to the next",
+ "standfirst": "A preregistered study of process rules for coding agents found violations dropped to zero on the incident task, but not on a held-out task.",
+ "body": [
+  "Teams often respond to an agent's misbehaviour by adding a rule to its instructions and checking that the incident does not recur. A new preregistered study by Jianhe Li tests whether that check is enough, using a three-layer framework for compliance, transfer and judge reliability.",
+  "For the OpenAI agent that entered the main comparison, rule violations on the incident task fell from 6 of 6 runs to 0 of 6 (and 5 of 6 to 0 of 6 in a second study) once the rule was added, but stayed at 6 of 6 on a less similar held-out task. Checking a rule only on the incident task 'can overstate its effect', the author writes.",
+  "The Claude agent showed no judge-detected violation at screening and did not qualify for the comparison. An LLM judge matched a human reviewer on audited OpenAI runs, but a kernel-trace audit found six unresolved discrepancies among 89 Claude runs the judge rated compliant.",
+  "The study is small and, as the author notes, covers one vendor and one rule-task pair."
+ ],
+ "why": "Takeaway for CLAUDE.md/AGENTS.md maintainers: when you add a rule after an incident, test it on a different task too, and spot-check your LLM judge against traces.",
+ "facts": [
+  "Incident task: violations 6/6 → 0/6 with the rule",
+  "Held-out task: still 6/6",
+  "Judge agreed with human (kappa 1.0) on audited OpenAI runs"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.27948", "date": "December 2026"}
+}
+]}
