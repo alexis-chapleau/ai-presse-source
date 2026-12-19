@@ -1,0 +1,95 @@
+{
+ "stories": [
+  {
+   "id": "gemini-helium",
+   "brief": "Google's Gemini Helium: Hydrogen-level smarts with 40% fewer tokens, $1.50/$7.50",
+   "kicker": "Google",
+   "suptitle": "Fast model",
+   "title": "Google launches Gemini Helium, a fast model built to run as a subagent",
+   "standfirst": "Google's new high-volume model matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, and costs $1.50 per million input tokens.",
+   "body": [
+    "Google on Thursday introduced Gemini Helium, a model aimed at speed, cost and high-volume work such as coding turns, tool calls and multi-step business workflows. It is available in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app, and to AI Pro and Ultra subscribers in AI Mode in Search.",
+    "According to Google, Helium at its default thinking setting matches Gemini Hydrogen's top intelligence score while using more than 40% fewer output tokens. In internal live coding tests it cut estimated costs by 20 to 30% at medium thinking and finished coding turns up to twice as fast at the xhigh setting, with 40% fewer developer cancellations or reverts.",
+    "Google cites 52.0% on Zapier's AutomationBench v1.5, a score of 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh (up from 50 for Hydrogen) and a 56-point climb on Arena's Code Arena WebDev leaderboard, to 1,755, which makes it the fastest model in that top 10.",
+    "The pitch is explicitly agentic: Google describes Helium running research, file lookups and implementation as a parallel subagent while a larger model such as Gemini Neon plans the harder, open-ended work. Pricing is $1.50 per million input tokens and $7.50 per million output tokens, with a one-million-token context window."
+   ],
+   "why": "Labs are now designing their mid-tier models around the orchestrator-plus-subagents pattern, so price per useful token matters more than raw benchmark peaks.",
+   "facts": [
+    "$1.50 / $7.50 per million input/output tokens; 1M-token context",
+    "Intelligence Index v5.1: 55 at xhigh (Hydrogen: 50)",
+    "AutomationBench v1.5: 52.0%",
+    "Code Arena WebDev: 1,755 (+56 over Hydrogen)"
+   ],
+   "source": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "date": "December 18, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+    }
+   ]
+  },
+  {
+   "id": "gpt-live-1-2-video",
+   "kicker": "OpenAI",
+   "suptitle": "Voice and video",
+   "title": "ChatGPT can now see through your camera while it talks",
+   "standfirst": "OpenAI's GPT-Live-1.2 extends its full-duplex voice architecture to live video and screen sharing, and becomes the default voice model for paid ChatGPT plans.",
+   "body": [
+    "OpenAI on Thursday released GPT-Live-1.2, which it calls its smartest and most natural-sounding voice model, with native support for full-duplex video. The model processes speech and camera frames (or a shared phone screen) continuously and decides when to speak and when to hand harder reasoning to OpenAI's frontier models.",
+    "OpenAI's examples are practical: pointing a camera at furniture being assembled and getting step-by-step updates, translating street signs, troubleshooting a dishwasher, or talking through an insurance form on screen. The camera is only active when the user turns on live video, the company says.",
+    "GPT-Live-1.2 is now the default voice model for Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android; it also powers voice in Codex and calls with the user's 'dot' assistant. Free and Go users get a lighter GPT-Live-1.2 Quip. OpenAI added 15 voices, for 41 across 11 languages.",
+    "Developers get the model, including full-duplex video, in the API with 10 new voices. OpenAI says it scored higher than or tied every other model it evaluated on four of five video benchmarks, and beat every other model on four of five voice benchmarks; those comparisons are OpenAI's own."
+   ],
+   "why": "Real-time multimodal assistants that can watch and speak at once are moving from demos to the default ChatGPT experience, which raises both the usefulness and the privacy stakes.",
+   "facts": [
+    "Default voice model for Plus, Pro, Business, Enterprise",
+    "Live video + screen sharing on iOS and Android",
+    "41 voices across 11 languages in ChatGPT; 40 in the API"
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "date": "December 18, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+    }
+   ]
+  },
+  {
+   "id": "muse-glimmer-1-5",
+   "kicker": "Meta",
+   "suptitle": "Open weights",
+   "title": "Meta's Muse Glimmer 1.5 brings a million-token coder to a single GPU",
+   "standfirst": "Meta's 30-billion-parameter open model, released under Apache 2.0, scores 31 on the Artificial Analysis index, ahead of every other open model under 50 billion parameters.",
+   "body": [
+    "Meta has released Muse Glimmer 1.5, an open-weight model that keeps the architecture and 30 billion parameters of Glimmer 1.0 but is much better at larger coding tasks, according to Meta's chief AI officer Alexandr Wang. Meta says it also solves problems with shorter reasoning chains and fewer tool calls.",
+    "The 4-bit quantized versions run on a graphics card with 24GB of VRAM, such as an RTX 4090, or on a Mac with an M4 or M5 chip and 32GB of memory. With 32GB they support a one-million-token context; on 24GB cards the limit is 512,000 tokens. Weights are on Hugging Face under Apache 2.0 and run with Meta's muse-inference tool, llama.cpp or vLLM.",
+    "Artificial Analysis gives it 31 on its Intelligence Index v5.1, ahead of every other open model under 50 billion parameters and of much larger models such as Mistral Large 4, with especially large gains in agentic coding.",
+    "It still struggles with factual knowledge, AA found, but it declines to answer 51% of the toughest questions, which brings its hallucination rate down from 84% to 34%."
+   ],
+   "why": "A capable long-context coding model that runs on one consumer GPU makes fully local agent setups realistic for individual developers and privacy-sensitive teams.",
+   "facts": [
+    "30B parameters, Apache 2.0",
+    "24GB VRAM minimum (4-bit); 1M context at 32GB",
+    "AA Intelligence Index v5.1: 31",
+    "Hallucination rate 84% → 34%"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+    "date": "December 19, 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "stories": [
+  {
+   "id": "netdata-context-not-tools",
+   "kicker": "Netdata",
+   "suptitle": "Incident analysis",
+   "title": "Stop making the agent play 20 questions: Netdata's fix for AI outage diagnosis",
+   "standfirst": "Feeding anomaly data straight into the model's context, instead of relying on MCP tool calls, let small open-weight models find the root cause of outages as well as frontier models.",
+   "body": [
+    "Netdata, the open-source observability platform, exposed its machine-learning anomaly detection to agents such as Claude Code through MCP plugins in 2025. It did not work as hoped, founder and CEO Costa Tsaousis told The Register: there was no guarantee the model would call the right tools, and 'Claude will never get 250 kilobytes of text from a tool and read it'. Agents ended up grepping logs, playing 'a game of 20 questions'.",
+    "Last month Netdata flipped the design. Its ML algorithms now push anomalous data directly into the model's context. The model can still call tools, but its job changed from investigating the outage to explaining the anomalies it is shown.",
+    "Across 50 outage scenarios, only one of ten models tested, Qwen3.7-Plus, failed; of the other nine, all but GLM-5.3 (one miss) identified the root cause every time. Two of the winners, Qwen3.8-Flash-Next and GLM-5.3 Flash, are small enough to run on one or two RTX Pro 6000 workstation GPUs.",
+    "Tsaousis cautions that the specifics the models cite can still be hallucinated, so the feature is a starting point for incident analysis rather than a replacement. It is included in Netdata's per-node pricing, and customers who cannot send data to Netdata's endpoint can plug in their own model."
+   ],
+   "why": "If your agent keeps missing the key log line, try pre-computing the likely-relevant evidence (anomalies, diffs, failing tests) and putting it in the prompt, then let the model explain rather than search; a smaller model may then suffice.",
+   "facts": [
+    "50 outage scenarios, 10 models; 8 scored 100%",
+    "Small winners: Qwen3.8-Flash-Next, GLM-5.3 Flash on 1–2 RTX Pro 6000s",
+    "Shift: ML anomaly data pushed into context; tools optional",
+    "Cited details still prone to hallucination"
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+    "date": "December 18, 2026"
+   }
+  },
+  {
+   "id": "openai-etched-kernels",
+   "kicker": "OpenAI / Etched",
+   "suptitle": "Agents write kernels",
+   "title": "OpenAI's models wrote a 97%-of-roofline kernel for chips they had never seen",
+   "standfirst": "Given only Etched's documentation, OpenAI models built and tuned an inference kernel in 28 hours and sped up already-optimized DeepSeek and Kimi deployments.",
+   "body": [
+    "OpenAI and chip startup Etched say OpenAI's models automatically developed and optimized inference software for Etched's architecture, which was absent from the models' training data. Working from documentation of the programming model and hardware, the models produced a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours.",
+    "Starting from a Kimi-K3 implementation already tuned by expert kernel engineers and AI agents, the models raised prefill throughput per chip by 14.2% in 30 hours, with outputs above 0.999 cosine similarity to the original.",
+    "For DeepSeek-V3.1 (671B), decode performance improved by 27% at concurrency 1, 49% at 16 and 116% at 256, with KL divergences of 0.015 or less. A Kimi KDA decode kernel gained 21.25% over the engineer-optimized baseline at concurrency 8.",
+    "OpenAI frames the results as early evidence that its models generalize across heterogeneous hardware, doing in hours and days what has taken kernel teams weeks or months. The figures are the companies' own."
+   ],
+   "why": "Hardware bring-up and performance engineering, long a scarce-skills bottleneck, is becoming agent work; the guardrails that made it trustworthy here were numerical-equivalence checks (cosine similarity, KL) on every optimization.",
+   "facts": [
+    "Gated MLA kernel: 97% of roofline in 28 h",
+    "Kimi-K3 2.8T prefill +14.2% in 30 h",
+    "DeepSeek-V3.1 decode +27% / +49% / +116% (C=1/16/256)",
+    "Correctness gates: cosine >0.999, KL ≤0.015"
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "date": "December 18, 2026"
+   }
+  },
+  {
+   "id": "qwen4-harness-adapters",
+   "kicker": "Hugging Face",
+   "suptitle": "Local coding agents",
+   "title": "One LoRA adapter makes a local Qwen4 coder think like 'high' and spend like 'low'",
+   "standfirst": "Hugging Face trained a single harness adapter for Qwen4-35B-A3B in the Pi coding agent that cuts output tokens by 21% per solved task at equal accuracy.",
+   "body": [
+    "Hugging Face has published new 'harness adapters': small LoRA weights trained with reinforcement learning inside a specific agent harness, the software that supplies the model's prompts and tools, while the base model stays frozen.",
+    "Its Qwen4-35B-A3B adapter for the Pi coding agent works across all three reasoning levels. On SWE-bench Pro Hard, the adapter at high effort uses 21% fewer output tokens per solved attempt than the base model at low effort; at high, both reach a 69.3% solve rate (average of three attempts).",
+    "The team found that gains trained at one reasoning level did not reliably transfer to others, possibly because the chat template changes a sentence in the system prompt to set effort, so it trained across levels with TRL's AsyncGRPOTrainer on software-engineering and terminal tasks from its UltraTerminal dataset, adjusting GRPO normalization and length penalties per level.",
+    "The adapter and a merged GGUF for llama.cpp are on the Hub, along with the recipe; community adapters for other harnesses are tagged 'harness-adapter'."
+   ],
+   "why": "If you run a local coding model, a harness-specific adapter can cut token spend and latency without changing models; check the Hub tag for your agent before training your own.",
+   "facts": [
+    "Base: Qwen4-35B-A3B; harness: Pi coding agent",
+    "−21% output tokens per solved attempt (high vs base at low)",
+    "SWE-bench Pro Hard: 69.3% avg@3",
+    "Trained with TRL AsyncGRPOTrainer on UltraTerminal"
+   ],
+   "source": {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "December 18, 2026"
+   }
+  },
+  {
+   "id": "qodo-review-models",
+   "kicker": "Qodo",
+   "suptitle": "AI code review",
+   "title": "Qodo: picking the review model per job beats one model for everything",
+   "standfirst": "The code-review company benchmarks every new model on real pull requests with validated bugs, and splits work between models tuned for recall and for precision.",
+   "body": [
+    "Qodo, whose PR-Agent was one of the first AI code-review agents, describes its model-evaluation practice in a customer story published by OpenAI. It continuously benchmarks new models on realistic pull requests seeded with validated bugs and rule violations, checking that each finding names both the issue and its location, and recording latency and cost per review.",
+    "On that benchmark, GPT-5.6 cut tokens per review by roughly half and ran 1.5 times as fast as GPT-5.5 while improving precision, says CEO Itamar Friedman. Moving from GPT-5.6 Sol to GPT-6 Sol raised the share of bug findings that users acted on by about 20%.",
+    "In Qodo's tests GPT-6 Sol had the best recall for bugs and rule violations, while GPT-6 Luna had the best precision and lowest cost. Qodo also ships a 'Qodo for Codex' plugin that brings organizational context and codebase standards into reviews."
+   ],
+   "why": "Measure reviewers the way Qodo does: seeded real PRs, a hit only counts with the right location, and track the share of findings developers actually act on, not just how many comments a bot leaves.",
+   "facts": [
+    "GPT-5.6 vs 5.5: ~50% fewer tokens, 1.5× faster",
+    "GPT-6 Sol vs 5.6 Sol: +20% findings acted on",
+    "Sol = best recall; Luna = best precision, lowest cost",
+    "Vendor-published case study (OpenAI)"
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "date": "December 18, 2026"
+   }
+  }
+ ]
+}

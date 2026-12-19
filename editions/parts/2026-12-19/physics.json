@@ -1,0 +1,35 @@
+{"stories": [
+ {
+  "id": "equacert-quantum-circuits",
+  "featured": true,
+  "brief": "LLM agents check 16 quantum-circuit papers in Agda and fix errors in two",
+  "kicker": "Quantum computing",
+  "suptitle": "AI catches errors",
+  "title": "AI agents checked 16 quantum-circuit papers and found mistakes in two",
+  "standfirst": "With EquaCert, LLM coding agents formalize published completeness proofs in the Agda proof assistant; 14 held up, and the other two needed mathematical fixes.",
+  "body": [
+   "Proofs that a set of quantum-circuit equations is 'complete' (every true equation between circuits follows from it) or 'minimal' involve case analyses that can run to hundreds of pages, making them hard to check by hand. Xiaoning Bian, Sarah Meng Li, John van de Wetering and Yuan Feng built EquaCert, an Agda framework that splits the work between humans and machines.",
+   "Humans set up shared definitions: circuits, matrix semantics and group presentations. LLM coding agents then state each paper's main theorem over those definitions and write the proofs following the paper's argument, and Agda checks them. A human only has to compare each formalization's equations, gate semantics and theorem statement with the paper.",
+   "The team checked the main results of sixteen papers, fifteen on completeness and one on minimality, covering gate sets such as Clifford, Clifford+T and Toffoli-Hadamard on qubits and on qudits of every odd prime dimension. Fourteen verified as published; in the remaining two the agents' formalization exposed mathematical errors, which the authors fixed.",
+   "The authors also show EquaCert helping to prove new results. Proofs and code are public."
+  ],
+  "why": "It is the kind of result readers of this section like best: machines doing the tedious checking that peer review skipped, and finding real errors in the published record.",
+  "facts": ["16 papers checked: 14 verified, 2 corrected", "Gate sets: Clifford, Clifford+T, Toffoli-Hadamard; qubits and odd-prime qudits", "Humans write definitions; agents write proofs; Agda checks"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.27300", "date": "December 18, 2026"}
+ },
+ {
+  "id": "das-quantum-capacity-llm",
+  "kicker": "Quantum information",
+  "suptitle": "LLM-prepared paper",
+  "title": "A quantum-channel capacity paper openly 'prepared using LLMs'",
+  "standfirst": "Siddhartha Das studies when entangled inputs raise a channel's classical capacity, and labels the work as LLM-prepared.",
+  "body": [
+   "The classical capacity of a quantum channel can exceed its one-use Holevo information because senders can entangle inputs across uses. In a new preprint, marked 'work in progress; prepared using LLMs', Siddhartha Das asks what the states in a one-use optimal ensemble reveal about that gain.",
+   "When the average input is full rank, the paper bounds the gain using the gap between entanglement of formation and entanglement cost of the Stinespring output, a bound that depends on the smallest input eigenvalue. It constructs channels whose Holevo information is additive with every partner channel even though every optimal ensemble needs a number of nonorthogonal states growing quadratically with input dimension, and shows a unique orthogonal optimal ensemble can coexist with a strict gain from entanglement.",
+   "For multilevel decay channels, it determines exactly when basis states achieve capacity. The explicit disclosure of LLM preparation is still unusual in quantum information preprints."
+  ],
+  "why": "Disclosure lines like this one are becoming the norm as more theory papers are drafted with AI help, and give readers a reason to scrutinise the proofs more closely.",
+  "facts": ["arXiv 2612.29236", "Comment: 'Work in progress; prepared using LLMs'", "Topics: Holevo additivity, entanglement cost, multilevel decay"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.29236", "date": "December 18, 2026"}
+ }
+]}

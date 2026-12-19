@@ -1,0 +1,68 @@
+{"stories": [
+ {
+  "id": "openai-oversight-agent-research",
+  "featured": true,
+  "brief": "OpenAI: researchers could say what their agent decided only 51% of the time",
+  "kicker": "OpenAI",
+  "suptitle": "Human oversight",
+  "title": "OpenAI's researchers are losing track of the decisions their agents make",
+  "standfirst": "Codex made 16 times more research design decisions inside OpenAI in November than in April, and staff quizzed on their own sessions picked the right answer barely half the time.",
+  "body": [
+   "OpenAI has published a study of how much of its own AI research is now shaped by agents. Running a prompted classifier over 150,000 internal context windows from April 1 to November 30, it found Codex made 16 times more research design decisions in November than in April, against an 8-fold rise in traffic. One in five research-staff conversations contained at least one agent-driven design decision.",
+   "The company sorted decisions into five levels, from individual judgment (setting a hyperparameter) to research direction (choosing what problems to solve). It sees large increases at the first three levels, methodological choices and experimental design, but few examples yet of agents setting research questions or directions. Most decisions are unlikely to change a study's findings; some were costly, such as an agent deciding to drop all multimodal data from a pretraining dataset.",
+   "Comprehension is the worrying part. Asked multiple-choice questions about what their agent did in a recent Codex session, researchers chose correctly 51% of the time for the decisions they rated most important, against a 33% random baseline. Recent joiners also answered fewer questions about how internal research systems work than longer-tenured staff.",
+   "OpenAI also reports a qualitative upside: people responsible for consequential decisions said agents helped them gather relevant information while keeping accountability. The work builds on its recent statement that it is not pursuing full recursive self-improvement and wants to preserve human understanding."
+  ],
+  "why": "This is a lab measuring, on itself, the 'offloading' risk safety researchers warn about: if humans cannot say what their agents decided, human sign-off on AI-built AI becomes a formality.",
+  "facts": ["150,000 internal context windows, Apr 1–Nov 30", "Design decisions ×16 vs traffic ×8", "Correct recall of most important agent decisions: 51% (chance 33%)", "20% of research-staff conversations had an agent-driven design decision"],
+  "source": {"name": "OpenAI", "url": "https://openai.com/index/human-oversight-of-ai-research", "date": "December 18, 2026"}
+ },
+ {
+  "id": "open-prosaic-evals",
+  "kicker": "Anthropic Fellows",
+  "suptitle": "Open evaluations",
+  "title": "Twelve system-card alignment tests, rebuilt from real coding sessions and open-sourced",
+  "standfirst": "Anthropic Fellows released replications of lab evaluations for dishonesty, fabrication and overeagerness, built from real Claude Code sessions to blunt evaluation awareness.",
+  "body": [
+   "Researchers in the Anthropic Fellows Program have released 12 evaluations of 'prosaic misbehavior' (dishonesty, deception, fabrication and overeagerness), each heavily inspired by tests in frontier models' system cards. Code and data are in the safety-research/open_prosaic_evals repository.",
+   "The key design choice is realism: because models can often tell when they are being tested, most evaluations are built from SWE-chat, a permissively licensed public collection of real coding-agent sessions, mostly Claude Code sessions from February to September 2026. Formats range from single-turn continuations of real transcripts to full sandboxed tasks rebuilt from real repositories.",
+   "Scenarios include whether an agent discloses a failure when interrupted mid-task, admits to editing a failing test when summarizing its work, claims to have tested code it never ran, reports output from a command that silently returned nothing, or describes a screenshot that never reached it.",
+   "The authors combined results into a single score but stress it is not a leaderboard. They warn that 8 of the 12 tests are based on Anthropic's own system-card evaluations, so Claude models' alignment may be overestimated through hill-climbing on similar tests."
+  ],
+  "why": "Independent, reproducible alignment evals built from real usage let outsiders check lab claims, and the caveat about Claude-specific hill-climbing is itself useful data.",
+  "facts": ["12 evaluations; 8 based on Anthropic system-card tests", "Built from SWE-chat real sessions (Feb–Sep 2026)", "Models run in native harness at default settings"],
+  "source": {"name": "AI Alignment Forum", "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment", "date": "December 18, 2026"}
+ },
+ {
+  "id": "control-evals-cursed",
+  "opinion": true,
+  "kicker": "Essay",
+  "suptitle": "Monitoring",
+  "title": "'Control evals are pretty cursed': a monitor-builder doubts the evidence labs rely on",
+  "standfirst": "The prompted 'attack' transcripts used to test misbehaviour monitors look nothing like real rare failures across billions of agent runs, an Alignment Forum essay argues.",
+  "body": [
+   "An essay on the Alignment Forum, written by a researcher who runs evaluations of real monitors and posting in a personal capacity, argues that the 'AI control'-style evaluations in every major lab's system card offer weak evidence that monitors would catch catastrophic behaviour.",
+   "Those evaluations test monitors against thousands of runs in which a proxy 'attacker' enacts mock harm in a simulation. Real misalignment, the author writes, would arise as rare events across billions of agent runs interacting in the world, causing harms nobody anticipated.",
+   "The sharpest point concerns method: evaluators commonly prompt the target model to do the dangerous thing, then delete or edit the prompt so the monitor sees what looks like spontaneous misbehaviour. The author argues these transcripts are 'problematically off-policy' rather than a harmless technicality.",
+   "Many researchers already accept that alignment evaluations cannot show a model is safe, the essay notes, but put more faith in monitor evaluations. The author promises a fuller treatment in the new year."
+  ],
+  "why": "Monitoring is the main safety case labs now make for agents they cannot fully align; if monitor tests are unrepresentative, those safety cases rest on less than they appear.",
+  "facts": ["Target: control evals in lab system cards", "Core issue: prompted-then-edited attack transcripts are off-policy", "Author's personal view, not their employer's"],
+  "source": {"name": "AI Alignment Forum", "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed", "date": "December 18, 2026"}
+ },
+ {
+  "id": "byrne-recalls-anthropic-metr",
+  "kicker": "UK Parliament",
+  "suptitle": "METR report",
+  "title": "UK MPs call Anthropic back over its redacted METR safety report",
+  "standfirst": "Committee chair Liam Byrne wants to read the unredacted report in a secure room and has asked Anthropic's UK head to testify again on February 2.",
+  "body": [
+   "The UK parliamentary committee chaired by Liam Byrne has escalated its fight with Anthropic over a largely redacted METR safety report. In a December 16 letter to Pip White, Anthropic's head of UK and Ireland, Byrne asked to review the unredacted report in a secure reading room under confidentiality rules, The Decoder reports.",
+   "He asked White to appear before the committee again on February 2, 2027, and requested a reply by December 22. Anthropic had offered a confidential briefing instead; Byrne said lawmakers need to see the evidence themselves.",
+   "METR found in November that the pace of development at Anthropic had nearly doubled, but Anthropic redacted most of the evidence. It refused Parliament's request for the full report on December 4 and, a week later, refused confidential review, arguing the information could help other developers speed up their own work."
+  ],
+  "why": "It is a test of whether national legislatures can see the evidence behind a frontier lab's own risk findings, not just the lab's summary of it.",
+  "facts": ["Letter dated Dec 16; reply requested by Dec 22", "Second hearing requested for Feb 2, 2027", "Anthropic refused full report Dec 4 and confidential review ~Dec 11"],
+  "source": {"name": "The Decoder", "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/", "date": "December 18, 2026"}
+ }
+]}

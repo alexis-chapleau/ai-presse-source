@@ -1,0 +1,107 @@
+{
+ "stories": [
+  {
+   "id": "microsoft-pq-deadline-2027",
+   "brief": "Microsoft pulls its quantum-safe deadline forward to end-2027, citing AI attacks on crypto maths",
+   "kicker": "Microsoft",
+   "suptitle": "Post-quantum migration",
+   "title": "Microsoft moves its post-quantum deadline up two years, blaming AI",
+   "standfirst": "Microsoft will switch critical products and services to quantum-safe and hybrid cryptography by the end of 2027 instead of 2029, citing AI labs' recent findings.",
+   "body": [
+    "Microsoft said on its security blog that it now plans to move its critical products and services to quantum-safe and hybrid cryptography by the end of 2027, two years earlier than its original 2029 target, The Decoder reports. A more detailed timeline is due in late January 2027.",
+    "The company said AI can 'find new attacks on the mathematics behind cryptography, raising the risk that it may find a critical weakness in today's algorithms'. It is also joining the Linux Foundation's Post-Quantum Cryptography Alliance to work on a standard that would let businesses switch algorithms through a configuration change rather than by rewriting applications.",
+    "The move follows Tsinghua mathematician Kaiyi Zhang's GPT-6.3 Astra-assisted theoretical attack on elliptic-curve cryptography, still too slow for real-world use, and OpenAI and Anthropic's joint statement that unreleased models found weaknesses in some internet cryptography. Both labs plan to move their own systems to NIST's post-quantum standards by mid-2027.",
+    "Google's Chrome will stop trusting certain TLS certificates from March 15, 2027, and in early December the NSA, CISA and the Office of the National Cyber Director urged an immediate shift to quantum-safe encryption, warning that adversaries are already harvesting encrypted data to decrypt later."
+   ],
+   "why": "When the largest enterprise software vendor accelerates its migration on AI grounds rather than quantum ones, 'crypto agility' stops being a future project for everyone downstream.",
+   "facts": [
+    "New target: end of 2027 (was 2029)",
+    "Detailed timeline due late January 2027",
+    "Joins Linux Foundation PQC Alliance",
+    "OpenAI/Anthropic target NIST PQC by mid-2027"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+    "date": "December 18, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "TNW",
+     "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+    }
+   ]
+  },
+  {
+   "id": "turntag-ics-malware",
+   "kicker": "Dragos",
+   "suptitle": "Industrial control systems",
+   "title": "Turntag: a 400-line, probably LLM-assisted cyberweapon hit up to 100 US water utilities",
+   "standfirst": "Dragos has identified only the tenth known strain of industrial-control malware, used by an Iran-linked group against internet-exposed Rockwell controllers.",
+   "body": [
+    "Operational-technology security firm Dragos has named Turntag, the tenth known strain of malware built to disrupt industrial control systems, The Register reports. It was used by a new Iran-linked group Dragos calls Struvite, which in July 2026 targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers in several countries, including the US.",
+    "Turntag is just two Python scripts totalling 400 lines. 'It could be written by hand, but they probably did use an LLM to help them build it,' Dragos adversary hunter Jay Deen said. It exploits no vulnerability and needs no credentials: it finds reachable controllers and abuses the same native industrial protocol functions legitimate operators use.",
+    "'What we saw behind the scenes: up to 100 [water utilities] were impacted,' Deen said, adding that Dragos was also liaising with the UK government over hits on power infrastructure. 'Turntag can be used against all controllers, anywhere, indiscriminately,' as long as security controls are off and they are internet-reachable.",
+    "Industrial malware remains rare (ten strains ever, against more than a billion unique IT malware samples), from Stuxnet in 2010 to Fuxnet and FrostyGoop in the Russia-Ukraine war in 2024."
+   ],
+   "why": "Low-skill, AI-assisted tooling is now enough to reach physical infrastructure when controllers are left exposed; the fix is boring (take PLCs off the internet, enable controller security), and overdue.",
+   "facts": [
+    "10th known ICS malware strain",
+    "2 Python scripts, ~400 lines",
+    "2,000+ Rockwell PLCs targeted in July 2026; up to 100 water utilities affected",
+    "No exploit or credentials needed"
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+    "date": "December 19, 2026"
+   }
+  },
+  {
+   "id": "litellm-proxy-flaws",
+   "kicker": "LiteLLM",
+   "suptitle": "AI gateway",
+   "title": "Critical LiteLLM bugs let any API key holder take over the AI gateway",
+   "standfirst": "Five advisories for the popular open-source AI proxy include flaws rated 9.9 and 9.8 that expose provider API keys, the master key and cloud credentials.",
+   "body": [
+    "The maintainers of LiteLLM, an open-source gateway that sits between applications and AI model providers and issues limited 'virtual keys', disclosed five security advisories, The Hacker News reports. Releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix them all.",
+    "The 9.9-rated flaw let a caller with any virtual key, even one limited to a single model, redirect a provider request to an address of their choosing and receive the provider API key. The same trick could reach internal hosts and read the proxy's environment variables, including the master key, database URL and cloud credentials. The root cause was a request body read twice: a mixed-case form Content-Type header made authentication see an empty body while the handler parsed it as JSON.",
+    "A second route, rated 8.8, abused untyped fields written into spend logs to alter a database query and create a proxy_admin user. From there a 'custom_code' guardrail could escape its sandbox and run commands as the proxy process. One critical path needed no key at all on older versions; it was closed earlier in 1.108.21 and 1.111.1."
+   ],
+   "why": "AI gateways concentrate every provider key a company holds; if you run LiteLLM, upgrade now and rotate provider and master keys.",
+   "facts": [
+    "Two critical advisories: 9.9 and 9.8",
+    "Fixed in 1.108.33, 1.112.9, 1.113.7, 1.114.1",
+    "Exposed: provider keys, master key, DB URL, cloud credentials"
+   ],
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "date": "December 18, 2026"
+   }
+  },
+  {
+   "id": "casado-ai-security-low-risk",
+   "opinion": true,
+   "kicker": "Interview",
+   "suptitle": "Contrarian view",
+   "title": "a16z's Martin Casado: AI cybersecurity is 'a very low risk'",
+   "standfirst": "The investor and former DoD security engineer argues AI makes everyone a defender as well as an attacker, and likens today's wave of AI attacks to Y2K.",
+   "body": [
+    "Andreessen Horowitz partner Martin Casado told TechCrunch that, of all his worries about AI, cybersecurity is not one. 'With AI, to your point, anybody can be the world's best hacker, but anybody can also be the world's best defender,' he said. 'Cybersecurity is a very low risk. Cybersecurity is something we're very well prepared to handle.'",
+    "Casado, an early investor in Cursor, OpenRouter and World Labs, worked on distributed systems and security for the Department of Defense before investing. He contrasts AI with the early internet, which by a comparable stage had caused tens of billions of dollars in damage and 'made every sociopath your next door neighbor' without giving defenders the same reach.",
+    "He sees the current run of companies admitting AI-driven attacks as short-term growing pains, like Y2K, as AI surfaces vulnerabilities that AI defences then patch. TechCrunch notes the view runs against CISOs' current mood."
+   ],
+   "why": "A prominent counterweight to the 'AI hacking apocalypse' narrative, though it comes from an investor with large stakes in AI companies.",
+   "facts": [
+    "Casado: early investor in Cursor, OpenRouter, World Labs",
+    "Compares AI attack wave to Y2K"
+   ],
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "date": "December 18, 2026"
+   }
+  }
+ ]
+}

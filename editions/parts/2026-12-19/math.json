@@ -1,0 +1,50 @@
+{"stories": [
+ {
+  "id": "liu-erh-openai-tensor",
+  "brief": "Baiying Liu posts two new proofs of the extended Riemann hypothesis built on OpenAI's tensor theory",
+  "kicker": "Number theory",
+  "suptitle": "Building on AI results",
+  "title": "Two more proofs of the extended Riemann hypothesis, both built on OpenAI's tensor theory",
+  "standfirst": "Mathematician Baiying Liu uses an inequality derived from OpenAI's recently released theory to prove Artin holomorphy and ERH for Dedekind zeta functions in two ways.",
+  "body": [
+   "A new arXiv preprint by Baiying Liu gives two alternative proofs of Artin holomorphy and the extended Riemann hypothesis for Dedekind zeta functions and finite-order Hecke L-functions. Both rest on an interval inequality for 'Frobenius correlations' that Liu derives from OpenAI's tensor theory, part of the results OpenAI released earlier this month.",
+   "In the first proof, Gaussian test functions place the nontrivial zeros of Dedekind zeta functions on the critical line, and a nonnegative character test rules out poles of the individual Artin factors there. In the second, positivity of a Laplace transform gives the critical line and a two-phase residue calculation rules out poles.",
+   "The paper also gives a mean-square criterion for holomorphy in terms of Dirichlet coefficients, and for a totally real A5-extension of the rationals determines which of the two degree-three Artin L-functions vanishes at each of the first 92 conjugate pairs of nontrivial zeros of their product. Liu points to a companion paper with another proof of ERH via Frobenius correlations.",
+   "The preprint has not been peer-reviewed and Liu invites comments. Its main interest is as a sign that OpenAI's machine-generated theory is being used by human mathematicians as a working tool."
+  ],
+  "why": "The real test of AI-generated mathematics is whether humans can build on it; here OpenAI's framework is already being reused for some of number theory's biggest statements.",
+  "facts": ["arXiv 2612.28560; not peer-reviewed", "Proves Artin holomorphy + ERH for Dedekind zeta and finite-order Hecke L-functions", "Key input: Frobenius-correlation inequality from OpenAI's tensor theory", "Zero-by-zero check for an A5 field: first 92 conjugate pairs"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.28560", "date": "December 18, 2026"}
+ },
+ {
+  "id": "openai-theorems-as-tools",
+  "kicker": "Number theory",
+  "suptitle": "Downstream results",
+  "title": "OpenAI's theorems start turning up as lemmas in other people's papers",
+  "standfirst": "Two new preprints use OpenAI results, a spectral height inequality and a theorem on real curve periods, to settle a divisor-count problem and an open question, one with Lean proofs.",
+  "body": [
+   "Qi-Yang Zheng uses 'the single-interval spectral height inequality of OpenAI' to show that for every positive even N, at least one of τ(N) and τ(N+2) lies outside the residue classes ±2 mod 12, giving the upper bound in a problem of Dziubenko and Letsko. Zheng also classifies adjacent integers where one is powerful and every odd prime factor of the other appears at least four times: the only pairs are (9, 8) and (239², 2·13⁴), so no two consecutive powerful integers have a 4-full member.",
+   "TianChi Huang studies gaps between numbers of the form Q^(aα+b) and shows that averages of a gap statistic converge exactly when α has irrationality exponent 2. For two fixed primes, 'a theorem of OpenAI on real curve periods' supplies the needed exponent, answering Question 4.1 of Languasco, Luca, Moree and Togbé. The general theorem and the prime application are formalized in Lean, with sources attached.",
+   "Both are short, unrefereed preprints. Taken together with Liu's ERH paper, they show OpenAI's December results being cited as established inputs within days."
+  ],
+  "why": "Once AI-produced theorems are used as lemmas, any error in them would spread, which makes independent and formal verification of the originals more urgent.",
+  "facts": ["Zheng: arXiv 2612.28145 (τ(N), τ(N+2) mod 12; powerful pairs)", "Huang: arXiv 2612.29229, Lean 4 sources included", "Both cite OpenAI theorems as inputs"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.28145", "date": "December 18, 2026"},
+  "extra_sources": [{"name": "arXiv (Huang)", "url": "https://arxiv.org/abs/2612.29229"}]
+ },
+ {
+  "id": "lean-formalization-audit",
+  "kicker": "Formal verification",
+  "suptitle": "Lean 4",
+  "title": "Autonomous Lean run proved 3 of 25 items; human-assisted recovery got all 25",
+  "standfirst": "A case study argues kernel-checked proofs certify only what was encoded, and separates autonomy, recovery and faithfulness to the source.",
+  "body": [
+   "Md Motaleb Hossen Manik and Ge Wang audited an LLM-driven Lean 4 formalization of a 25-item derivation (a normal-inverse-gamma variational bottleneck). Under a fixed protocol, the autonomous run had 3 of 25 target items accepted; one dependency-critical theorem exhausted its repair budget, leaving 21 downstream items unattempted.",
+   "A separately reported assisted recovery completed all 23 modules and produced formal counterparts for all 25 items using only standard Lean and Mathlib axioms. Semantic review then classed 21 as mathematically equivalent to the source, two as notation changes and two as broader in scope than the original statements.",
+   "The authors' point: a green Lean check says nothing about whether the formal statement matches the paper, or how much a human helped, so these should be reported separately."
+  ],
+  "why": "As Lean proofs become the standard evidence for AI maths claims, reporting autonomy and statement fidelity separately keeps 'formally verified' from overstating what was shown.",
+  "facts": ["Autonomous: 3/25 accepted", "Assisted: 25/25 formalized", "Fidelity: 21 equivalent, 2 notational, 2 broader"],
+  "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.27579", "date": "December 18, 2026"}
+ }
+]}
