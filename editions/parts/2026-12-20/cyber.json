@@ -1,0 +1,43 @@
+{"stories": [
+{
+ "id": "cyber-firms-maxed-out",
+ "brief": "Incident responders 'maxed out' as agentic hacking tools multiply attacks",
+ "kicker": "Cybercrime",
+ "suptitle": "AI-enabled attacks",
+ "title": "'Everyone is maxed out': AI hacking tools swamp incident responders",
+ "standfirst": "Security firms say autonomous attack products such as Artex are turning single attackers into armies, and some hacked companies cannot find anyone with capacity to help.",
+ "body": [
+  "Cybersecurity companies are reporting a sharp rise in incidents driven by AI systems that can run attacks autonomously, the Guardian reports. Sophos incident responder Dan Levesque says tools such as Artex, Cairn and Strix turn 'a single threat actor into an army of 100': 'You can basically just point it at a target and tell it to go.'",
+  "After Microsoft disclosed the NemesIIS flaw this month, 26 Sophos customers were affected within 24 hours, against a typical pre-AI rate of about one a day, Levesque said. Hacked businesses are approaching Sophos after failing to find a firm with capacity. 'It's worse than the general public understands,' he said.",
+  "Ransomware specialist Halcyon reports a 60% year-on-year rise in verified extortion claims in October. Its executive Cynthia Kaiser, formerly of the FBI's cyber division, says the 'noisiness' of agentic attacks often trips alarms, giving defenders a chance.",
+  "The UK data watchdog said on Friday that the country is being hit by more than 100 cyber-attacks a week affecting personal data. Recent victims include the Department for Work and Pensions, Sainsbury's, US state unemployment systems and Australia's Woolworths."
+ ],
+ "why": "The techniques are old but the tempo is new: defenders are rationed by human capacity while attackers are not.",
+ "facts": [
+  "NemesIIS: 26 Sophos customers hit in 24 hours vs ~1/day before AI",
+  "Halcyon: +60% verified extortion claims, October year on year",
+  "UK: 100+ attacks a week affecting personal data"
+ ],
+ "source": {"name": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out", "date": "December 19, 2026"}
+},
+{
+ "id": "fake-fixes-codex-claude-issues",
+ "kicker": "GitHub",
+ "suptitle": "Malware",
+ "title": "Tailored fake fixes on Codex and Claude Code bug reports push malware",
+ "standfirst": "Attackers reply to GitHub issues within minutes with convincing, possibly AI-written 'fixes' that tell users to paste a PowerShell command.",
+ "body": [
+  "Threat actors are answering bug reports on GitHub with fake fixes that install malware, BleepingComputer reports. Comments appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among others; one researcher counted 50 malicious comments from 36 accounts across 45 repositories.",
+  "Each reply is tailored: it claims to have hit the same bug, invents a root cause reusing the reporter's error strings and version numbers, and says the fix worked. Replies arrive within minutes; on one project a Chinese-language report got an English fix that correctly referenced the Chinese logs. The researcher says this suggests AI generation, though that is unconfirmed.",
+  "The PowerShell one-liner assembles a domain from fragments, fetches an encoded loader and runs it in memory; the loader downloads an executable posing as Microsoft's Sysinternals WinObj. At least one Claude Code reporter appears to have run it, noting the problem seemed to go away after restarting Claude as instructed.",
+  "When BleepingComputer checked, only seven VirusTotal vendors flagged the domain."
+ ],
+ "why": "Never paste commands from issue comments, however specific they look; developers of AI tools are now a prime target.",
+ "facts": [
+  "50 comments, 36 accounts, 45 repositories",
+  "Lure: one-line PowerShell command, in-memory loader",
+  "7 VirusTotal vendors flagged the domain; 50+ rated it clean"
+ ],
+ "source": {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/", "date": "December 19, 2026"}
+}
+]}

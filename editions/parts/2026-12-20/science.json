@@ -1,0 +1,42 @@
+{"stories": [
+{
+ "id": "mislocus-protein-mislocalization",
+ "kicker": "Cell biology",
+ "suptitle": "New benchmark",
+ "title": "3.3 million cell images to teach AI when a mutation moves a protein",
+ "standfirst": "MisLocus, from Anne Carpenter's and Shantanu Singh's group, benchmarks how well image models detect variants that send proteins to the wrong place in the cell, a known cause of disease.",
+ "body": [
+  "Genetic variants that change where a protein sits inside a cell can disrupt its function and contribute to disease. Microscopy can reveal this, but judging automated detectors requires images of normal proteins and their variants, with replicates that separate biology from technical noise.",
+  "MisLocus provides about 3.3 million single-cell images covering 250 reference proteins and 1,291 variants, with replicates across wells, plates and batches. The authors evaluate 19 image representations from five families, including CellProfiler, Cytoself, SubCell, MorphEM and DINOv3.",
+  "No representation wins everywhere. With a classifier trained per protein-variant pair, all reach similar agreement with expert annotations and clinical pathogenicity labels. Used directly, without training, they diverge sharply: a SubCell model fine-tuned on MisLocus best matches expert and clinical labels and best organises proteins by location.",
+  "The authors present it as a controlled, reproducible testbed for variant interpretation from images."
+ ],
+ "why": "Linking image-based AI to clinical variant labels is a step toward reading disease mechanisms straight off the microscope.",
+ "facts": [
+  "~3.3M single-cell images; 250 proteins; 1,291 variants",
+  "19 representations from 5 model families",
+  "Best zero-training alignment: SubCell fine-tuned on MisLocus"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.29218", "date": "December 17, 2026"}
+},
+{
+ "id": "revelen-bullet-casings",
+ "kicker": "Forensics",
+ "suptitle": "AI in the crime lab",
+ "title": "AI matches bullet casings in minutes, but may starve the national database",
+ "standfirst": "About a dozen US agencies use Revelen to link casings to past shootings; the ATF warns that local matches are being kept out of its national network.",
+ "body": [
+  "A smartphone attachment photographs casings and Revelen's AI flags possible links to earlier cases within minutes, The Decoder reports, citing the New York Times. Human experts then review the candidate matches. Users include police in New Castle County, Delaware, and the Wyoming Game and Fish Department.",
+  "Investigator Thomas Orzechowski says it is far faster than crime labs, where results can take months in states such as Virginia, and faster results improve the chance of collecting usable DNA before it degrades.",
+  "The ATF's Jim Ferguson warns of a patchwork: once investigators get a local match, they often skip submitting evidence to the National Integrated Ballistic Information Network, which holds more than eight million records, so links to shootings elsewhere go undetected.",
+  "A former agent says speed is no substitute for investigative context, and the EFF's Matthew Guariglia worries officers may accept AI results without proper scrutiny."
+ ],
+ "why": "Faster forensic matching helps cases, but splitting evidence across private systems can make the overall picture worse.",
+ "facts": [
+  "~12 agencies use Revelen",
+  "ATF's NIBIN: 8 million+ records",
+  "Matches flagged within minutes, then reviewed by humans"
+ ],
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/", "date": "December 19, 2026"}
+}
+]}

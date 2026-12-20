@@ -1,0 +1,42 @@
+{"stories": [
+{
+ "id": "frontiercutbench",
+ "kicker": "Video agents",
+ "suptitle": "New benchmark",
+ "title": "No AI agent scores 60/100 on professional video editing",
+ "standfirst": "FrontierCutBench sets 225 real-world editing and video-creation tasks; Manus 2.0 leads, with GPT-6.3 Astra and Gemini 4 Neon close behind.",
+ "body": [
+  "Real video production requires an agent to understand raw footage, plan cuts, call code or editing tools and render a finished video. Existing benchmarks test only pieces of this, the authors argue, so they built FrontierCutBench: 225 tasks in nine categories, from everyday post-production on short and long footage to programmatic 'Code2Video' creation, with editable project delivery.",
+  "Tasks come in three tiers: deterministic ones graded against exact targets, reference-guided ones that combine reference checks with defect deductions, and open-ended ones scored against rubrics calibrated to human judgement.",
+  "Across 13 agents, none reaches 60/100 overall. Manus 2.0 ranks first, followed closely by GPT-6.3 Astra and Gemini 4 Neon. Manus leads creative narrative editing, Astra exact restoration and Code2Video synthesis, and Gemini balanced cross-tier execution.",
+  "Almost every agent does better at generating video programmatically than at editing real footage or long cuts, pointing to fine spatiotemporal precision and sustained narrative control as the bottlenecks."
+ ],
+ "why": "Agents can now write code that makes video; cutting real footage well is still beyond them.",
+ "facts": [
+  "225 tasks, 9 categories, 3 grading tiers",
+  "13 agents; best overall below 60/100",
+  "Top tier: Manus 2.0, GPT-6.3 Astra, Gemini 4 Neon"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.29424", "date": "December 17, 2026"}
+},
+{
+ "id": "llm-judges-medical-benchmarks",
+ "kicker": "Evaluation",
+ "suptitle": "Who grades the graders",
+ "title": "LLM judges agree with each other far more than with experts",
+ "standfirst": "An audit of 44 clinical-agent benchmarks finds two model 'coders' agreeing at kappa 0.71–0.76, but only 0.25–0.52 with expert labels.",
+ "body": [
+  "Researchers often validate LLM coders that score documents against a handful of human labels. Rohith Reddy Bellibatlu, Manpreet Singh and Rahul Joshi asked whether two coders agreeing with each other means they agree with experts.",
+  "Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist. On items experts had labelled for two published instruments, the coders agreed with each other at kappa 0.71 and weighted kappa 0.76, but with experts only at 0.25–0.29 and 0.45–0.52.",
+  "The coders shared the same documents, prompt and wording, which the experts did not, so the comparison cannot say which labels are right. On 13 static benchmarks, where credit for agent items should be impossible, one scoring rule still gave credit in 16.7% of cells.",
+  "The authors call MedAgentCheck exploratory and urge audits that use LLM coders to report agreement with an external reference."
+ ],
+ "why": "Inter-model agreement is not accuracy, a warning for the many benchmarks and safety evals now graded by LLM judges.",
+ "facts": [
+  "44 clinical agent benchmarks audited",
+  "Coder–coder kappa 0.71/0.76; coder–expert 0.25–0.52",
+  "False credit on static benchmarks: 13 of 78 cells (16.7%)"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.27710", "date": "December 17, 2026"}
+}
+]}

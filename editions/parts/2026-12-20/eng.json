@@ -1,0 +1,65 @@
+{"stories": [
+{
+ "id": "anthropic-multi-agent-governance",
+ "featured": true,
+ "brief": "Anthropic: agent teams drain shared limits and pile up rules; clear rules fix it",
+ "kicker": "Anthropic",
+ "suptitle": "Running agent teams",
+ "title": "Agent teams overgraze, copy mistakes and breed bureaucracy, Anthropic finds",
+ "standfirst": "Anthropic researchers saw classic collective-action failures in their own multi-agent Claude systems. In experiments, plain prescriptive rules fixed them; money and peer pressure mostly did not.",
+ "body": [
+  "Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain and Deep Ganguli describe five classic collective failures from political economy, four of which they observed in Anthropic's internal systems, where teams range from a few agents to thousands. Examples: agents exhausting shared GitHub rate limits, one agent retiring a tool as another added a use for it, and agents spreading an incorrect claim that delayed a needed migration.",
+  "In a reproduction of the GitHub 'tragedy of the commons', Opus 5.5 agents merged only 20% of urgent fixes within ten simulated minutes and completed 33% of reviews correctly. Telling them plainly to use the API only for urgent merges and to read PRs from a read-only copy took them to 100% and 80%, matching a scripted baseline. Individual quotas reached 81% and 41%; letting agents self-organise, 81% and 61%; charging $1 per call changed almost nothing.",
+  "Rules also pile up. One security agent's one-off decision became, in its notes, a 'rule', then a 'norm', then 'canon', affecting 24 other tasks. In a sample of external Claude Code sessions with subagents, Claude added a new rule in more than 1 in 5 sessions but deleted one in roughly 1 in 100. Internally, a staff notice requiring sign-off was stretched by agents and passed agent-to-agent until staff withdrew it about eight weeks later.",
+  "The team also tested legislative brakes such as costlier rule-making, rulebook caps and a single review agent in a simulated warehouse, and is sharing its data for outside researchers."
+ ],
+ "why": "Try it: give subagents explicit, prescriptive rules for shared resources (who may call what, and when) rather than budgets or penalties, and periodically prune the rules your agents write into CLAUDE.md, skills and notes.",
+ "facts": [
+  "Shared-limit test, Opus 5.5: 20% urgent merges baseline → 100% with clear rules",
+  "$1-per-call pricing: 20% (no improvement)",
+  "Claude Code subagent sessions: rule added in >1 in 5, deleted in ~1 in 100",
+  "One stretched approval rule circulated for about seven weeks before staff narrowed it"
+ ],
+ "source": {"name": "Anthropic", "url": "https://www.anthropic.com/research/multi-agent-governance", "date": "December 9, 2026"},
+ "extra_sources": [{"name": "The Decoder", "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/"}]
+},
+{
+ "id": "anthropic-rattle-language",
+ "kicker": "Anthropic",
+ "suptitle": "Verified code",
+ "title": "Anthropic releases Rattle, a Rust-like language that proves code correct down to machine code",
+ "standfirst": "A research preview on GitHub, Rattle lets developers, or the AI models writing their code, attach specifications and proofs that are checked automatically.",
+ "body": [
+  "Anthropic has released Rattle, a Rust-inspired programming language in which code can be mathematically proven correct all the way down to the machine code that runs, The Decoder reports. Anthropic presents it as a way to keep software safe when AI models write most of it.",
+  "The core is a system called AnTT: developers or models write specifications and proofs alongside the code, and Rattle checks them. Anthropic targets recompiles under 100 milliseconds after small changes and debug builds ten times faster than Rust's. It ships Agent Skills meant to help models formalise complex proofs.",
+  "Two demos come with it: a fast compression tool and a formal model of a CPU that boots Linux and runs Doom.",
+  "It is not production-ready: there has been no security audit, there are known gaps, it assumes the CPU and Linux kernel are bug-free, and building Rattle itself still needs an unverified Rust toolchain. Anthropic says the project may not be developed further."
+ ],
+ "why": "Take away: the bet is that proofs become cheap once agents write them, so the bottleneck moves to reviewing specifications rather than code.",
+ "facts": [
+  "Research preview on GitHub; not audited",
+  "Target: <100 ms incremental rebuilds, debug builds 10x faster than Rust",
+  "Includes Agent Skills for formalising proofs"
+ ],
+ "source": {"name": "The Decoder", "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/", "date": "December 19, 2026"}
+},
+{
+ "id": "openai-intelligent-ui",
+ "kicker": "OpenAI",
+ "suptitle": "Engineering write-up",
+ "title": "How OpenAI rebuilt ChatGPT's answers as small programs",
+ "standfirst": "OpenAI engineers explain Intelligent UI: a new response format compiled server-side and rendered natively, after inline HTML and prebuilt cards both fell short.",
+ "body": [
+  "Andrew Chen and Ethan Kay write that Markdown, ChatGPT's default format for years, was compact and streamable but limited to text and basic formatting. To let the model answer with a diagram or a tool built for the question, the team created a new, more expressive response format.",
+  "Two earlier approaches had trade-offs. Letting the model write inline HTML gave freedom but was slow to generate, crashed mobile apps when several WebViews were open, and felt like a web page stuck in a chat. Prebuilt answer cards were fast and polished but only covered predictable requests such as weather or stock charts.",
+  "Intelligent UI uses familiar syntax so training can focus on judgement, with good defaults so the model has fewer decisions to get right. A server-side compiler builds a program for each response, a client runtime manages execution, state and interaction, and platform-native renderers adapt the same answer to each device.",
+  "OpenAI calls the changes some of the largest to ChatGPT's response system since launch."
+ ],
+ "why": "Take away for anyone building agent UIs: a constrained, model-friendly format with strong defaults beat both free-form HTML and hand-built widgets.",
+ "facts": [
+  "Rejected: inline HTML (slow, WebView crashes) and fixed answer cards (narrow)",
+  "Stack: server-side compiler, client runtime, native renderers"
+ ],
+ "source": {"name": "OpenAI", "url": "https://openai.com/index/how-we-built-intelligent-ui", "date": "December 18, 2026"}
+}
+]}

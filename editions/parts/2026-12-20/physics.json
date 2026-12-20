@@ -1,0 +1,26 @@
+{"stories": [
+{
+ "id": "three-body-pspace-hard",
+ "featured": true,
+ "brief": "AI-found proof: predicting three bodies under gravity is PSPACE-hard",
+ "kicker": "Celestial mechanics",
+ "suptitle": "AI-found proof, Lean-verified",
+ "title": "Newton's three-body problem is provably hard to predict, thanks to an AI-found proof",
+ "standfirst": "Ilan Doron-Arad and Elchanan Mossel show that approximating three-body motion is PSPACE-hard. The main proof was found with AI and checked in Lean.",
+ "body": [
+  "Given the masses, positions and velocities of three bodies under Newtonian gravity, can an efficient algorithm predict where they will be? The two-body case is solved by Kepler's laws, and the three-body case has long been known to be non-integrable, but whether some efficient approximation algorithm exists in general had remained open.",
+  "In a paper posted to arXiv on December 14, Doron-Arad and Mossel give a negative answer: the problem is as hard as anything solvable with polynomial memory, the class PSPACE. No efficient algorithm can, in general, approximate the distances between the bodies even to within an exponentially large factor in the input length.",
+  "The result holds with rational inputs, for planar trajectories guaranteed never to collide, and even when the prediction time is fixed. The key idea of the reduction is to implement logic gates through the gravitational deflections of two bodies orbiting a heavier third one.",
+  "The abstract states that 'the proof of the main theorem was found using AI' and that the result was formally verified in Lean. Scott Aaronson highlighted the paper on December 19 as an example of what can now be proved 'with AI help'."
+ ],
+ "why": "It turns centuries of intuition about chaotic orbits into a hard computational limit, and it is one more physics-flavoured theorem where an AI found the proof and a proof assistant, not a referee, vouches for it.",
+ "facts": [
+  "arXiv 2612.22767, posted December 14, 2026",
+  "Result: three-body prediction is PSPACE-hard, even for collision-free planar orbits",
+  "Gates built from gravitational deflections around a heavier body",
+  "Main proof found with AI; formally verified in Lean"
+ ],
+ "source": {"name": "arXiv", "url": "https://arxiv.org/abs/2612.22767", "date": "December 14, 2026"},
+ "extra_sources": [{"name": "Shtetl-Optimized", "url": "https://scottaaronson.blog/?p=10506"}]
+}
+]}

@@ -1,0 +1,81 @@
+{"stories": [
+{
+ "id": "nvidia-neocloud-kyc",
+ "brief": "Nvidia makes neoclouds vet their customers' customers to stop Chinese remote access",
+ "kicker": "Nvidia",
+ "suptitle": "Export controls",
+ "title": "Nvidia makes AI clouds track who really rents its GPUs",
+ "standfirst": "New compliance rules require neoclouds to vet downstream renters, keep records and report possible export-control breaches to Nvidia, which could delay some shipments.",
+ "body": [
+  "Nvidia has introduced extra compliance requirements for AI cloud providers to stop Chinese entities from remotely accessing its advanced accelerators, Tom's Hardware reports, citing CNBC.",
+  "Neoclouds must now do due diligence not only on their direct customers but also on entities that buy compute through those customers, retain the documentation and disclose it to Nvidia on request. They must also tell Nvidia about discovered and potential breaches of the US rules, introduced on November 19, that bar remote access to high-end American AI chips for certain China-based entities.",
+  "At a Senate Banking hearing on December 3, Jensen Huang had argued that chip suppliers can hardly identify end users across complex distribution networks. The new procedures in effect delegate that verification to cloud operators, who see more of the downstream market.",
+  "The requirements could delay deliveries to some customers. They follow a Bloomberg report that Nvidia plans to keep ownership of overseas Vera Rubin servers and rent them out instead."
+ ],
+ "why": "Nvidia is turning its customers into export-control enforcers, shifting liability down the chain as Washington's scrutiny of diversion intensifies.",
+ "facts": [
+  "Due diligence extends to customers' customers",
+  "Neoclouds must report potential breaches to Nvidia",
+  "Remote-access restrictions took effect November 19"
+ ],
+ "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays", "date": "December 19, 2026"}
+},
+{
+ "id": "alibaba-b300-l20d",
+ "brief": "Public Alibaba code suggests B300s, labelled 'L20D', are running in China",
+ "kicker": "Alibaba",
+ "suptitle": "Open-source forensics",
+ "title": "Alibaba's own code suggests it runs Nvidia B300s under the name 'L20D'",
+ "standfirst": "A LessWrong analysis of public Alibaba repositories finds GPUs labelled 'L20D' that report 287.4 GB of memory and Blackwell Ultra compute capability, and an explicit note that the name is 'desensitized'.",
+ "body": [
+  "An L20 is nominally a modest, export-compliant Nvidia GPU. But a September 28 PyTorch profile trace in Alibaba's open-source RTP-LLM inference project shows an 'L20D' with 287.4 GB of memory (a B300 has 288 GB) and compute capability 10.3, which Nvidia assigns to the B300 series.",
+  "A handoff page in the same repository says the experimental machines each have 8×B300 and that 'the machine name L20D does not represent an L20 GPU'. Comments in Alibaba's open-source kernel-tuning agent say B300s are 'desensitized' as L20Ds. The author lists more code names in the same repositories, mapping L20C, L20B, L20A and others to B200, GB300, GB200, H200 and H100 parts.",
+  "Using GPU UUIDs, PCI bus IDs and device IDs from snapshots of internal kernel wikis dated as late as October 30, the post then tries to work out where the chips physically sit.",
+  "The post's conclusions on location are the author's own inference from public files; neither Alibaba nor Nvidia has responded."
+ ],
+ "why": "Code names in public repositories may say more about chip diversion than official filings, and give investigators a cheap way to audit export controls.",
+ "facts": [
+  "'L20D': 287.4 GB memory, compute capability 10.3 = B300",
+  "Alibaba note: 'each with 8×B300'",
+  "Source files: RTP-LLM repository and kernel-agent wiki snapshots"
+ ],
+ "source": {"name": "LessWrong", "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china", "date": "December 2026"}
+},
+{
+ "id": "tesla-terafab-8bn",
+ "kicker": "Tesla",
+ "suptitle": "Chip fabs",
+ "title": "Tesla's R&D chip fab now costs $8 billion, up from $3 billion",
+ "standfirst": "The Texas facility meant to seed Musk's Terafab ambitions will cover 2 million square feet, bigger than North America's largest chip research complex.",
+ "body": [
+  "Tesla's research and development semiconductor fab at Gigafactory Texas near Austin is now projected to cost $8 billion, according to Texas Governor Greg Abbott's office, up from the roughly $3 billion Elon Musk cited in April, Tom's Hardware reports. Texas will contribute a $40 million grant.",
+  "The facility will cover 2 million square feet and create 500 jobs. The state describes it as an R&D learning facility for chip design, prototyping, process development and validation.",
+  "That is larger than the 1.65-million-square-foot Albany NanoTech Complex, North America's largest semiconductor R&D site, and close to Rapidus' IIM-1 production fab in Japan.",
+  "Neither Tesla nor the state has said whether scope or capacity changed alongside the 167% cost increase."
+ ],
+ "why": "AI hardware ambitions are pushing even car companies into chipmaking, and the bills are rising fast.",
+ "facts": [
+  "$3bn (April) → $8bn: +167% in under eight months",
+  "2 million sq ft; 500 jobs; $40m Texas grant"
+ ],
+ "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex", "date": "December 19, 2026"}
+},
+{
+ "id": "self-storage-data-centers",
+ "kicker": "Data centres",
+ "suptitle": "Small sites, same fights",
+ "title": "Self-storage giant plans 347 tiny AI data centres with Microsoft",
+ "standfirst": "Prime Group Holdings wants to turn storage sites into small inference centres; residents are turning up to protest anyway.",
+ "body": [
+  "Prime Group Holdings, the largest US self-storage operator, has partnered with Microsoft to convert 347 sites into small, low-latency data centres, Tom's Hardware reports, citing Semafor. Verizon is said to be retrofitting offices and Nvidia to be weighing 130 old telecom buildings.",
+  "The planned Marietta, Georgia, site would support 18 megawatts of inference, tiny next to SpaceX's planned 6-gigawatt Colossus 3 in Arizona.",
+  "Residents still protested at zoning votes in Marietta, Holly Springs, Surfside Beach and Swansea. Georgia state Rep. Gabriel Sanchez said such sites don't 'seem to be doing a lot of work to actually benefit our society'; Prime's CEO Robert Moser says his projects are 'solely for that local community'."
+ ],
+ "why": "Inference is moving closer to users, and the data-centre backlash is following it into neighbourhoods.",
+ "facts": [
+  "347 self-storage sites; Marietta site: 18 MW",
+  "Protests in Georgia, South Carolina and Massachusetts"
+ ],
+ "source": {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community", "date": "December 19, 2026"}
+}
+]}
