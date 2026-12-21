@@ -1,0 +1,65 @@
+{"stories": [
+{
+ "id": "cfd-fortran-cpp-port",
+ "featured": true,
+ "brief": "110,000 lines of Fortran ported to C++ by a self-hosted agent, bit-for-bit",
+ "kicker": "Case study",
+ "suptitle": "Code migration",
+ "title": "A self-hosted agent ported 110,000 lines of Fortran to C++, and the outputs match bit for bit",
+ "standfirst": "Japanese researchers moved a production fluid-dynamics code to C++ with a DeepSeek-family model running on their own hardware, writing no code themselves, and used bitwise-identical output as the only acceptance test.",
+ "body": [
+  "Kengo Suzuki, Takeshi Iwashita, Kenya Kitada and Ryoichi Kurose report porting a real-world CFD code of about 110,000 lines of Fortran with a self-hosted DeepSeek-family model driven by the open-source OpenCode agent.",
+  "They deliberately took a 'vibe coding'-like approach: humans gave instructions only, without writing, editing or reviewing any code, including the test scripts. The acceptance criterion was that the C++ and Fortran versions produce bitwise-identical numerical output.",
+  "The port took 18 active days and about 7.2 billion tokens, 7.0 billion of them cached. Independent validation afterwards confirmed bitwise-identical outputs under the tested conditions.",
+  "The authors are candid about the friction: keeping the self-hosted model and agent running stably was hard, and bitwise validation is only as good as the test conditions and outputs it covers."
+ ],
+ "why": "Try it: for a language migration, make an exact, machine-checkable oracle (identical outputs on fixed inputs) the agent's target, and invest in prompt caching; then widen the test conditions, since that is where silent divergence hides.",
+ "facts": [
+  "Code: ~110,000 lines Fortran → C++",
+  "Stack: self-hosted DeepSeek-family model + OpenCode",
+  "Cost: 18 active days, ~7.2bn tokens (7.0bn cached)",
+  "Humans wrote, edited and reviewed no code"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30539", "date": "December 2026" }
+},
+{
+ "id": "agent-skills-leave-codebase",
+ "kicker": "Agent skills",
+ "suptitle": "GitHub study",
+ "title": "Four in ten agent skills on GitHub are for medicine, law and other non-coding work",
+ "standfirst": "A study of 253,002 skill files finds the format built for software tasks now carries professional procedures that nobody reviews, with medical skills revised least of all.",
+ "body": [
+  "Skills, natural-language instruction files that tell an agent what to do and when, were designed for software engineering and get none of the review that code does. Matteo Vaccargiu, Giuseppe Destefanis and Daniel Graziotin selected 253,002 skills from the GitSkills dataset and classified them by OECD research field using zero-shot LLM prompting, checked against manual annotation.",
+  "40.8% of the keyword-selected skills target professional domains outside software engineering, led by the social sciences, then the humanities, medicine and the natural sciences.",
+  "These skills look like coding skills structurally, but in most fields they are copied to more repositories and revised less often. Medical skills are the least revised of any field.",
+  "The paper was accepted at ICSE 2027's Software Engineering in Society track."
+ ],
+ "why": "Take away: treat third-party skills like dependencies. Pin versions, read them before installing, and be especially wary of copied domain skills (medical, legal) that nobody has revised.",
+ "facts": [
+  "Sample: 253,002 skills from GitSkills",
+  "Non-SE share: 40.8%",
+  "Medical skills: least revised of any field"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30917", "date": "December 2026" }
+},
+{
+ "id": "llm-action-gate-explanations",
+ "kicker": "Agent guardrails",
+ "suptitle": "Pre-registered test",
+ "title": "Should your approval gate read the agent's excuse? Mostly it does no harm",
+ "standfirst": "A pre-registered test of LLM 'gates' that approve or block agent actions found that showing the agent's explanation did not make a strong gate miss more wrong actions, though a cheaper gate wavered.",
+ "body": [
+  "Teams increasingly put a second LLM in front of an agent to approve or block costly actions such as refunds or access grants. The worry is that a plausible explanation for a wrong action could drag the gate into the same mistake.",
+  "Mariyam Mohamed Ayoob ran 600 synthetic operations decisions (445 correct, 155 wrong) under three conditions: action only, action plus the agent's unedited explanation, and explanation plus a distrust warning.",
+  "For the main configuration, the explanation caused no increase in misses (0 of 155 either way) and no supported change in false blocks (3 vs 4 of 445). A cheaper exploratory gate's misses rose from 4 to 14 of 155, all unnecessary clarifying questions, with a confidence interval crossing zero; the rise was concentrated in cases with an ambiguous record field. Both gates blocked all 28 wrong approvals in every condition, and the distrust warning did not reliably help."
+ ],
+ "why": "Take away: a capable gate can see the agent's rationale safely, but test cheaper gates separately and clean up ambiguous fields in the records they judge.",
+ "facts": [
+  "600 decisions: 445 correct, 155 wrong",
+  "Main gate misses: 0/155 with or without explanation",
+  "Cheaper gate misses: 4 → 14 of 155",
+  "Accepted at AAAI-27 Trust4RSI-Agent workshop"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.29776", "date": "December 2026" }
+}
+]}

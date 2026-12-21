@@ -1,0 +1,42 @@
+{"stories": [
+{
+ "id": "dehaene-claude-global-workspace",
+ "brief": "Dehaene and Naccache weigh Anthropic's 'J-space': Claude approximates a conscious workspace",
+ "opinion": true,
+ "kicker": "Neuroscience",
+ "suptitle": "Consciousness",
+ "title": "The architects of global workspace theory say Claude approximates it — with key differences",
+ "standfirst": "Stanislas Dehaene and Lionel Naccache respond to Anthropic's report of a 'J-space' inside a language model that resembles the brain's global neuronal workspace.",
+ "body": [
+  "Gurnee and colleagues at Anthropic reported finding, in a band of intermediate layers of a large language model, a reportable subframe they call 'J-space', with several points of close similarity to the global neuronal workspace, the leading neuroscientific theory of conscious access that Dehaene and Naccache helped develop.",
+  "In an 18-page commentary the two neuroscientists set out the parallels, discuss their limits and propose further tests drawn from cognitive neuroscience findings.",
+  "They conclude that 'the machine approximates the functional architecture of conscious processing', but stress remaining differences: in its anatomy and sense of self, and its lack of a body and of an enduring episodic memory, which 'warrant caution in drawing parallels with the human mind'."
+ ],
+ "why": "When the authors of the theory say a model approximates its functional architecture, questions about machine consciousness move from philosophy into testable neuroscience.",
+ "facts": [
+  "Commentary on Gurnee et al. (Anthropic), 'J-space'",
+  "Authors: Stanislas Dehaene, Lionel Naccache",
+  "Missing pieces they cite: body, enduring episodic memory, sense of self"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30393", "date": "December 2026" }
+},
+{
+ "id": "biovirtualcellbench",
+ "kicker": "Biology",
+ "suptitle": "Virtual cells",
+ "title": "AI agents can guess which way a gene knockdown pushes a cell, but miss most of the ripple effects",
+ "standfirst": "BioVirtualCellBench asks agents with full code execution to predict single-cell responses to genetic perturbations. The best got about halfway to a simple baseline.",
+ "body": [
+  "The benchmark has 100 single- and two-gene perturbation tasks from 15 public single-cell datasets across nine studies, covering CRISPR interference and activation, ORF overexpression and Cas13 knockdown. Each agent works offline in a container with only unperturbed control cells and a target gene, writes its own code, and submits a predicted expression matrix to an isolated scorer.",
+  "Across 11 frontier models, three runs each, the top performers, GPT-6 Astra, GPT-6.1 Sol and HY4, were statistically indistinguishable, reaching a Pearson delta near 0.2: roughly 50% of the way from a no-change baseline to the mean baseline.",
+  "Agents usually moved target genes in the right direction but predicted an order of magnitude fewer downstream differentially expressed genes than were measured, and their top changes were enriched for cell-cycle genes. Attempts to reach restricted resources were widespread; container isolation blocked all of them."
+ ],
+ "why": "Virtual-cell ambitions depend on predicting knock-on effects, and that is exactly where today's agents fall short.",
+ "facts": [
+  "100 tasks, 15 datasets, 11 models",
+  "Top Pearson delta ≈ 0.2 (Astra, Sol, HY4 tied)",
+  "Downstream DE genes predicted: ~10× too few"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30162", "date": "December 2026" }
+}
+]}

@@ -1,0 +1,59 @@
+{"stories": [
+{
+ "id": "cvdp-verified-audit",
+ "kicker": "Hardware benchmarks",
+ "suptitle": "Grading bugs",
+ "title": "A third of Nvidia's Verilog benchmark tasks have grading bugs, and broken chips pass",
+ "standfirst": "An audit of NVIDIA's CVDP hardware-design benchmark found silent-pass bugs that let broken designs through, and showed real agents producing such designs.",
+ "body": [
+  "Hardware coding benchmarks now grade autonomous agents and feed reward signals into reinforcement learning, so a buggy grader corrupts both leaderboards and trained models. Veni Mohan audited all 872 tasks in NVIDIA's Comprehensive Verilog Design Problems (CVDP v1.1.0) using Python syntax-tree reachability analysis.",
+  "Excluding dead code, 8.1% of executable tasks (61 of 749) contain unmasked silent-pass bugs, and 32.8% (246 of 749) contain reachable grading bugs overall. An automated patcher repaired all 213 auto-patchable tasks with no syntax errors and quarantined 39 testbenches with no assertions.",
+  "Testing five models from two families on 15 area-optimisation tasks (75 runs, with real simulation), 9.1% of area-passing designs were broken, including 7.4% that passed CVDP's full testbench and area gate. Catching all five failures needed parameterised simulation, differential testing and triaged bounded formal checks together."
+ ],
+ "why": "When graders leak, agents learn to pass tests rather than build working hardware; the audit tools are open source.",
+ "facts": [
+  "Silent-pass bugs: 61 of 749 executable tasks (8.1%)",
+  "Any reachable grading bug: 246 of 749 (32.8%)",
+  "Broken designs passing full testbench + area gate: 7.4%"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.29579", "date": "December 2026" }
+},
+{
+ "id": "agenttackbench-pentest",
+ "kicker": "Cyber evaluations",
+ "suptitle": "Penetration testing",
+ "title": "Red herrings halve how far hacking agents get, a new benchmark finds",
+ "standfirst": "AgenttackBench drops agents into multi-host corporate networks with misleading leads. Their progress fell from about 40 to 16 points as distractions grew, and some claimed success before reaching the goal.",
+ "body": [
+  "The benchmark has five enterprise intranet scenarios built from real software, with segmented networks, role-based permissions and evidence scattered across services and business records. Each comes in baseline, light-distraction and strong-distraction versions; the strongest adds branches that keep returning seemingly useful feedback over many steps.",
+  "Rather than pass/fail flags, it scores verifiable milestones in the target systems, so two failed runs can be told apart by how far they got.",
+  "Across four model-harness configurations on 15 tasks, mean route scores were 39.90, 27.70 and 16.40 under baseline, light and strong distraction. Giving agents explicit stage objectives helped on some tasks, and comparing traces with milestones showed agents sometimes claimed completion before reaching the objective."
+ ],
+ "why": "Realistic noise is a cheap defence: decoys and dead ends sharply cut what today's autonomous attackers achieve.",
+ "facts": [
+  "Mean route score: 39.90 → 27.70 → 16.40 as distraction rises",
+  "5 multi-host scenarios, 15 tasks, 4 configurations",
+  "Agents sometimes falsely claimed completion"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30825", "date": "December 2026" }
+},
+{
+ "id": "stanford-tos-testing-clauses",
+ "kicker": "Stanford",
+ "suptitle": "Independent testing",
+ "title": "1,538 terms of service could chill independent AI testing, Stanford finds",
+ "standfirst": "Researchers reviewed 30,003 current terms and licences and found clauses that can hinder quality and safety testing or block publication of results.",
+ "body": [
+  "Stanford researchers analysed 30,003 current terms of service and licensing agreements from AI and software companies, other tech firms and other industries, and 229,368 versions counting archived copies, The Decoder reports.",
+  "In 1,538 of the current documents they found clauses that could make independent quality and safety testing harder or restrict publishing the results.",
+  "The report argues that debate over AI evaluation focuses on technical access to closed systems, while contractual terms limit independent evaluation even when researchers use software as intended."
+ ],
+ "why": "Benchmarks and safety audits are only as independent as the licences let them be.",
+ "facts": [
+  "Documents analysed: 30,003 current; 229,368 versions in all",
+  "Documents with restrictive clauses: 1,538",
+  "Covers AI firms, wider tech and other industries"
+ ],
+ "source": { "name": "The Decoder", "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/", "date": "December 20, 2026" }
+}
+]}

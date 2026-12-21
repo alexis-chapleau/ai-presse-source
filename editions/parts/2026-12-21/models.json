@@ -1,0 +1,61 @@
+{"stories": [
+{
+ "id": "intellect-4-prime",
+ "brief": "Prime Intellect's open INTELLECT-4: 284B MoE trained as a recursive language model",
+ "kicker": "Prime Intellect",
+ "suptitle": "Open weights",
+ "title": "INTELLECT-4: an open 284B agent model, released with the whole stack that trained it",
+ "standfirst": "Prime Intellect post-trained DeepSeek's V4-Flash base into a long-horizon agent with a 1M-token context and published the weights alongside its RL code and harness.",
+ "body": [
+  "INTELLECT-4 is a 284-billion-parameter mixture-of-experts model with 13 billion active parameters and a 1-million-token context window, trained natively as a 'recursive language model' for long-running agentic work. Prime Intellect took the DeepSeek-V4-Flash base and did all post-training itself: data generation, supervised fine-tuning, asynchronous reinforcement learning and evaluation.",
+  "It is co-designed for Prime Agent, the company's harness: the model writes Python in a persistent kernel, calls tools from code, hands subtasks to sub-agents and compacts its own context to keep working past the end of the window.",
+  "Reinforcement learning ran for 1,130 steps over 9.5 days on 456 B200 GPUs, with more than 5 million rollouts; a single rollout can run for up to 48 hours, each in its own microVM sandbox, with more than 60,000 running at peak.",
+  "Prime Intellect says it matches or beats larger open models such as GLM-5.3 Flash and Inkling 2 Small on long-horizon software and knowledge-work benchmarks, though it reports the higher of published or its own scores for rivals and evaluates its model in its own harness. Weights are on Hugging Face with prime-rl, verifiers and Prime Agent."
+ ],
+ "why": "A full, reproducible open recipe for agentic RL at this scale lowers the bar for anyone wanting to train their own long-horizon agent.",
+ "facts": [
+  "284B total / 13B active parameters; 1M-token context",
+  "Base: DeepSeek-V4-Flash; released December 18",
+  "RL: 1,130 steps, 9.5 days, 456 B200 GPUs, 5M+ rollouts"
+ ],
+ "source": { "name": "Prime Intellect", "url": "https://www.primeintellect.ai/blog/intellect-4", "date": "December 18, 2026" }
+},
+{
+ "id": "amd-deepseek-ryzen-local",
+ "kicker": "AMD",
+ "suptitle": "Local inference",
+ "title": "DeepSeek's 763B V4.1 Flash runs on one AMD Ryzen PC, with its lookup table on the SSD",
+ "standfirst": "AMD showed DeepSeek's newest open model running at up to 32 tokens per second on a single 192GB Ryzen AI Max PRO chip, by parking a 135GB table on an NVMe drive.",
+ "body": [
+  "AMD announced support for DeepSeek's 763-billion-parameter V4.1 Flash on Ryzen AI Max PRO 400 PCs configured with the maximum 192GB of unified memory.",
+  "The model has three parts: a 552-billion-parameter mixture-of-experts core using about 8 billion parameters per token while reading and 16 billion while writing; a 196-billion-parameter 'Engram' lookup table that needs only a few rows per token, so it can live on an SSD; and a 14-billion-parameter drafter that proposes tokens for the main model to check.",
+  "AMD used a 2-bit version made with Unsloth, cutting the download from 508.4GB to 300.5GB: 165.3GB of weights in memory, 135.2GB of table on the SSD. In AMD's own test on a Ryzen AI Max+ PRO 495 it reached up to 32 tokens per second with the drafter. Heavy quantisation can reduce output quality."
+ ],
+ "why": "Frontier-adjacent open models are now runnable on a single desktop, which matters both for privacy-minded users and for the debate over open-weight cyber capabilities.",
+ "facts": [
+  "Model: DeepSeek V4.1 Flash, 763B parameters",
+  "Hardware: one Ryzen AI Max PRO with 192GB unified memory",
+  "Speed: up to 32 tokens/s with drafter (AMD test, 2-bit)"
+ ],
+ "source": { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter", "date": "December 2026" }
+},
+{
+ "id": "meta-muse-interests-ads",
+ "kicker": "Meta",
+ "suptitle": "Product",
+ "title": "Meta will turn Muse chats into Instagram and Facebook ads",
+ "standfirst": "A new Muse feature called Interests summarises what you talk about and shop for and shares it with your other Meta profiles. It is on by default for many new users.",
+ "body": [
+  "Interests has Muse, Meta's AI agent, build a summary of your interests and shopping preferences from your conversations and share it with other profiles on the same Meta account, to personalise content and, from no earlier than March 31, ads.",
+  "Meta says it will not share whole chat histories or 'highly personal information'. It is rolling the feature out in most regions over the next few days.",
+  "Meta calls it optional but switches it on by default for new Muse users who have other profiles on their account. To opt out, open Interests in settings and disconnect profiles or turn the feature off; you can also review the summary, set sharing rules and edit or delete entries."
+ ],
+ "why": "Chatbot conversations are becoming ad-targeting data; check the Interests setting if you use Muse.",
+ "facts": [
+  "Feature: Interests, rolling out now in most regions",
+  "Personalised ads: no earlier than March 31",
+  "Default on for new Muse users with linked profiles"
+ ],
+ "source": { "name": "The Decoder", "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/", "date": "December 20, 2026" }
+}
+]}

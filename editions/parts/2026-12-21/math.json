@@ -1,0 +1,91 @@
+{"stories": [
+{
+ "id": "steiner-ratio-chatgpt",
+ "featured": true,
+ "brief": "Second AI proof of the 1968 Steiner ratio conjecture, this time by GPT-6.3 Astra",
+ "kicker": "Combinatorics",
+ "suptitle": "Gilbert–Pollak conjecture",
+ "title": "A second AI proof of the Steiner ratio conjecture lands, with a short random-rounding argument",
+ "standfirst": "Ji Zeng reports a proof of Gilbert and Pollak's 1968 conjecture found by ChatGPT-6.3 Astra, days after a Codex-found proof of the same problem appeared.",
+ "body": [
+  "The conjecture compares two ways of connecting points in the plane: a minimum spanning tree, which uses only straight segments between the points, and a Steiner minimum tree, which may add extra junctions. Gilbert and Pollak conjectured in 1968 that the Steiner tree is never shorter than √3/2 of the spanning tree, the ratio achieved by an equilateral triangle.",
+  "The history is chequered. Chung and Graham proved a bound of 0.824; Du and Hwang announced a proof in 1990, but Ivanov and Tuzhilin later pointed out gaps; a recent paper pushed the lower bound to 0.8559. Zeng's paper states the full conjecture and says plainly: 'The proof was found by ChatGPT-6.3 Astra.'",
+  "The strategy lifts a full Steiner tree to the skeleton of a locally convex piecewise-linear surface, takes a locally convex hull, and then randomly rounds each face's gradient to a vertex of a unit equilateral triangle on a fixed triangular lattice. Edges whose two sides round to different lattice points form a connected spanning graph whose expected length is at most 2/√3 times the Steiner tree, which gives the bound.",
+  "This is the second AI-found proof in a week: on December 15 an arXiv paper by Bardamov reported a Codex-found proof with a Lean formalisation. Zeng's paper does not mention formal verification, and the two arguments have not been publicly compared."
+ ],
+ "why": "Two independent AI proofs of a 58-year-old problem with a disputed human history make a strong case that this one is settled, and the new argument is short enough for humans to check by hand.",
+ "facts": [
+  "Conjecture: Ls(P) ≥ (√3/2)·Lm(P), Gilbert and Pollak, 1968",
+  "Previous best lower bound: 0.8559",
+  "Key step: random rounding of surface gradients to a triangular lattice",
+  "Earlier AI proof (Codex, with Lean): arXiv 2612.20640"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.29841", "date": "December 2026" },
+ "extra_sources": [ { "name": "arXiv (Codex proof)", "url": "https://arxiv.org/abs/2612.20640" } ]
+},
+{
+ "id": "bsd-reactions-clay",
+ "kicker": "OpenAI",
+ "suptitle": "Birch and Swinnerton-Dyer",
+ "title": "OpenAI's BSD claim meets a 900-page manuscript and a cautious Clay Institute",
+ "standfirst": "A day after OpenAI's 'millennial update', coverage stresses that its Birch and Swinnerton-Dyer proof is unverified, that the Clay Institute's rules require two years of scrutiny, and that labs are now announcing landmark results almost in passing.",
+ "body": [
+  "OpenAI scientist Dan Roberts announced the result in a casually worded X post describing a 'millennial update' to the company's online repository of mathematics. The Verge reports that the drop includes a 900-page manuscript crediting an unnamed internal model, plus a Lean proof that lets the result be checked without following its reasoning.",
+  "The Decoder reports that both the Lean formalisation and the natural-language proof address the weak form of the conjecture, the version the Millennium Prize covers. The Clay Mathematics Institute has not accepted the claim; its rules require publication and at least two years of scrutiny and 'general acceptance in the global mathematics community'.",
+  "In early December the institute issued a general statement on AI-assisted proofs, stressing how hard it is to get from formal verification to 'rigorous human understanding'. Its president, Martin Bridson, has said the rules 'were drawn up in a pre-AI era' and that it is unclear whether AI-assisted solvers would be eligible.",
+  "If it holds, BSD would be the third Millennium problem claimed with unreleased frontier models in a few months, after OpenAI's Navier–Stokes blow-up in September and Levent Alpöge's Claude-assisted Riemann hypothesis in November. The Verge notes the muted roll-out, with no press release or write-up, as an emerging norm. Scott Aaronson, commenting on his blog, wrote: 'Just three millennium problems left then', and repeated his guess that P vs NP will be last."
+ ],
+ "why": "The proof now has to survive human reading at a scale nobody has attempted, and the prize rules have no answer yet for proofs found by machines.",
+ "facts": [
+  "Manuscript: ~900 pages, credits an unnamed internal OpenAI model",
+  "Covers the weak (rank) form, the Millennium Prize version",
+  "Clay rule: published plus two years of scrutiny before a prize",
+  "Earlier claims: Navier–Stokes (OpenAI, Sept), Riemann hypothesis (Alpöge/Claude, Nov)"
+ ],
+ "source": { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem", "date": "December 20, 2026" },
+ "extra_sources": [
+  { "name": "The Decoder", "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/" },
+  { "name": "Shtetl-Optimized", "url": "https://scottaaronson.blog/?p=10506" }
+ ]
+},
+{
+ "id": "cycle-clique-ramsey-short-proof",
+ "kicker": "Ramsey theory",
+ "suptitle": "Humans tidy up",
+ "title": "Mathematicians shorten OpenAI's cycle–clique Ramsey proof and drop its 3,099-case computer check",
+ "standfirst": "Yaojun Chen, Yanbo Zhang and Yunqing Zhang give a short human proof of the Erdős–Faudree–Rousseau–Schelp conjecture that OpenAI recently settled in a 41-page manuscript.",
+ "body": [
+  "The conjecture, due to Erdős, Faudree, Rousseau and Schelp, gives the Ramsey number of a cycle against a complete graph: R(C_m, K_n) = (m−1)(n−1)+1 for m ≥ n ≥ 3, except when m = n = 3.",
+  "The authors write that OpenAI recently proved it in a 41-page manuscript that relied on a computer check of 3,099 cases. Their paper gives a shorter proof that avoids the computer check entirely.",
+  "It is part of a pattern this month: AI systems produce a correct but long or machine-heavy argument, and human specialists then compress it into something readable."
+ ],
+ "why": "Short human proofs are how AI results get absorbed into the field, and they give an independent confirmation that the original claim was right.",
+ "facts": [
+  "Statement: R(C_m, K_n) = (m−1)(n−1)+1 for m ≥ n ≥ 3, except m = n = 3",
+  "OpenAI's version: 41 pages plus a 3,099-case computer check",
+  "New proof: no computer check"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30807", "date": "December 2026" }
+},
+{
+ "id": "larios-infinite-beach",
+ "opinion": true,
+ "kicker": "Essay",
+ "suptitle": "Guest post on Terence Tao's blog",
+ "title": "After Navier–Stokes, 'the monsters are real', writes a fluid-dynamics mathematician",
+ "standfirst": "Adam Larios, in a guest essay on Terence Tao's blog, argues that AI's resolution of the Navier–Stokes blow-up problem opens a field rather than closing it.",
+ "body": [
+  "Larios frames mathematics as an endless beach of rocks to turn over, onto which 'robotic rock-turners' have arrived: first ignorable, then acing exams and finding new Lyapunov functions, and then turning a boulder that had sat unmoved for 92 years, the Navier–Stokes problem.",
+  "He notes that the result 'came down on arguably the most exciting side': there are solutions that blow up. 'The monsters are real!'",
+  "For him that creates work rather than ending it: mapping where blow-up occurs, explaining why physically derived equations allow non-physical solutions, and finding models that suppress singularities while keeping the physics, which he says has been the focus of much of his own research.",
+  "Tao notes that the post was originally written in another file format and converted using AI."
+ ],
+ "why": "A working specialist's view that an AI breakthrough multiplies the open questions in his field, rather than retiring it.",
+ "facts": [
+  "Author: Adam Larios (guest post, Dec 20)",
+  "Navier–Stokes blow-up: claimed by OpenAI in September",
+  "Problem age cited: 92 years since discovery"
+ ],
+ "source": { "name": "What's new (Terence Tao)", "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/", "date": "December 20, 2026" }
+}
+]}

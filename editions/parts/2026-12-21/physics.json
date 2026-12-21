@@ -1,0 +1,41 @@
+{"stories": [
+{
+ "id": "ai-developed-qkd-proof",
+ "brief": "AI agents draft a QKD security proof and key-rate engine; experts weigh trust",
+ "kicker": "Quantum cryptography",
+ "suptitle": "AI-written security proofs",
+ "title": "AI agents drafted a quantum key distribution security proof. Can anyone certify it?",
+ "standfirst": "A whitepaper from QKD theorists presents CERTIQS-KEY, an open-source key-rate engine and security proof drafted by AI agents, and asks what it would take to trust one.",
+ "body": [
+  "Certifying a QKD system needs a key rate backed by a complete security proof covering device imperfections and finite-size effects, with assumptions mapped to the real hardware. European cybersecurity agencies have judged that requirement unmet. Elias Huber, Marco Tomamichel, Ernest Tan, Ian George and colleagues propose a route and report one attempt to build it with AI agents.",
+  "Their design ties the proof tightly to the code that computes the key rate, records every assumption in a key-rate report, and treats protocol and device models as user inputs separate from the calculation. CERTIQS-KEY computes fixed-length, finite-size key rates for BB84, decoy-state BB84 and BBM92 using the OpenQKDSecurity framework's methods.",
+  "The authors are explicit that human review of the prototype has been limited and no formal verification has yet been done, and they devote the paper to what trusting AI-developed security proofs would require."
+ ],
+ "why": "Security proofs are exactly where a subtle AI error would be costly, so this is an early test of how physics can audit machine-written theory.",
+ "facts": [
+  "Engine: CERTIQS-KEY, open source (v0.2.0)",
+  "Protocols: BB84, decoy-state BB84, BBM92",
+  "Human review limited; no formal verification yet"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30233", "date": "December 2026" }
+},
+{
+ "id": "agentic-ultrafast-chemistry",
+ "kicker": "Chemical physics",
+ "suptitle": "Agents run the theory",
+ "title": "An AI agent predicts ultrafast molecular experiments, filling in missing theory as it goes",
+ "standfirst": "AUQChem, a 'skill tree' for an AI agent, chains quantum chemistry codes on supercomputers to predict what ultrafast X-ray and photoemission experiments will see.",
+ "body": [
+  "Predicting the outcome of an ultrafast molecular experiment requires combining electronic-structure calculations, molecular dynamics and a model of the measurement. Federico Vismarra, Leticia González, Hans Jakob Wörner, James Cryan and colleagues built Agentic Ultrafast Quantum Chemistry, a reusable set of skills that guides an AI agent through that chain.",
+  "Under researcher supervision, the agent connected specialised simulation programs, ran jobs on high-performance clusters, implemented missing theoretical components and checked its predicted observables against independent calculations and experimental measurements.",
+  "Across four challenges the workflows recovered features of molecular fragmentation and electronic coherence and produced predictions for photoemission, nonlinear X-ray spectroscopy and ultrafast charge transfer in solution. The code is public."
+ ],
+ "why": "Packaging expert workflows as agent skills could let experimental groups get theory predictions without a dedicated theorist.",
+ "facts": [
+  "Four challenges; results checked against experiment",
+  "Targets: photoemission, nonlinear X-ray spectroscopy, charge transfer",
+  "Agent implemented missing theory components"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.30509", "date": "December 2026" }
+}
+]}
