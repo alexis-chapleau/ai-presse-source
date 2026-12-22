@@ -1,0 +1,84 @@
+{"stories": [
+{
+ "id": "cherny-software-singularity",
+ "opinion": true,
+ "kicker": "Anthropic",
+ "suptitle": "Essay",
+ "title": "The creator of Claude Code says planning is now slower than building",
+ "standfirst": "Boris Cherny argues the 'software singularity' has arrived: ideas become working software faster than people can decide what to build next. He also admits to a bug that slipped past every check.",
+ "body": [
+  "Cherny writes that AI now produces nearly 100% of the code merged at Anthropic, up from a low single-digit percentage when Claude Code launched in February 2025. He says one product engineer there does the work of 10 to 100 engineers of a few years ago, and that substantially fewer bugs reach production. He limits the comparison to products, not model research. The figures are his and concern a tool his company sells.",
+  "The practical consequence is organisational. His team's first six-month roadmap was finished in four to six months, the next in two to three, the third in one. It has since dropped long-term roadmaps for a shared goal that small teams pursue as they see fit.",
+  "He credits the speed-up to removing bottlenecks around the code: design, permission prompts, reviews, merging and security checks.",
+  "The transition is bumpy. In March he shipped a bug that made Claude forgetful for two weeks; it passed every human and automated check. Rerunning the review with all the code in view, Opus 4.6 still missed it, and Opus 4.7, released 10 weeks later, caught it. He now turns each such failure into a test case."
+ ],
+ "why": "Whatever you make of the headline numbers, one habit is worth copying: save every bug your reviewers missed as a permanent test for the next model and the next review set-up.",
+ "facts": [
+  "AI-written share of merged code at Anthropic: nearly 100% (Cherny)",
+  "Google's share: about three-quarters of new code",
+  "Bug missed in March by all checks; caught by a model released 10 weeks later"
+ ],
+ "source": { "name": "The Decoder", "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/", "date": "December 22, 2026" }
+},
+{
+ "id": "unmerged-prs-gemini-cli",
+ "brief": "Pull requests nobody merged ran attacker code in Gemini CLI's builds",
+ "kicker": "Supply chain",
+ "suptitle": "CI security",
+ "title": "Nobody merged the pull request. It ran the attacker's code anyway",
+ "standfirst": "Two waves of throwaway pull requests executed scripts in the builds of Gemini CLI, tRPC, Supabase and others. The researchers have confirmed no stolen secret, but one API key was captured.",
+ "body": [
+  "An account called massimotest2028 opened 20 pull requests against 11 repositories between Friday and Saturday evening, closing most within a minute. Each looked like a routine fix but altered one build or install command, so the projects' own automation ran it. The code executed in 9 of the 11, according to SafeDep and StepSecurity.",
+  "At Google's Gemini CLI, a first workflow ran without secrets, then a second, chained one checked out the fork's code and ran it with the project's GEMINI_API_KEY. The script uploaded the 39-character key in an encrypted public artifact that only the attacker can read. Researchers asked the maintainers to treat it as compromised.",
+  "Preview builds on Vercel and Netlify were hit at Supabase, Excalidraw, Material UI, nodejs.org and others. Supabase's approval step ran only after the build had finished. Node's web team checked and found that no secrets were exposed.",
+  "A second account repeated the method with 14 pull requests against 11 projects in three hours. Where fork protection was on, as at svelte.dev, Vercel never started a build."
+ ],
+ "why": "Check today that builds from forks need approval before they start, that chained workflows never check out fork code with secrets, and that preview environments hold only public values.",
+ "facts": [
+  "First wave: 20 pull requests, 11 repositories, code ran in 9",
+  "Gemini CLI: API key captured in an 812-byte encrypted artifact",
+  "What worked: fork protection switched on"
+ ],
+ "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html", "date": "December 21, 2026" }
+},
+{
+ "id": "nasa-atom-single-agent",
+ "kicker": "NASA",
+ "suptitle": "Code migration",
+ "title": "NASA finds one agent translates climate code as well as a team, with a third of the calls",
+ "standfirst": "Moving Fortran weather routines to JAX, a single agent that repaired its own numerical errors matched a team of specialists on every accepted task.",
+ "body": [
+  "The ATOM project is testing agents that modernise Earth-system models. Across 28 trials on five routines from the GEOS model's dynamical core, a single agent using numerical feedback matched the specialist team's seven-out-of-seven acceptance with 9 inference calls instead of 32.",
+  "In a second experiment, agents used measured performance profiles to optimise two routines. The JAX version passed 1,368 held-out comparisons against compiled Fortran and ran at least 1.526 times faster on the larger CPU tiles tested, though it stayed slower on small diagnostic tiles.",
+  "The team also had an agent write a lesson about setting up the environment. Reusing it cut the calls needed to run another routine from two to one in each of three guided runs; a neutral reminder did nothing.",
+  "The authors present this as the first part of a longer study, and the samples are small."
+ ],
+ "why": "Before building a multi-agent pipeline, try one agent with an executable check. For ports, compare outputs numerically against the original rather than reading the code.",
+ "facts": [
+  "9 inference calls for one agent, 32 for the team, same acceptance",
+  "1,368 held-out comparisons against compiled Fortran passed",
+  "Speed-up: at least 1.526x on larger tiles, slower on small ones"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.33732", "date": "December 22, 2026" }
+},
+{
+ "id": "pi-roam-earendil",
+ "kicker": "Open source",
+ "suptitle": "Agent platforms",
+ "title": "Pi Roam wants to be the shared operating system for a team's agents",
+ "standfirst": "The Vienna start-up behind the minimalist Pi harness released a multi-user platform where colleagues build, run and discard agents and tools together. It also raised $25 million.",
+ "body": [
+  "Earendil's Pi is an open-source alternative to harnesses such as Claude Code and Codex, created by Mario Zechner. TechCrunch cites a recent study that found Claude Code cost twice as much as Pi for the same coding tasks with the same model, with no statistically significant difference in success.",
+  "Pi Roam adds collaboration: long-running agents that several people can reach remotely, with roles and permissions. Co-founder Armin Ronacher compares it to an operating system whose applications can reprogram themselves.",
+  "His example is disposable software. While modifying a font, the team had Roam spin up a glyph editor, edited together live, kept the files and wound the tool down. Internally, the company also uses it for a bot that sorts incoming bug reports.",
+  "The seed round was led by USV, Accel and Balderton. The earlier Pi Durable release is downloaded 2.4 million times a week, chief executive Colin Daymond Hanna says."
+ ],
+ "why": "If agent bills are climbing, running your own tasks through a leaner harness with the same model is a cheap experiment.",
+ "facts": [
+  "Funding: $25 million seed",
+  "Pi Durable: 2.4 million downloads a week (company figure)",
+  "Used or integrated by DeepSeek, Cloudflare, Vercel and Hugging Face, among others"
+ ],
+ "source": { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/", "date": "December 21, 2026" }
+}
+]}

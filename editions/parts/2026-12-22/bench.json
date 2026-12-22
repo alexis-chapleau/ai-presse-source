@@ -1,0 +1,62 @@
+{"stories": [
+{
+ "id": "senior-swe-bench",
+ "brief": "Senior SWE-bench: best coding agent scores 34.6% once taste counts",
+ "kicker": "Coding",
+ "suptitle": "New benchmark",
+ "title": "Ask coding agents to work like senior engineers and the best scores 34.6%",
+ "standfirst": "Senior SWE-bench gives vague instructions, as real colleagues do, and marks the quality of the code as well as whether it runs.",
+ "body": [
+  "Popular tests spell out exactly what to build, which the authors say treats agents like junior engineers. The new benchmark has 100 tasks drawn from real senior work, half of them held back to limit contamination. Instructions are about a quarter the median length of those in SWE-Bench Pro.",
+  "Some tasks ask for a feature described only through user stories; others ask for the cause of a complex bug reported by its symptoms. Because many solutions are valid, an agent writes tests adapted to each one, and a second judge assesses the 'taste' of the code.",
+  "Across 46 agent configurations, the best result for correct behaviour was 60.7%, averaged over three attempts. Once taste is included, the best falls to 34.6%. The two rankings often diverge.",
+  "In a check on 20 tasks, the test-writing agent agreed with human experts more often than fixed tests or a judge that only read the code. It adds a median of $0.72 and 4.6 minutes per trial."
+ ],
+ "why": "It puts a number on a common complaint: agent code often works but is not something a senior engineer would want to merge.",
+ "facts": [
+  "100 tasks, 50 public and 50 held out",
+  "Best correctness: 60.7%; best with taste: 34.6%",
+  "46 agent configurations tested; published at ICLR 2027"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.35119", "date": "December 22, 2026" }
+},
+{
+ "id": "surge-rsi",
+ "kicker": "Self-improvement",
+ "suptitle": "New benchmark",
+ "title": "Given $10,000 and 12 hours to improve another AI, most agents manage little",
+ "standfirst": "Surge-RSI tests whether models can do a slice of AI research on their own. Only four of 20 runs produced a clear gain.",
+ "body": [
+  "Labs say some of their models now meet internal thresholds for AI self-improvement. Surge-RSI tests one part of that claim: an agent gets 12 hours and a metered $10,000 to post-train an open production model, Inkling 2 Small, for one of four professional-work benchmarks.",
+  "Five agents made 20 runs. Four gains had a confidence interval that excluded zero. On one benchmark, where the untrained model passes 36.4% of attempts, Claude Opus 5.5 added 13.3 points and GPT-6.2 Astra and Gemini 4 Neon 10.2 each. Neon also added 1.9 points on a harder one.",
+  "Judgement varied. On one task Opus 5.5 spent $7,825 and then handed back the untrained model, noting that none of its versions beat it. Astra, on the same task, wrote 'No uplift is established' in its journal and submitted one anyway; it scored slightly worse than the original.",
+  "One entrant was Inkling 2 Small, training itself. The benchmark comes from Surge, whose tasks were written by experts and are not public."
+ ],
+ "why": "It is a rare priced measurement of a much-discussed fear. Agents can improve another model, but not yet reliably.",
+ "facts": [
+  "Budget: 12 hours and $10,000 per run",
+  "Clear gains: 4 of 20 runs",
+  "Largest: +13.3 points (Claude Opus 5.5)"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.32598", "date": "December 22, 2026" }
+},
+{
+ "id": "livegenebench",
+ "kicker": "Genetics",
+ "suptitle": "New benchmark",
+ "title": "Sent back to 2021, AI agents rediscover about half of recent disease-gene findings",
+ "standfirst": "LiveGeneBench locks agents into data from before 2022 and asks them to find what laboratories published afterwards.",
+ "body": [
+  "The benchmark turns wet-lab and clinical discoveries from 2022 to 2026 into tasks. Agents work in a sandbox limited to pre-2022 data, with blinded genetic association statistics and date-gated web search, so they should not be able simply to look up the answer.",
+  "Hard tasks ask for new disease genes across the whole genome. Medium ones ask which variant matters and through what mechanism, with probes meant to separate real reasoning from fluent prose.",
+  "Of 16 agent systems, the strongest, GPT-6.3 Astra, passed 53.8% of tasks from end to end. The authors plan to keep adding new discoveries."
+ ],
+ "why": "Time-locked tests are among the fairer ways to ask whether an AI can discover something rather than recall it, though a model's training may still include later papers.",
+ "facts": [
+  "16 agent systems tested",
+  "Best: GPT-6.3 Astra, 53.8% end to end",
+  "Discoveries from 2022–2026, data frozen before 2022"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.34691", "date": "December 22, 2026" }
+}
+]}

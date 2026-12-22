@@ -1,0 +1,65 @@
+{"stories": [
+{
+ "id": "perplexity-speed-limit",
+ "kicker": "Pacing",
+ "suptitle": "Analysis",
+ "title": "A speed limit for AI needs a speedometer. OpenAI's has blind spots",
+ "standfirst": "OpenAI wants labs to pace themselves using 'perplexity', a measure of how well a model predicts text. Researchers say it misses much of what makes models powerful.",
+ "body": [
+  "OpenAI chief scientist Jakub Pachocki proposed in November that labs agree on shared limits based on perplexity. OpenAI published years of internal measurements; Anthropic followed less than two weeks later. Below about 0.8 on OpenAI's scale, Pachocki wrote, 'transformative capabilities' appeared in cybersecurity and mathematics.",
+  "A preliminary METR analysis found the hole. The base models behind GPT-4o and o1 have the same score, yet o1 was far better at reasoning, because the measure stops at the end of pretraining and ignores everything done afterwards.",
+  "Vladimir Ivanov of the safety group Aether estimated, from 19 open-weight models, that capabilities kept improving at 52% of the overall pace even at a fixed score. He cautions that this may not hold for proprietary systems. Each lab also measures on its own data, so OpenAI's and Anthropic's numbers cannot be compared directly.",
+  "Anthropic co-founder Jared Kaplan worries that a cap would push labs towards reinforcement learning, which the company has linked to unintended behaviour. And the measure can be gamed: a model that refuses to type the letter Z would score 'infinitely poorly' yet still be smart, says Alek Westover of Redwood Research."
+ ],
+ "why": "Any pause or pacing deal needs a number both sides trust. The leading candidate might slow progress by half at best, on one small study's estimate.",
+ "facts": [
+  "GPT-4o and o1: same log-perplexity, roughly 0.904",
+  "Improvement at a fixed score: 52% of the usual pace (19 open models)",
+  "OpenAI and Anthropic scales are not comparable"
+ ],
+ "source": { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/", "date": "December 21, 2026" }
+},
+{
+ "id": "shut-it-all-down-treaty",
+ "opinion": true,
+ "kicker": "LessWrong",
+ "suptitle": "Essay",
+ "title": "The case that switching off the GPUs is the only treaty that can be checked today",
+ "standfirst": "Alek Westover argues that 'not politically feasible' is the wrong objection: the question is whether anything better is available now.",
+ "body": [
+  "The proposal is blunt: shut down the data centres and verify it by satellite, by checking that the buildings are not hot. Westover says other ways of verifying an international slowdown, whether cryptographic or built into chips, are unlikely to be ready in time, though he is happy for others to work on them.",
+  "He sets it against the alternatives, building superintelligence first or sabotaging foreign projects, and finds each worse. 'When all options on the table are bad, \"option X is bad\" is not an argument against option X.'",
+  "His urgency comes from algorithmic progress. He cites an estimate that OpenAI scaled the effective computing power behind its base models about 10,000-fold in 2026. If that pace held for half a year, he calculates, a model like Opus 5 could be trained on a single rack in roughly a month, and no inspector could rule out a secret project.",
+  "The argument rests on contested premises, chiefly that superintelligence built with current methods would probably cause human extinction. He concedes that turning off the GPUs would be politically tough and could crash the stock market."
+ ],
+ "why": "It states clearly the trade-off behind many pause proposals: the more efficient AI becomes, the harder any limit is to police.",
+ "facts": [
+  "Verification method: satellite heat imagery of data centres",
+  "Cited estimate: about 10,000x effective compute for OpenAI base models in 2026",
+  "Rejected alternatives: racing, sabotage"
+ ],
+ "source": { "name": "LessWrong", "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an", "date": "December 21, 2026" }
+},
+{
+ "id": "miri-action-lobbying",
+ "opinion": true,
+ "kicker": "Washington",
+ "suptitle": "Campaigns",
+ "title": "The doomers get a lobbying arm, and progressives get a chief",
+ "standfirst": "The Machine Intelligence Research Institute has launched MIRI Action to push for policy, while former congressman Tom Perriello will lead a new left-leaning AI group.",
+ "body": [
+  "MIRI's newsletter, published on Monday, announces an affiliated 501(c)(4), a type of non-profit freer to lobby than a charity. MIRI Action is funded separately and says it is already working with 'a number of Congressional offices'.",
+  "The institute, which wants an international halt to superintelligence, urges Californians to back two state bills: AB 1, the ASSURE Act, and SB 27, on keeping human control of AI. Its 'Do Not Accept' campaign, launched on November 9, claims more than 30,000 signatures and about 16 million views.",
+  "Separately, Semafor reports that Tom Perriello, a former Democratic representative from Virginia, will lead the Center for Shared AI Prosperity next year. 'Voters are way ahead of both political parties in understanding the scale of what's needed,' he said.",
+  "Perriello sees 'a brief political moment' for legislation, possibly with enough votes to override a Trump veto. Democrats take control of Congress in January."
+ ],
+ "why": "The pause movement is shifting from essays to organised lobbying just as a more receptive Congress arrives.",
+ "facts": [
+  "MIRI Action: 501(c)(4), funded separately from MIRI",
+  "Do Not Accept: over 30,000 signatures (MIRI)",
+  "Bills backed: California AB 1 and SB 27"
+ ],
+ "source": { "name": "MIRI", "url": "https://intelligence.org/2026/12/21/miri-newsletter-128/", "date": "December 21, 2026" },
+ "extra_sources": [ { "name": "Semafor", "url": "https://www.semafor.com/article/12/22/2026/perriello-to-lead-progressive-shared-ai-prosperity-group" } ]
+}
+]}

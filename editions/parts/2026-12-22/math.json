@@ -1,0 +1,84 @@
+{"stories": [
+{
+ "id": "skolem-problem-astra",
+ "featured": true,
+ "brief": "Preprint claims the Skolem problem is decidable, with a Lean proof",
+ "kicker": "Number theory",
+ "suptitle": "Claimed proof",
+ "title": "A preprint claims to settle the Skolem problem, building on an OpenAI theorem",
+ "standfirst": "Does a sequence like Fibonacci's ever hit zero? Francesco Baccetti, working with GPT-6.3 Astra, says a computer can always decide, and offers a Lean proof. Experts have yet to weigh in.",
+ "body": [
+  "A linear recurrence builds each term from the ones before it, as the Fibonacci sequence does. The Skolem problem asks for a method that can tell, for any such sequence of integers, whether a zero ever appears. It has long been open in general.",
+  "The paper claims to compute every zero of an integer recurrence of any order. For a large class of sequences, those whose characteristic roots are distinct and nonzero, it also decides whether every term is nonnegative.",
+  "The key step is a uniform bound on how much the terms can cancel one another, derived from what the paper calls OpenAI's arithmetic Jacobian theorem. The title page says the research was 'conducted with GPT-6.3 Astra'; Baccetti 'directed the research and verification'.",
+  "The results are formalised in Lean 4, and the paper says other checkers replayed the proof using only standard axioms. That makes an error in the logic unlikely, but people still need to confirm that the formal statements say what they should. We found no outside assessment yet."
+ ],
+ "why": "Zeros of recurrences turn up in program verification, where they decide whether some loops ever stop. It also shows how a single AI theorem is already spawning others.",
+ "facts": [
+  "Claim: all zeros computable, for any order",
+  "Relies on OpenAI's arithmetic Jacobian theorem",
+  "Formalised in Lean 4.34.1; no peer review yet"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.33319", "date": "December 22, 2026" }
+},
+{
+ "id": "kalai-3d-dimension-five",
+ "kicker": "Geometry",
+ "suptitle": "Humans and AI",
+ "title": "From 400 pages of AI proof to 22 that people can read",
+ "standfirst": "Seven mathematicians prove Kalai's 1989 conjecture in five dimensions. An AI found the first proof in July; they chose not to publish it until they could make it short.",
+ "body": [
+  "Gil Kalai conjectured that a centrally symmetric polytope in d dimensions has at least 3 to the power d faces, counting faces of every dimension. It was known up to dimension four. The new paper proves it in dimension five, where the minimum is 243, and shows that exactly the 'Hanner polytopes', a family that includes the cube, reach it.",
+  "An AI research agent called Odin found an initial proof in July. It ran to nearly 400 pages with heavy computer checks, and the authors decided against posting it because of its 'unreasonable length'. Another long AI proof with a Lean formalisation appeared in October.",
+  "They instead spent months simplifying the argument through many rounds of conversation with ChatGPT and their own analysis, then rewrote it by hand. The result needs no large computation and also settles when equality holds.",
+  "Agents then translated both proofs into Lean, with Claude Opus 5.5 writing and GPT-6 Astra planning. The short one took less than four days, and the two together cost under $15 on one seat of a team plan for scientists. The method does not yet extend to higher dimensions."
+ ],
+ "why": "It is a model for what mathematicians can do with an unreadable machine proof: treat it as a first draft and keep going until people can learn from it.",
+ "facts": [
+  "Minimum number of faces in dimension five: 243",
+  "First AI proof: nearly 400 pages, July 2026",
+  "Lean formalisation of both proofs: under $15"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.32282", "date": "December 22, 2026" }
+},
+{
+ "id": "quanta-eth-disproof",
+ "kicker": "Computer science",
+ "suptitle": "Feature",
+ "title": "'I was very panicked': how computer scientists learned a pillar had fallen",
+ "standfirst": "Quanta tells the story behind OpenAI's October refutation of the exponential time hypothesis, and what goes with it.",
+ "body": [
+  "The hypothesis, posed by Russell Impagliazzo and widely believed for a quarter-century, said roughly that the logic problem 3SAT cannot be solved much faster than by trying every possibility. Hundreds, perhaps thousands, of results lean on it.",
+  "On October 21, Ryan Williams of MIT emailed four colleagues a 'hypothetical' about shepherding a breakthrough from OpenAI. Nobody was fooled. When he told Impagliazzo what it was, the reaction was panic: 'a big apparatus built on ETH' had collapsed. OpenAI announced the result five days later, and Anthropic said within hours that it had refuted the hypothesis separately.",
+  "Many recent AI results confirmed what experts already believed. This one overturned a belief. 'The whole field is turned a little bit upside down,' said Daniel Lokshtanov of UC Santa Barbara.",
+  "Cryptographers, who depend on hardness assumptions, are the most unsettled. Some researchers now even wonder how confident they should be that P does not equal NP."
+ ],
+ "why": "It is among the clearest cases yet of an AI contradicting the consensus of a field and being right.",
+ "facts": [
+  "Announced by OpenAI on October 26; Anthropic followed within hours",
+  "Affected: hundreds of conditional hardness results",
+  "Impagliazzo: 'We're back to square one'"
+ ],
+ "source": { "name": "Quanta Magazine", "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/", "date": "December 21, 2026" }
+},
+{
+ "id": "barker-larman-dimension-four",
+ "kicker": "Convex geometry",
+ "suptitle": "Counterexample",
+ "title": "Equal slices do not make a ball, at least in four dimensions",
+ "standfirst": "J. Haddad answers a question of Barker and Larman in the negative. Claude Opus 5.5 designed much of the argument and drafted the paper.",
+ "body": [
+  "Take a convex body containing a ball, and suppose every slice that just touches the ball has the same volume. Must the body itself be a ball? Haddad shows that in four dimensions the answer is no, by proving that a symmetric counterexample exists.",
+  "His earlier work gave approximate counterexamples through a series not known to converge. Here the series is cut after 25 terms, refined numerically, and turned into a proof with explicit error bounds checked by interval arithmetic.",
+  "The paper is unusually precise about who did what. Haddad posed the problem and proposed the strategy; Claude explored numerically, reformulated the problem, designed the error-control argument, wrote the programs and drafted the text, which was then revised after his comments. He takes full responsibility.",
+  "The paper itself notes that the extra checks were written along with the program, so 'an independent reading of the program would still be valuable'. The verification runs in about two seconds."
+ ],
+ "why": "The division of labour is worth noting: a human idea, a machine-built proof and code anyone can rerun.",
+ "facts": [
+  "Dimension four only; the body is one of revolution",
+  "Verification takes about two seconds in Python",
+  "Code and data available with the paper"
+ ],
+ "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.32525", "date": "December 22, 2026" }
+}
+]}

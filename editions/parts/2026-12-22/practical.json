@@ -1,0 +1,103 @@
+{
+ "stories": [
+  {
+   "id": "ucsf-ai-scribe-edits",
+   "kicker": "UC San Francisco",
+   "suptitle": "Health care",
+   "title": "What doctors fix in 50,000 AI-written notes, and what they never bother to report",
+   "standfirst": "A study of AI scribes at UCSF compares the feedback clinicians typed with the edits they silently made. The two tell different stories.",
+   "body": [
+    "AI scribes listen to a consultation and draft the medical note. Researchers analysed 50,425 encounters at the University of California, San Francisco, from June 2024 to October 2025, along with 483 pieces of written feedback. Clinicians edited 37,592 of the drafts, about three in four.",
+    "Edits concerned exams, tests and results in 49.3% of encounters, but only 10.0% of written feedback mentioned them. Corrections about history and symptoms appeared at similar rates in both, 47.1% and 48.0%.",
+    "Some errors never surfaced as complaints. Left-right corrections appeared in 5.9% of the edit explanations, yet formed no theme in the feedback.",
+    "The authors caution that edits also reflect personal style: in 26 of 48 specialty groups, the pattern of edits helped identify individual clinicians. They conclude that feedback and edits are complementary, each with its own limits. The paper is a preprint."
+   ],
+   "why": "If you deploy an AI drafting tool at work, log what people change, not only what they report. And if your doctor uses a scribe, left and right are worth checking in your own notes.",
+   "facts": [
+    "50,425 encounters, 37,592 edited",
+    "Only 483 written comments over the same period",
+    "Left-right fixes: 5.9% of edit explanations, no theme in the feedback"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.32645",
+    "date": "December 22, 2026"
+   }
+  },
+  {
+   "id": "meta-muse-network",
+   "kicker": "Meta",
+   "suptitle": "Personal agents",
+   "title": "Your AI agent can now call your friend's AI agent to sort out dinner",
+   "standfirst": "Muse Network lets Meta's assistants coordinate plans in the background with those of family, friends and colleagues.",
+   "body": [
+    "Meta has given its Muse agents the ability to talk to one another. Users connect their Muse to someone else's, and the two exchange information on shared goals: school pickups, trips around flight times, a birthday that fits everyone's preferences.",
+    "Each person keeps their own Muse and chooses whom to connect with and what it may share. Within those limits, Meta says, the agent itself reasons about 'which details would be helpful to share and which are better left out'. The company says the channel is encrypted.",
+    "Users can follow the full conversation between agents in real time and step in. Shared 'spaces', small custom apps for shopping or event planning, can also be opened to other people, publicly or privately. The network will also be available in WhatsApp."
+   ],
+   "why": "It is a low-stakes way to try agent-to-agent coordination. Start with one trusted contact, limit what is shared and read the transcripts before relying on it.",
+   "facts": [
+    "Where: the Network tab in the Muse app, and WhatsApp",
+    "Oversight: full agent-to-agent transcript visible live",
+    "Sharing limits are set per connection"
+   ],
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "date": "December 22, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+    }
+   ]
+  },
+  {
+   "id": "instinct-amazon-listings",
+   "kicker": "Amazon",
+   "suptitle": "Shopping",
+   "title": "Amazon lets an outside AI agent into its aisles, but not to the till",
+   "standfirst": "Instinct becomes the first third-party assistant with an approved Amazon shopping integration. You still have to press buy yourself.",
+   "body": [
+    "Instinct, a small rival to the big assistants, can now include Amazon listings when a user asks for product recommendations, 'with no setup or account linking required'. It then sends the shopper to Amazon's own app or site to check out.",
+    "Amazon has blocked other agents from shopping on its platform, including Meta's Muse, citing privacy and security. Leaving the purchase to the human appears to have got around some of those objections, The Verge notes.",
+    "'Our job isn't to sell people more things — it's to help them find the right things,' founder Noah Shinn said in a statement. The Verge's report does not give financial terms."
+   ],
+   "why": "This is a likely template for agent shopping in 2027: the agent researches, the human pays. Compare its picks with a plain search before trusting them.",
+   "facts": [
+    "First approved third-party assistant integration with Amazon shopping",
+    "Checkout stays on Amazon",
+    "Meta's Muse remains blocked"
+   ],
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "date": "December 21, 2026"
+   }
+  },
+  {
+   "id": "hebbia-covenant-headroom",
+   "kicker": "Finance",
+   "suptitle": "Case study",
+   "title": "How a deal-research firm got loan answers in five steps instead of nine",
+   "standfirst": "Hebbia, which builds AI agents for bankers and investors, describes using GPT-6.3 Astra to track how amendments change a borrower's loan limits. The account is published by OpenAI, its supplier.",
+   "body": [
+    "In Hebbia's tests, earlier OpenAI models typically needed nine steps for certain financial analyses; GPT-6.3 Astra took about five. Andoni Tsougarakis, the firm's head of go-to-market strategy, called it 'more decisive'.",
+    "The worked example is a portfolio review in which an asset manager asked how much covenant headroom a borrower had left. The system read the loan agreement, its amendments and the latest compliance package, cited the passages defining leverage and interest cover, then recalculated the ratios under the amended terms.",
+    "It pointed to 'the exact quarter where the cushion got thin', so the investor could check that quarter against the documents. Hebbia's own models parse the files first and pass only the relevant passages to Astra."
+   ],
+   "why": "The reusable idea is to make the model quote the definition it is applying before it calculates. That turns a black-box answer into one you can check in a minute.",
+   "facts": [
+    "Steps per analysis: about five, down from nine (Hebbia's tests)",
+    "Set-up: in-house parsing models, then GPT-6.3 Astra",
+    "Vendor-published case study, no independent check"
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "December 21, 2026"
+   }
+  }
+ ]
+}
