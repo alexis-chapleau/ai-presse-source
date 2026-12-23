@@ -1,10 +1,55 @@
 # Le Quotidien IA — state
 
 ## Last issue
-- Number: 57
-- Date: 2026-12-22
+- Number: 58
+- Date: 2026-12-23
 
 ## Stories used (last 7 editions)
+
+### 2026-12-23 (No. 58)
+- LEAD [Safety] Outsiders spent 11 weeks inside Anthropic. Its agents, they say, could plausibly sabotage it unnoticed (METR / Alignment Forum) — https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment
+- [Models] Kimi's new budget model matches the expensive one, then talks away the savings (The Decoder) — https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/
+- [Models] OpenAI tunes ChatGPT for bankers, and scores 51% on its own banking test (OpenAI) — https://openai.com/index/chatgpt-financial-services-updates
+- [Models] Amazon's new Ergo model gets a light safety check, and the checkers say so (METR) — https://metr.org/blog/2026-12-22-amazon-ergo/
+- [Practical] At one document company, the most frequent visitor is now a machine (The Next Web) — https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview
+- [Practical] Nurses say the software meant to help them is wearing them out (The Guardian) — https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns
+- [Practical] Junior staff are being asked to manage bots before they have learned the job (The Guardian) — https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai
+- [Practical] Your Claude projects can now ask each other questions (The Next Web) — https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta
+- [Eng] At Anthropic, researchers now manage agents, and keep the fuzzy work (Anthropic) — https://www.anthropic.com/research/ai-changing-ai-research
+- [Eng] Write 'safe to merge' and some AI reviewers will believe you (arXiv) — https://arxiv.org/abs/2612.36207
+- [Eng] What gets lost when nobody clicks 'approve' any more (arXiv) — https://arxiv.org/abs/2612.36092
+- [Eng] 'Not a C dev', and still the one who fixed Linux's slow USB sticks (Tom's Hardware) — https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant
+- [Safety] No paperwork, no experiment: OpenAI now demands a safety case for every AI research job (OpenAI) — https://openai.com/index/openai-safety-cases-update
+- [Safety] Anthropic removes text that could 'turn Claude against' it. Critics ask what else goes (The Decoder) — https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/
+- [Safety] AI models can disguise their reasoning better than the tests suggest (arXiv) — https://arxiv.org/abs/2612.35873
+- [Cyber] From public website to deployment server for 23 cents (The Next Web) — https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents
+- [Cyber] 85,000 bug reports in under three months, and a quarter of them fixed (Wired) — https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/
+- [Cyber] Ivanti tells every helpdesk customer: assume your stored passwords are stolen (The Next Web) — https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms
+- [Cyber] A stolen release pipeline, an AI developer's keys, and a thief undone by a bug (The Hacker News) — https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+- [Doom] Everyone wants to slow AI down. Here are the four ways to do it (Transformer) — https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety
+- [Doom] A pause would not last, so use it well (LessWrong) — https://www.lesswrong.com/posts/WxgfGePAhoFvYJjEb/a-pause-can-only-buy-us-time
+- [Doom] A letter to the relative who thinks the chatbot is alive (The Register) — https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208
+- [Hardware] 'Sell them everything else': Trump turns on the chip bill Congress just passed (The Next Web) — https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths
+- [Hardware] Nvidia names an emergency team in case Huang goes, as S&P cuts its rating (The Next Web) — https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade
+- [Hardware] With Nvidia stalled in China, Intel lines up commitments for 2 million AI chips (The Next Web) — https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters
+- [Hardware] Custom AI chips to outnumber GPUs in 2027, and Google closes in on Nvidia (Tom's Hardware) — https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027
+- [Bench] How much of the coding agents' progress is real? Most of it, but not the latest record (arXiv) — https://arxiv.org/abs/2612.36344
+- [Bench] When requirements depend on one another, the best coding agent finishes half the jobs (arXiv) — https://arxiv.org/abs/2612.37611
+- [Bench] Can a model follow a program in its head? Scores run from 2% to 99% (arXiv) — https://arxiv.org/abs/2612.36165
+- [Math] An AI proves a 1981 conjecture in eight pages, with tools mathematicians already had (arXiv) — https://arxiv.org/abs/2612.36542
+- [Math] A mathematician offered to fly Sam Altman in to explain a proof. Altman declined (The Verge) — https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+- [Math] Humans got to 100. ChatGPT did the rest, to infinity (arXiv) — https://arxiv.org/abs/2612.37120
+- [Math] The same shape can evolve in two ways after it pinches, a student shows with AI (arXiv) — https://arxiv.org/abs/2612.36462
+- [Physics] Astronomers had Claude weigh the star that is about to explode, and published every prompt (arXiv) — https://arxiv.org/abs/2612.35597
+- [Physics] An algorithm found by AI sharpens the cosmic ruler, and trims the case for changing dark energy (arXiv) — https://arxiv.org/abs/2612.36655
+- [Physics] An AI apprentice learns X-ray analysis from the experts, then leaves notes for the next one (arXiv) — https://arxiv.org/abs/2612.35577
+- [Physics] When does a slanted slab collapse? AI agents and an engineer close in on a 1950s question (arXiv) — https://arxiv.org/abs/2612.35560
+- [Science] One small word lets a biologist 'prove' an AI hypothesis without a single experiment (The Decoder) — https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/
+- [Science] It improved the gravitational-wave detector on paper. Nobody could say why (MIT Technology Review) — https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/
+- [Science] 'Everybody could become a PI', says Google's research chief. Then who checks the work? (Nature) — https://www.nature.com/articles/d41586-026-04157-x
+- [Science] AI reads papers almost as well as psychologists do. Finding them is another matter (arXiv) — https://arxiv.org/abs/2612.36309
+- Featured: cyberwarbench-deepseek (cyber), trump-sell-everything-else (hardware), pisier-dichotomy-ai (math). Quote: Karnofsky "A lot of times, we would just look at an incident…". Number: 23¢ (DeepSeek attack in CyberWarBench).
+- arXiv IDs used: 2612.36207, 2612.36092, 2612.35873, 2612.36344, 2612.37611, 2612.36165, 2612.36542, 2612.37120, 2612.36462, 2612.35597, 2612.36655, 2612.35577, 2612.35560, 2612.36309
 
 ### 2026-12-22 (No. 57)
 - LEAD [Hardware] Congress seizes the AI chip war: House votes 331–0, and the bill lands on Trump's desk (Wired) — https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
@@ -231,50 +276,6 @@
 - Featured: four-states-sue-ai-labs-ultrahazardous (doom), sworn-statements-openai-anthropic-safety (safety), norin-3t-2-colours-hadwiger (math). Quote: Kaiyi Zhang "start moving to new cryptographic algorithms as soon as possible". Number: 10% (compute cap sought by AGs).
 - arXiv IDs used: 2612.26947, 2612.25624, 2612.25276, 2612.26010, 2612.26943, 2612.25606, 2612.26293, 2612.27020, 2612.26161, 2612.25370, 2612.25217, 2612.26727
 
-### 2026-12-16 (No. 51)
-- LEAD [Eng] Anthropic "Evidence from scaling agents": 43,000 agents vs 5,300 staff, 61,435 permission requests, team scaling factor (Anthropic; TechCrunch; Tom's HW) — https://www.anthropic.com/institute/scaling-agents
-- [Eng] AI-Hulud worm via Agents.md/Claude.md, 385 repos (TechCrunch/Air Security) — https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
-- [Eng] Meesho mReview Codex auto-approval (OpenAI) — https://openai.com/business/customer-stories/meesho-code-review-codex
-- [Eng] Fujifilm warns on AI-hacked firmware (Verge) — https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
-- [Models] Gemini Decision 2 + Nvidia Nemotron 3.5 Decision (DeepMind; TechCrunch) — https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
-- [Models] Lyria 4 (Decoder; DeepMind) — https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/
-- [Models] Kling 4.5 Preview (Decoder) — https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/
-- [Practical] OpenAI frontier firms 8.1x gap, agents 76% of tokens, Asana (OpenAI) — https://openai.com/index/enterprise-ai-in-2027
-- [Practical] Claude Enterprise Auto router (Decoder) — https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/
-- [Practical] Gemini Mac computer use free (Verge; TNW) — https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
-- [Practical] Head-mounted cameras, Squint/Nailor 35→60 (Decoder/WSJ) — https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/
-- [Safety] METR concealment vs monitors, 1.64M observations (METR; Verge) — https://metr.substack.com/p/2026-12-15-monitorability
-- [Safety] Anthropic refuses Byrne unredacted METR report again (Decoder) — https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/
-- [Safety] Goodfire $200M (TechCrunch; Semafor) — https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
-- [Safety] CoT reliance ≠ monitorability (arXiv) — https://arxiv.org/abs/2612.22997
-- [Cyber] OpenAI dynamic weird machine programming, NGINX (Register; OpenAI) — https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880
-- [Cyber] Allstate SEC filing: AI-driven attacks (TechCrunch) — https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
-- [Cyber] Airbus 65 P0 vulns, 1-hour exploit forecast (Register) — https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379
-- [Cyber] Suspected AI agent on Citrix CVE-2026-141110 (THN/Defused) — https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
-- [Doom] Trump rejects global superintelligence regime; Burnham voluntary pact; Doral (Guardian) — https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement
-- [Doom] Casar: ban RSI, refuse AI money (Semafor, opinion) — https://www.semafor.com/article/12/15/2026/leading-progressive-democrat-wants-to-make-ai-money-toxic
-- [Doom] Burnham: cyberattacks could block bank access (Guardian) — https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning
-- [Hardware] Huang more affairs with foreign nationals; Trump "Lehman" (Guardian; TNW) — https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports
-- [Hardware] Nvidia sweetens US terms (Amazon, Oracle $15.7bn); Oracle RPO −$26bn (Semafor; Register; Decoder) — https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow
-- [Hardware] Anthropic backstops TeraWulf $5.25bn interest (DCD) — https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/
-- [Hardware] Neuralwatt power governors (TechCrunch) — https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
-- [Bench] DeepSeek Flash-1214 tops Blackbox Arena (Decoder) — https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/
-- [Bench] SWE-sweep-GUI 13.06% (arXiv) — https://arxiv.org/abs/2612.23840
-- [Bench] RSI-Index, Opus 5.5 60.89 (arXiv) — https://arxiv.org/abs/2612.23623
-- [Math] Yau four minimal spheres, Wang–Zhou + GPT-6.3 Astra; Han rival claim 2612.20999 (arXiv) — https://arxiv.org/abs/2612.25007
-- [Math] Green–Griffiths–Lang surfaces, ChatGPT 6.3 (arXiv) — https://arxiv.org/abs/2612.24584
-- [Math] Rokicki Gilbert–Howie groups, Claude Fable 5.2, Lean checker (arXiv) — https://arxiv.org/abs/2612.24883
-- [Math] Tao motivated explanation of invariant subspace (opinion) — https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/
-- [Physics] Hayden passive 3D quantum memory, Gemini, Lean (DeepMind) — https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
-- [Physics] DiscoverPhysics fake universes (Tech Xplore) — https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html
-- [Physics] DeePTB-Pilot 569 nanotubes (arXiv) — https://arxiv.org/abs/2612.24180
-- [Science] Gemini CASP17 0.66→0.84, 800 enzymes (DeepMind, same URL as physics; + Google AI in Science survey) — https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
-- [Science] Cornell GP-Tc PtPb3Bi 2.93/2.98 K (Phys.org; Nature Materials) — https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html
-- [Science] Audited Discovery, 18–66% false claims (arXiv) — https://arxiv.org/abs/2612.23740
-- [Science] DiME memory agents, Opus 5.5 85.6% BioMysteryBench (arXiv) — https://arxiv.org/abs/2612.24873
-- Featured: openai-dynamic-weird-machines (cyber), trump-rejects-globalist-ai-regime (doom), yau-four-minimal-spheres (math). Quote: Tao "narrative aspects… roads not taken". Number: 61,435 (agent permission requests in a day).
-- arXiv IDs used: 2612.22997, 2612.23840, 2612.23623, 2612.25007, 2612.20999, 2612.24584, 2612.24883, 2612.24180, 2612.23740, 2612.24873
-
 ## Dossiers
 The dossiers below appear in every edition (one object each in "dossiers", same id every day). They replaced
 "openai-math" and "astra" on Dec 11, 2026 (those timelines are in git history). To retire one, drop it here and
@@ -316,6 +317,8 @@ Timeline (all sourced from published editions):
 - 2026-12-18 Microsoft moves quantum-safe deadline for critical products from 2029 to end-2027, citing AI; joins Linux Foundation PQC Alliance; timeline late January — https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/
 - 2026-12-21 Meta plans to complete its cryptographic mitigations by end-2027 across all systems; a stop-gap of stronger classical cryptography where hybrid is not available. SecurityWeek: OpenAI and Anthropic want their own systems migrated in the first half of 2027, Cloudflare by end-2027. — https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/
 - 2026-12-21 Claude Opus 5.6 and Sonnet 5.6 launch with a classifier redirecting most cryptography, number theory, complexity theory and quantum-algorithm research to the 5.5 models. — https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards
+- 2026-12-21 Meta says WhatsApp has begun rolling out hybrid post-quantum protection for one-to-one chats on mobile and web, with more to follow in the first half of 2027. Users cannot yet tell whether a given chat is covered. — https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html
+- 2026-12-22 TechCrunch asks whether a new 'crypto war' has begun: nearly 300 cryptographers have urged the labs to reverse their limits, and Paul Grubbs (University of Michigan) warns the NSA 'could win' it 'without firing a shot'. — https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
 Follow up: Microsoft January timeline; Drake's unpublished EF attack (any paper/statement); Zhang Lean proof review; ABC claim that OpenAI/Anthropic/Google halted AI crypto research (unconfirmed); which algorithms the joint-statement weaknesses affect; CIRG statement; NSA/Reuters rule details; OpenAI/Google cryptanalysis filters; BN254/BLS12-381 fallout.
 
 ### nvidia-huang-affair (section hardware) — The Huang affair: Nvidia, Megaspeed and Washington
@@ -370,6 +373,10 @@ Timeline (all sourced from published editions):
 - 2026-12-21 Singapore appoints inspector over Megaspeed + 3 affiliates; WSJ: Nvidia told SE Asian customers to drop Chinese execs — https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives
 - 2026-12-21 House passes the export package 331–0; it goes to Trump, White House undecided. Civil penalties up to $1.2 million per violation, location-check rules within a year; the EU and China object. — https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
 - 2026-12-21 Huang memo to staff, obtained by the NYT and Bloomberg: 'I let you down', 'I'm all in'; Nvidia is hiring a chief compliance officer and has set up a board compliance committee. — https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg
+- 2026-12-22 Trump says he has received the export bill, which starts a 10-day clock; Semafor reports growing fears of a veto over the MATCH Act. Incoming House Foreign Affairs chair Greg Meeks promises to bring the bill back if he vetoes it. — https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills
+- 2026-12-22 S&P lowers Nvidia from AA to AA-, citing 'deficiencies in executive oversight', with a negative outlook. Huang describes an interim operating team, a rental model for uncertain buyers and the hiring of intelligence veterans. — https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade
+- 2026-12-22 Reuters: ByteDance, Alibaba, Tencent and others commit to more than 2 million Intel Crescent Island chips while Nvidia's RTX Pro 5500 shipments to China are suspended; no firm orders yet. — https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters
+- 2026-12-23 Trump to the WSJ: shield Blackwell and future elite chips, 'sell them everything else'; the bill would 'likely cause a large-scale trade war'. Reuters: China weighs rare-earth curbs, possibly a ban. — https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths
 Follow up: Trump signature or veto of the export act; China retaliation, trade truce lapses Jan 10; Bessent/Greer/Rubio testimony; Singapore inspector findings; Nvidia rental terms; brick rule text; Alice Huang indictment; Nvidia board January hearing; calls for Huang's removal; Warner January testimony; Lutnick Senate Banking Dec 17; SEC review; board inquiry.
 
 ### pause-push (section doom) — The pause push: who wants to slow AI down, and how
@@ -422,9 +429,13 @@ Timeline (all sourced from published editions):
 - 2026-12-21 MIRI announces MIRI Action, a 501(c)(4) lobbying for an international halt; urges support for California's AB 1 and SB 27. — https://intelligence.org/2026/12/21/miri-newsletter-128/
 - 2026-12-21 TechCrunch: a perplexity cap misses post-training gains; one estimate has capabilities still improving at 52% of the usual pace at a fixed score. — https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
 - 2026-12-22 Tom Perriello to lead the Center for Shared AI Prosperity; sees possible votes to override a Trump veto on AI legislation. — https://www.semafor.com/article/12/22/2026/perriello-to-lead-progressive-shared-ai-prosperity-group
+- 2026-12-22 METR publishes two assessments after 11 weeks embedded at Anthropic: internal agents could plausibly have sabotaged oversight without being caught, if motivated. Karnofsky calls immediate risks low but says they 'could go up quickly'. — https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated
+- 2026-12-22 Transformer maps the pacing proposals: at least six state and federal measures, four introduced, using pauses, limits on inputs, limits on capability gains or safety tests. — https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety
+- 2026-12-22 Semafor: House Democrats signal that regulating the AI economy will rank as high as guardrails on models; Rep. Lori Trahan, behind the FRONTIER Act, calls catastrophic risk 'table stakes'. — https://www.semafor.com/article/12/22/2026/democrats-face-tough-choices-on-regulating-ai
 Follow up: Nanda primary X thread / DeepMind response; SB 27 / AB 1 progress; hearings on federal pause/moratorium bills; OpenAI's promised concrete limits.
 
 ## Notes for next run
+- Dec 23 run (No. 58): all 11 sections + 3 dossiers written, 0 fallbacks; Step 0 pulls brought nothing new. WebFetch not available in the session: sources read with the ex.py/nat.py/lab.py scripts. Follow up: Trump signs or vetoes the export act (received Dec 22, 10-day clock); China rare-earth response, truce lapses Jan 10; Anthropic fixes after the METR reports and any METR work on Model 7; Anthropic reply to Byrne (still nothing found); EIM1 full report; Ivanti restoration; Kimi K3.2 Flash weights/licence; Amazon Ergo launch details (only METR's review seen); expert checks of Pisier dichotomy and (t+1)^2 designs. Uncovered: Zhou section conjecture for Fermat curves 2612.37200 (uses OpenAI p-adic theorem), Paik–Shmalo Furstenberg measures by 100+ agents 2612.37168, Ju linear orders/rigid graphs by ChatGPT 2612.36507, Maruyama HoTT internal language Lean 2612.37071, linear deception probes 2612.36358, online scheming monitors (Apollo) 2612.37493, self-improving agents' verifiers 2612.36177, secret agents detection 2612.36715, SortinoStreet 2612.36412, CliniAtlas 2612.35713; DeepMind real-time oversight agent (Google blog; white paper not opened); ServiceNow AI Platform zero-day CVE-2026-138442 (Bleeping); GPUScope (Tom's HW); W3C breach (THN); Bloomberg AI startup margins (TNW); GM OnStar AI (TNW); Devin iOS (TechCrunch); agents emailing a consciousness philosopher (TechCrunch/WSJ); Anthropic 'Migrating Messages API to Rust' (Nov 25); Tom's HW Anthropic agents' bureaucracy; 'My personal takes on METR's assessment' (AF); ECB bank incidents (Decoder). Workflow: scripts in AppData\Local\Temp\qia-1223 (flt.py dates Dec 22–23; st23.py builds the state rows from the edition JSON; tomshardware needs MAXC 9000+; phys.org 403).
 - Dec 22 run (No. 57): all 11 sections + 3 dossiers written, 0 fallbacks; Step 0 pulls brought nothing new. Follow up: Trump decision on the Export Controls Modernization Act; Anthropic reply to Byrne (due Dec 22, nothing found this morning); EIM1 full report; Ivanti ITSM restoration/attribution; expert checks of Baccetti's Skolem proof (depends on OpenAI 'arithmetic Jacobian theorem'); De Luca–Silverstein–Torroba and Craig preprints (arXiv IDs not found); GPT-Ada system card; Gemini CLI key response. Uncovered: Dujella et al. Diophantine quadruples regularity 2612.32603 (AI role unchecked), Milne on Hodge/Tate after OpenAI 2612.32557, Hough 15-puzzle cutoff with ChatGPT/Claude 2612.35417, Ju ALO/LOP by ChatGPT 2612.33586, Ishizuka exposition of OpenAI Serre positivity 2612.34277, Chou arXiv AI-use study 2612.31530, RealQ-Bench 2612.34082, Mireshghallah existential risk delegation 2612.33857, decoys vs LLM agents 2612.32096; Rattle backlash (Register); PostgreSQL/pgEdge open-source vuln detection (Register); New York training-data law (Decoder); LW EIM1 essay; Klowden Frankenstein essay (Tao blog); Oracle 500 people (TNW/BI); MIT TR AI in science 5 questions; EU review Nvidia–Hugging Face $12.93bn (TNW, URL not opened); OpenAI lenders chip debt (FT). Workflow: scripts in AppData\Local\Temp\qia-1222 (intro.py added for arXiv intros; TNW links via thenextweb.com/latest/page/N). Fetch articles in parallel with '&' + wait; never run bare 'python -' with an empty heredoc (hangs). Nature worked with nat.py.
 - Dec 21 run (No. 56): all 11 sections + 3 dossiers written, 0 fallbacks; Step 0 pulls brought nothing new. Monday arXiv listing rich (used 15 IDs). OpenAI EIM1 primary report readable with ex.py (openai.com/safety-alignment/misalignment-reports/...). Follow up: EIM1 full report (due 'within days'), Carroll thread; House vote on S.6088; Anthropic reply to Byrne (due Dec 22); Federal Register Entity List Dec 22; expert checks of Zeng/Astra Steiner proof vs Bardamov/Codex; Roger Hu Laver-table paper (arXiv ID not found); BSD Lean replay. Uncovered: Gurnee et al. 'J-space' Anthropic primary paper (not located); Decoder single agent vs multi-agent study (paywalled, find arXiv); Decoder OpenAI lenders; Wired 'too big to fire', data-centre backlash; Grist 130 DC gas plants (Tom's HW); UCSC MatMul-free LLM 2.5 W (Tom's HW); Lithuania €130M supercomputer, Amazon–X-energy 960MW SMR (DCD); techxplore AI hacking kits; FBI North Korea fake blockchain firm; Nature 'AGI coming: democratic reforms' (Client Challenge); LW 'Markets Prefer Extinction to Bankruptcy'; arXiv GEvol 2612.29820, NewsLabs 2612.30496, PhononAgent 2612.30066, Qusager 2612.29606, solution convergence 2612.30028. Workflow: scripts in AppData\Local\Temp\qia-1221 (same set; flt.py dates Dec 20–21; feeds.py/feeds2.py must be redirected to feeds.txt/feeds2.txt).
 - Dec 20 run (No. 55): all 11 sections + 3 dossiers written, 0 fallbacks; Step 0 pulls brought nothing new. Sunday: no new arXiv listing (leftover Dec 17 IDs used). OpenAI BSD drop found via dos.py (openai/math commit Dec 20 01:14Z) + Aaronson comment; only aggregator coverage so far (madrobot.blog SSL error, cellcog.ai, alphaxiv). Follow up: expert reactions/Lean comparator replay of BSD (family 386), Clay Institute comment; Anthropic reply to Byrne (due Dec 22); Mast export-bill vote Mon Dec 21; Federal Register Entity List Dec 22; Callender health; Anthropic logic-bug study primary (Decoder Dec 20 paywalled: simple agents beat analysis tools, bugs in macOS/Linux/rustc/Caliptra); Rattle GitHub repo URL. Uncovered: China WAICO council in Shanghai (Decoder Dec 20); Roger Hu AI-assisted Laver-table independence paper (arXiv ID not found); Commvault PQ interview (TNW); THN Google Linux kernel flaw, fake Meta Muse apps; Konami breach; EFF AI-free extension; Semafor frontier-lab financial distress playbook; LW 'Don't Starve Yourself to Stop AI', 'Fear and hate impair truth-seeking'; Guardian family safe word vs AI voice scams. Workflow: scripts in AppData\Local\Temp\qia-1220 (same set; flt.py dates Dec 19–20).

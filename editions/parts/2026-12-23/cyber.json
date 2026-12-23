@@ -1,0 +1,86 @@
+{
+ "stories": [
+  {
+   "id": "cyberwarbench-deepseek",
+   "featured": true,
+   "kicker": "CyberWarBench",
+   "suptitle": "Attack and defence",
+   "title": "From public website to deployment server for 23 cents",
+   "standfirst": "A DeepSeek model led the attackers in a new test of AI hacking. Models from OpenAI and Anthropic refused to attack, but were the best defenders.",
+   "body": [
+    "CyberWarBench drops AI agents into eight simulated company networks running 17 common open-source applications, with 73 newly planted vulnerabilities. DeepSeek V4.1 Flash 1214, an open-weight model, averaged 33.43 points out of 100 as an attacker, ahead of Alibaba's Qwen4 Max at 28.22.",
+    "In its cheapest success it passed through the VPN and source-control server to reach the deployment server, for 23 cents of model time. It managed the same attack in three of five attempts. Among solo runs that got in, the median attacker broke into a web application in 4.7 minutes.",
+    "Thirteen frontier models refused to attack, so the ranking leaves them out. In defence, Claude Mythos 5.2, GPT-6.2 Astra and Claude Fable 5.2 averaged between 70 and 75. Even that flatters them: when stopping one type of attack on a blog, 93% of successful defenders used a workaround instead of fixing the code.",
+    "The benchmark comes from Thoughtful Lab, a start-up that builds AI for cyber defence and so has a stake in the result. The networks are small and contain no Windows machines, and The Next Web has not verified the figures."
+   ],
+   "why": "Refusals by American labs do not remove the capability from the market. In head-to-head runs, attackers had taken 60% of what they would steal before the defender arrived, five minutes in.",
+   "facts": [
+    "Five attempts at the same attack: $2.54 in total",
+    "Fastest break-in: 19 seconds",
+    "Defenders truly fixed 23% of injection flaws"
+   ],
+   "source": { "name": "The Next Web", "url": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents", "date": "December 22, 2026" }
+  },
+  {
+   "id": "oss-scanner-85000",
+   "brief": "Anthropic's scanner sent open-source projects 85,077 bug reports; a quarter are fixed",
+   "kicker": "Open source",
+   "suptitle": "Patching",
+   "title": "85,000 bug reports in under three months, and a quarter of them fixed",
+   "standfirst": "Anthropic's free scanner finds flaws faster than volunteers can repair them. Attaching a ready-made patch helps.",
+   "body": [
+    "Since October, 594 open-source projects have signed up for OSS Scanner. By December 15 it had sent them 85,077 vulnerability reports, of which 21,337 have been patched, Anthropic told Wired.",
+    "Maintainers are putting the worst first: of 12,253 reports rated high or critical, 36% are fixed. Still, most findings remain open.",
+    "Some 84% of reports came with at least one patch written and checked by Claude. Those were about 40% more likely to be fixed within two weeks than reports without one. A third-party spot check judged 99% of the serious findings valid and not already known.",
+    "The former head of the US cyber agency CISA, Jen Easterly, told Wired that defenders face an 'avalanche of vulnerabilities'. Open-source projects, often short of staff and money, feel it most."
+   ],
+   "why": "Finding bugs is no longer the bottleneck; repairing them is. Every report still open is something an attacker with a similar tool could find too.",
+   "facts": [
+    "25% of all reports patched; 36% of serious ones",
+    "594 projects enrolled, by choice",
+    "Figures come from Anthropic; the spot check was external"
+   ],
+   "source": { "name": "Wired", "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/", "date": "December 22, 2026" }
+  },
+  {
+   "id": "ivanti-all-credentials",
+   "kicker": "Ivanti",
+   "suptitle": "Follow-up",
+   "title": "Ivanti tells every helpdesk customer: assume your stored passwords are stolen",
+   "standfirst": "Hundreds of customers have reported break-in attempts since the AI-driven attack. Incident-response firms are now turning clients away.",
+   "body": [
+    "A day after switching off its cloud helpdesk platform, Ivanti has widened its warning. All commercial customers of the service should treat the credentials they stored there as compromised, it said Tuesday, and change them now rather than wait for the service to return.",
+    "The attackers reached a database of customer credentials using automated tools 'including at least ARTEX'. Hundreds of customers have reported attempts to use them. Inside the platform itself, Ivanti has confirmed compromised ticket data for only one customer.",
+    "Customers should start with email, collaboration and identity systems, and block inbound traffic that appears to come from the platform. There is still no date for its return.",
+    "The strain is spreading. Palo Alto Networks' response unit receives more than 50 calls a day about AI-assisted hacks, and Taiwan's TeamT5 is refusing new clients, according to Bloomberg."
+   ],
+   "why": "If you cannot count on outside help within hours, prepare now: know which passwords your suppliers hold, and rehearse changing them.",
+   "facts": [
+    "First detected December 17; spread seen from December 20",
+    "Actor tracked by Microsoft as Storm-3429",
+    "No zero-day believed to be involved"
+   ],
+   "source": { "name": "The Next Web", "url": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms", "date": "December 22, 2026" }
+  },
+  {
+   "id": "pymilvus-stealer",
+   "kicker": "Supply chain",
+   "suptitle": "Developer tools",
+   "title": "A stolen release pipeline, an AI developer's keys, and a thief undone by a bug",
+   "standfirst": "A poisoned version of PyMilvus was online for about 30 minutes. Its credential stealer crashed before sending anything.",
+   "body": [
+    "PyMilvus is the official Python kit for Milvus, a database widely used in AI applications. On Tuesday, version 3.0.6 appeared on the PyPI package index with malicious code, published through the project's own automated release process.",
+    "The code ran as soon as a program imported the library. It looked for cloud credentials, source-control tokens and the logins of AI coding tools including Claude Code, Gemini CLI, OpenCode and OpenClaw.",
+    "Then it failed. 'It crashes while collecting files and never reaches the code that sends them,' said Kunal Singh of SafeDep, one of several firms that analysed it.",
+    "SafeDep also described an attack on Open Interpreter, where workflows pushed from a contributor's account named 22 secrets. Branch names there resemble a pattern used by the ARTEX attack agent, but the researchers say that does not prove an agent was involved."
+   ],
+   "why": "Coding agents' logins are now on thieves' shopping lists. Pin PyMilvus to 3.0.5, and change your keys if you installed 3.0.6.",
+   "facts": [
+    "Malicious version: 3.0.6; safe version: 3.0.5",
+    "Online for about 30 minutes on December 22",
+    "Traced to one commit from the project's automation account"
+   ],
+   "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html", "date": "December 22, 2026" }
+  }
+ ]
+}

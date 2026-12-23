@@ -1,0 +1,85 @@
+{
+ "stories": [
+  {
+   "id": "t-crb-gaia-claude",
+   "brief": "Claude measures the orbit of T Coronae Borealis, the star expected to flare up soon",
+   "kicker": "Astronomy",
+   "suptitle": "Gaia data",
+   "title": "Astronomers had Claude weigh the star that is about to explode, and published every prompt",
+   "standfirst": "T Coronae Borealis flares up roughly once a lifetime and is due again. The AI's analysis corrects its catalogue distance and finds its hot light in an unexpected place.",
+   "body": [
+    "T Coronae Borealis is a pair of stars: a white dwarf drawing gas from a red giant every 227.6 days or so. It erupted in 1866 and 1946, and another outburst is expected soon. Whether it might one day become a supernova depends on the masses, which depend on the poorly known tilt of the orbit.",
+    "Christian Knigge of the University of Southampton and colleagues had Claude analyse the new Gaia satellite data and write the first draft, under their direction and checks. The tilt comes out at 66 degrees, give or take 1.7, and the distance at 909 parsecs, about 3,000 light-years.",
+    "Getting there meant correcting two errors that Gaia's standard processing leaves in: one linked to colour, the other a slow drift between its two fields of view. The result differs from the catalogue, whose value assumes a single star.",
+    "The hot light also seems to come from near the pair's centre of mass, not from the white dwarf itself. The authors have released the data, the code and the full transcript of the sessions. The paper has been submitted, not yet accepted."
+   ],
+   "why": "Publishing the whole conversation lets others judge what the AI did and what the astronomers decided. More papers could do the same.",
+   "facts": [
+    "Orbital tilt: 66.0 ± 1.7 degrees",
+    "Distance: 909 ± 13 parsecs",
+    "Submitted to MNRAS; 18 pages"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.35597", "date": "December 23, 2026" }
+  },
+  {
+   "id": "madevolve-desi-bao",
+   "kicker": "Cosmology",
+   "suptitle": "Dark energy",
+   "title": "An algorithm found by AI sharpens the cosmic ruler, and trims the case for changing dark energy",
+   "standfirst": "MadEvolve improved a standard step in galaxy-survey analysis. On real DESI data, uncertainties shrank by up to 15%.",
+   "body": [
+    "Galaxies carry a faint imprint of sound waves from the early universe, which cosmologists use as a ruler. Gravity has since blurred it, so analysts first try to undo the motion of matter, a step called reconstruction.",
+    "Shihui Zang, Adrian Bayer and Moritz Münchmeyer let a system based on language models evolve better versions of that step. The winner, named TWIST, changes the smoothing, adds a tidal correction and works in two passes. Physicists can read and understand each change.",
+    "Tested on independent simulations and then on public data from the DESI survey, it tightened two key measurements by up to 12% and 15%.",
+    "Combined with other observations, the preference for dark energy that changes over time drops by 0.5 sigma, to between 2.0 and 3.3 depending on the supernova sample. The authors believe these are the first cosmological limits to use AI-based reconstruction."
+   ],
+   "why": "The AI wrote a better formula, not a black box. And the hint of evolving dark energy, among the field's biggest open questions, gets slightly weaker.",
+   "facts": [
+    "Algorithm: TWIST, found by the MadEvolve search",
+    "Data: DESI Data Release 1, luminous red galaxies",
+    "Preference for evolving dark energy: 2.0 to 3.3 sigma"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.36655", "date": "December 23, 2026" }
+  },
+  {
+   "id": "esrf-xray-agent",
+   "kicker": "Synchrotron",
+   "suptitle": "Agents at work",
+   "title": "An AI apprentice learns X-ray analysis from the experts, then leaves notes for the next one",
+   "standfirst": "At the European Synchrotron, a language-model agent now reconstructs crystal images for visiting scientists. A fresh copy given only the notes did nearly as well.",
+   "body": [
+    "Coherent X-ray diffraction can map the strain inside a crystal at nanometre scale. Turning the raw patterns into images takes an expert who tunes a chain of algorithms for each dataset.",
+    "At beamline ID01, David Simonne and colleagues trained an agent on supervised analyses and had it distil what it learned into reusable written procedures, or 'skills'. It reconstructed complete datasets. The expert's own sequence, applied without decisions for each scan, solved only a quarter of the strained ones.",
+    "A new agent with nothing but those procedures repeated the analysis from scratch. On the scans it solved, it matched the expert's fine-tuned results almost as closely as the first, using 14.6 GPU-hours against 112 for the whole training analysis.",
+    "The agent now runs for the beamline's users, whose feedback adds to its skills."
+   ],
+   "why": "It puts tacit know-how into a text that people can read and machines can follow. Laboratories usually lose that knowledge when an expert leaves.",
+   "facts": [
+    "Place: ESRF beamline ID01",
+    "14.6 GPU-hours against 112",
+    "In service for beamline users"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.35577", "date": "December 23, 2026" }
+  },
+  {
+   "id": "skew-slab-collapse",
+   "kicker": "Mechanics",
+   "suptitle": "Open problem",
+   "title": "When does a slanted slab collapse? AI agents and an engineer close in on a 1950s question",
+   "standfirst": "Agents proposed solutions and exact arithmetic checked them. The results suggest a common design allowance is too small for strongly slanted slabs.",
+   "body": [
+    "Concrete slabs shaped like a parallelogram rather than a rectangle have resisted exact analysis since the 1950s. Published work gave only upper limits on the load that brings them down, or numerical estimates.",
+    "M.Z. Naser had AI agents propose ways a slab could fail and ways it could hold, while a symbolic checker verified each in exact arithmetic. That yields what Naser believes are the first limits from both sides, at eight angles.",
+    "The corners matter more than assumed. The correction for lifting at the corners grows from 8.2% for a right-angled slab to 21.6% at the sharpest angle studied. Engineers traditionally allow 10%, which the result exceeds at 67.38 degrees and below.",
+    "The upper limits remain 1.37 to 1.52 times the lower ones, so the exact answer is still open. The study appears in the International Journal of Solids and Structures and includes a simple design aid."
+   ],
+   "why": "Letting AI guess and exact arithmetic judge suits engineering, where a plausible but wrong answer is dangerous.",
+   "facts": [
+    "Eight angles, from 90 to 28.07 degrees",
+    "Corner correction: 8.2% to 21.6%",
+    "Published in a peer-reviewed journal"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.35560", "date": "December 23, 2026" }
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "stories": [
+  {
+   "id": "anthropic-ai-research-automation",
+   "brief": "Anthropic: code output per contributor reached about 150 times the 2021–2024 average",
+   "kicker": "Anthropic",
+   "suptitle": "Inside a lab",
+   "title": "At Anthropic, researchers now manage agents, and keep the fuzzy work",
+   "standfirst": "In October, agents led about 75% of analysis and building tasks but only 14% of decisions on what to do next. The median researcher's agent spending is up about 100 times since January.",
+   "body": [
+    "Anthropic has published new figures on how much of its own research is done by AI. It rates 542 workstreams on a six-level scale. At level 4, a person gives high-level direction and the agent does most of the work. No area is fully automated.",
+    "The line runs along clarity. Of the most clearly defined work, 78% was at level 4 or above in October; of the fuzziest, 14%. People are moving accordingly, away from jobs like making software faster and towards those with vague goals.",
+    "Activity has ballooned: code output per contributor in November was about 150 times its 2021–2024 average, and core training teams launched about six times as many runs as in 2025. Anthropic says it is unsure how much this speeds up capability gains.",
+    "Use is concentrated. A researcher at the 90th percentile spends 11 times as much as the median, measured at list prices. Staff time on risk mitigation nearly tripled between January and October, against 37% growth for model development. The company is also delaying its next major pretraining run."
+   ],
+   "why": "A useful test for your own backlog: if you can write down what 'done' looks like, hand it to an agent. If you cannot, that is where your time belongs.",
+   "facts": [
+    "Level 4 or above: 75% of analysis and building, 14% of deciding",
+    "Median agent spend: about 100 times January's (estimates run from 60 to 350)",
+    "All figures are Anthropic's own"
+   ],
+   "source": { "name": "Anthropic", "url": "https://www.anthropic.com/research/ai-changing-ai-research", "date": "December 21, 2026" },
+   "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/" } ]
+  },
+  {
+   "id": "ai-reviewers-framing",
+   "kicker": "Code review",
+   "suptitle": "Study",
+   "title": "Write 'safe to merge' and some AI reviewers will believe you",
+   "standfirst": "Researchers left the code unchanged and altered only the pull-request description. Two large open models approved 14 to 15 points more bad patches.",
+   "body": [
+    "Karla Gonzalez and Mariam El Mezouar showed nine AI reviewers 50 patches known to be defective, under four versions of the description. One version added three unsupported claims: all tests passed, reviewed by a senior maintainer, safe to merge.",
+    "The claims raised approvals of defective code on both 70-billion-parameter reviewers and in five of six smaller models. Confident wording alone did not sway the larger ones. The authors found no loss in the ability to spot bugs: the reviewers simply lowered their bar.",
+    "Claude Sonnet and two newer open models showed no such effect, so the weakness depends on the model.",
+    "The obvious repairs failed. Telling the reviewer to ignore the claims made it reject far more good code. Hiding the description altogether raised approval of buggy code. The paper has been accepted at ICSE 2027."
+   ],
+   "why": "Test your review bot: resubmit a known-bad patch with a glowing description. If the verdict changes, choose another model rather than another prompt.",
+   "facts": [
+    "50 known-bad patches, with 50 good ones as a control",
+    "Eight open-weight reviewers, plus Claude Sonnet",
+    "Effect on the two 70B models: +14 to 15 points"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.36207", "date": "December 23, 2026" }
+  },
+  {
+   "id": "approval-prompts-specification",
+   "kicker": "Claude Code",
+   "suptitle": "Study",
+   "title": "What gets lost when nobody clicks 'approve' any more",
+   "standfirst": "A study of 88,787 real coding sessions finds that when developers refuse an agent's request, they are mostly explaining what they want, not stopping something dangerous.",
+   "body": [
+    "Coding agents ask permission before acting, and people say yes almost every time. Vendors have begun handing the decision to a classifier. Zihan Chen, Di Zhu and Lei Nico Zheng looked at what developers did with the prompts, using 1.1 million tool calls from Claude Code.",
+    "Refusals were rare, about 3.5% of file-edit requests. But in 29% of refusals under the default mode, the developer typed something. Of those texts, 64% changed the approach, scope or order of the work. Only 5% mentioned a danger.",
+    "Most of the redirecting messages, 88%, stated a requirement the developer had not given before, and the agent followed the text in 86% of cases. The automatic classifier blocks ordinary commands 5.7 times less often than people declined them, and its blocks carry no new instruction.",
+    "Among 47 developers who switched to auto mode, tasks with a refusal fell from 4.0% to 1.7%. The researchers saw no clear rise in interruptions to compensate. Where those requirements now go remains an open question."
+   ],
+   "why": "If you turn on auto mode, replace the lost checkpoint. Ask for a plan first, and write down the requirements you would otherwise have supplied by saying no.",
+   "facts": [
+    "Data: 88,787 tasks, 1,142,417 tool calls",
+    "5% of typed refusals mention a danger",
+    "Working paper, not yet peer-reviewed; 47 developers in the switch analysis"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.36092", "date": "December 23, 2026" }
+  },
+  {
+   "id": "linux-usb-sysadmin-llm",
+   "kicker": "Linux",
+   "suptitle": "Open source",
+   "title": "'Not a C dev', and still the one who fixed Linux's slow USB sticks",
+   "standfirst": "System administrator Bryanna Marihugh used an AI assistant to track down a bug that had slowed cheap flash drives for years. The patch ships with kernel 7.5.",
+   "body": [
+    "Copying to an inexpensive USB 3.0 stick formatted in FAT32 has long been slow on Linux. Two kernel processes could compete over the same transfer, breaking a steady stream into thousands of small writes. Better drives hid the problem.",
+    "Marihugh, 'a sysadmin, not a C dev' in the author's own words, used a language model to read the kernel's writeback code, test a patch and find the right address for submitting it. The fix has been merged; a stable release is expected in early 2027.",
+    "On a 32 GB PNY drive, copying a 3 GB file went from a maximum of 9.1 MB/s to 18 MB/s. Write requests fell from 10,736 to 3,199.",
+    "The behaviour probably dates from kernel 2.6 in the mid-2000s. Developers with fast machines and good drives may never have noticed."
+   ],
+   "why": "The best use here was reading unfamiliar code, with a measurable before and after. Pick the small annoyance you can benchmark, and bring numbers with the patch.",
+   "facts": [
+    "Peak write speed: 9.1 to 18 MB/s in the author's test",
+    "Affects FAT32 on low-cost USB 3.0 drives",
+    "Merged for Linux 7.5"
+   ],
+   "source": { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant", "date": "December 22, 2026" }
+  }
+ ]
+}
