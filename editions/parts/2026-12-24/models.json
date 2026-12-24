@@ -1,0 +1,81 @@
+{
+ "stories": [
+  {
+   "id": "gpt-ada-animation",
+   "kicker": "OpenAI",
+   "suptitle": "Voyager",
+   "title": "GPT-Ada makes an animated film in code, and lets the artist change every bolt",
+   "standfirst": "OpenAI's restricted model does not paint video frames. It writes programs that build a 3D world, so a human can go back and move the camera or loosen a scarf.",
+   "body": [
+    "Most video generators hand back a finished clip. OpenAI's new preview of GPT-Ada shows another route: the model writes code and drives professional 3D tools to create characters, sets and camera moves, each of which stays editable. OpenAI says the short films were 'created by humans' using the model.",
+    "The examples lean on physics. For one scene GPT-Ada set the forces acting on a scarf and let a simulation carry the cloth until it catches on a goat's horns. For another it simulated underwater currents across 9 million grid cells to work out how bubbles move behind a lift. A falling raindrop was computed at a resolution of 0.14 millimetres.",
+    "Because the result is a world and not a recording, it can be reused. OpenAI says it has turned the setting of one animated film into a playable game in which players explore beyond the original story.",
+    "Few people can try it. GPT-Ada is available only to selected companies and research organisations through the Voyager programme announced on Monday. The post gives no price, release date or production cost, and the showcase is OpenAI's own."
+   ],
+   "why": "Editable scenes answer the main complaint professionals have about AI video, which is that you cannot fix one detail without rolling the dice on the whole shot.",
+   "facts": [
+    "Output: code and 3D scenes, not generated video frames",
+    "Access: selected partners only, through OpenAI Voyager"
+   ],
+   "source": { "name": "OpenAI", "url": "https://openai.com/index/animating-worlds", "date": "December 23, 2026" }
+  },
+  {
+   "id": "gemini-4-medicine",
+   "kicker": "Google",
+   "suptitle": "Medicine",
+   "title": "Gemini 4 leads Google's medical tests on price as well as score, and still makes things up",
+   "standfirst": "In an evaluation by Google's own researchers, the four Gemini 4 models beat Claude Opus 5.5 and GPT-6 Astra on 10 of 12 benchmarks. Audits of real projects found errors.",
+   "body": [
+    "Google tested its Gemini 4 family on 11,359 medical tasks, from scanned charts and imaging to telehealth conversations and live hospital software, against Claude Opus 5.5 and GPT-6 Astra. No model was specially trained for medicine.",
+    "Gemini came first on 10 of 12 benchmarks at its highest effort setting. The bigger claim is about cost. The top model, Neon, had the best average at an estimated 2.6 times less than Opus 5.5, the strongest outside model. The smaller Helium matched Opus 5.5's accuracy for 6.1 times less.",
+    "Six case studies with partners covered drug design, genomics, hospital records and prescribing. Gemini sped up the work and caught prescribing errors and contradictions in the data. But audits afterwards found factual mistakes and gaps in planning, and the authors conclude that clinicians must check sources.",
+    "The paper is a preprint written by the maker of the winning model. It compares against rivals' models from before this week's Claude Opus 5.6 release."
+   ],
+   "why": "For hospitals, a sixfold price gap at equal accuracy may matter more than the top score. Independent testing should come first.",
+   "facts": [
+    "12 benchmark suites, 11,359 tasks, three effort levels",
+    "Models tested: Gemini 4 Neon, Carbon, Helium and Hydrogen",
+    "Costs are estimates based on API prices"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38225", "date": "December 23, 2026" }
+  },
+  {
+   "id": "agent-venus-safe-agents",
+   "kicker": "Agent-Venus",
+   "suptitle": "Efficient agents",
+   "title": "A pair of small agents trained to know when they are not allowed",
+   "standfirst": "The Agent-Venus team says teaching limits alongside skills avoids the usual trade between a capable agent and a cautious one.",
+   "body": [
+    "Agents that act in the real world tend to come in two kinds: able but reckless, or safe and forever refusing. A technical report introduces two mixture-of-experts models, Agent-Venus-125B and Agent-Venus-35B, that are meant to escape the choice.",
+    "The method is to vary the same training task. The agent meets one environment with different user intentions, evidence and permissions, and must learn when to finish the job and when to stop. Failures feed back into new training environments.",
+    "The larger model activates only 6 billion parameters at a time. Its makers say it beats the models they compared on 18 of 20 capability benchmarks, and uses fewer tokens than the model it was built from on 12 of 16. They also claim the best results on a set of ten agent-safety tests.",
+    "All of these numbers come from the team itself. The report says the supporting software runs on domestic AI accelerators."
+   ],
+   "why": "Permission is a skill that can be trained, not only a filter added afterwards. If outside tests agree, that is useful to anyone deploying agents on a budget.",
+   "facts": [
+    "125B total / 6B active, and 35B total / 3B active",
+    "Up to 61.7% fewer generated tokens than its base model",
+    "256,000-token context; handles images as well as text"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.39625", "date": "December 23, 2026" }
+  },
+  {
+   "id": "chatgpt-layered-audio",
+   "kicker": "ChatGPT",
+   "suptitle": "New feature",
+   "title": "ChatGPT learns to mix rain, creaking doors and a narrator",
+   "standfirst": "Paying users can now ask for sound effects, instrumental music and speech in layered stereo tracks. Songs and voice clones are off the menu.",
+   "body": [
+    "ChatGPT and Codex can now build a soundtrack from a description. You say what you want to hear and when it should come in, and the tool layers effects, ambience, instrumental music and speech in stereo. A follow-up message changes the volume or the timing.",
+    "The limits are strict. It does not make standalone songs, singing or lyrics, and will not imitate a named artist. Speech uses synthetic voices only, with no cloning. You cannot upload a recording to edit or use as a reference.",
+    "The feature is rolling out worldwide on the web and desktop for all paid plans, within usage limits. In ChatGPT it needs the 'Work' mode. It is not yet available through the API."
+   ],
+   "why": "It is aimed at people who already make videos, animations or games in ChatGPT and Codex and need sound under them, not at musicians.",
+   "facts": [
+    "Paid plans only, web and desktop",
+    "No singing, no artist imitation, no voice cloning"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/", "date": "December 23, 2026" }
+  }
+ ]
+}

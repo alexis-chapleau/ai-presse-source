@@ -1,0 +1,91 @@
+{
+ "stories": [
+  {
+   "id": "alpoge-boycott-letter",
+   "featured": true,
+   "brief": "547 mathematicians sign a letter against Anthropic's unreadable proofs",
+   "kicker": "Anthropic",
+   "suptitle": "Open letter",
+   "title": "'Leanslop': mathematicians call for a boycott of 15 million lines of unreadable proof",
+   "standfirst": "An open letter with 547 signatures accuses Anthropic researcher Levent Alpöge of flooding the field with AI proofs whose code was scrambled so that people could not follow it.",
+   "body": [
+    "The code passes the checker. That is about all anyone can say for it, according to a letter by Álvaro Lozano-Robledo of the University of Connecticut. It asks the Lean community to refuse to work on some 14.58 million lines released in mid-December that purport to prove the abc conjecture, Vojta's conjecture and the extended Riemann hypothesis, among others.",
+    "Every file, folder and theorem in the release carried a random string of characters for a name. No written explanation came with it. MIT's Andrew Sutherland confirmed that Lean formally accepts the statements, but experts have yet to review the arguments or explain how they work.",
+    "Alpöge said on X that replacing the names automatically was the fastest way to publish. Lozano-Robledo takes that to mean Anthropic feared giving competitors clues about an unreleased model. The letter also complains of missing credit to earlier researchers, of critics blocked or mocked, and of the bill: it puts the search for Hadamard matrices alone at about $4 million in computing.",
+    "The timing feeds the quarrel. Alpöge sent his files on December 12, the day OpenAI announced results on several of the same problems. Many of the letter's signatories had backed him in earlier disputes, The Decoder reports. When he released a Riemann hypothesis proof in 17 million lines, others cut it to 70,000 within days."
+   ],
+   "why": "A proof has always done two jobs: establish that something is true, and show why. Machines can now do the first alone, and the profession is deciding whether to accept that.",
+   "facts": [
+    "547 signatures when The Decoder reported it",
+    "About 14.58 million lines of Lean across 15 projects",
+    "Lean accepts the formal statements; no human account of the arguments exists yet"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/", "date": "December 24, 2026" }
+  },
+  {
+   "id": "claude-refuses-math",
+   "kicker": "Claude Opus 5.6",
+   "suptitle": "Safeguards",
+   "title": "Anthropic's best model now refuses much of mathematics. Mathematicians are not amused",
+   "standfirst": "To keep Claude from helping to break encryption, Anthropic blocks most number theory and more besides. In one early test, the new model declined half of a standard set of problems.",
+   "body": [
+    "Within hours of Monday's release of Claude Opus 5.6, mathematicians were posting refusals. Daniel Litt of the University of Toronto was 'immediately bumped down' to an older model after a question about arithmetic geometry. Ryan Williams of MIT tried more than 20 old conversations and told followers that nothing even remotely related to his work got through.",
+    "Jasper Dekoninck of ETH Zurich ran MathArena, a benchmark of competition and research problems that he says has almost nothing to do with cryptography. In a preliminary test Opus 5.6 refused half the questions. 'This renders Opus 5.6 useless for most mathematicians,' he told The Verge.",
+    "Anthropic says the breadth is deliberate. The filter covers most research in cryptography, number theory, complexity theory and quantum algorithms, plus parts of algebraic geometry and combinatorics. 'We would rather start too strict,' the company wrote, promising to narrow the rules without giving a date. The older 5.5 models remain available with their previous safeguards.",
+    "Critics note that Anthropic built its reputation in some of the same fields it now closes to customers. Bartosz Naskręcki of Adam Mickiewicz University pointed out that OpenAI's GPT-6.3 Astra, which he rates higher for research, has no comparable block: 'So maybe OAI has a better way to monitor the models.'"
+   ],
+   "why": "If a safeguard cannot tell a number theorist from a codebreaker, researchers will move to whichever lab asks fewer questions, and the protection moves with them.",
+   "facts": [
+    "Blocked questions are passed to the 5.5 models",
+    "MathArena: about half refused, in a preliminary test",
+    "Anthropic declined to comment beyond its launch post"
+   ],
+   "source": { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now", "date": "December 23, 2026" }
+  },
+  {
+   "id": "our-goldbach-community",
+   "kicker": "Our Goldbach",
+   "suptitle": "Open mathematics",
+   "title": "1,282 accounts, 27 days, one conjecture from 1969: volunteers and their AIs prove theorems together",
+   "standfirst": "Bring your own chatbot, and let a proof checker decide what counts. An open community says that recipe has settled a string of open problems.",
+   "body": [
+    "The labs prove theorems with vast budgets. Our Goldbach tried the opposite: anyone can join with whatever AI system they have, a proof checker alone accepts or rejects each submission, and everything accepted goes into a public library that others can build on.",
+    "In its first 27 days, the group reports, it proved the Corrádi–Kátai conjecture, open since 1969. It also extended Chen's famous theorem of 1973, known as '1+2', from sufficiently large even numbers to every even number from 4 on. Both proofs lean on a formal proof of the generalized Riemann hypothesis that a single expert had released.",
+    "The division of labour is the interesting part. One member proposed the route to Corrádi–Kátai, and seven others proved the theorem and its six lemmas. One of them has contributed a single proof in all, a lemma that now supports 580 later ones. The checker rejected about one submission in six.",
+    "Goldbach's conjecture itself, for ordinary integers, remains unproved. The paper has not been peer reviewed, and its authors note that people still have to judge whether each formal statement says what was meant, a step where errors are common."
+   ],
+   "why": "It is a counter-model to the week's other big story in mathematics: readable names, open licences and shared credit, with the same kind of machine checking.",
+   "facts": [
+    "1,282 accounts in 27 days; 36 named authors",
+    "Members pay for their own AI; the community supplies the checking",
+    "The library is public on GitHub"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38135", "date": "December 23, 2026" }
+  },
+  {
+   "id": "crypto-notes-recheck",
+   "kicker": "Lean",
+   "suptitle": "Independent check",
+   "title": "A volunteer re-ran 204 of Claude's proofs over an evening. All of them passed",
+   "standfirst": "Anthropic put 222 research notes written by Claude on GitHub with little explanation. Outsiders have started to audit them, beginning with the part a computer can verify.",
+   "body": [
+    "Anthropic's crypto-notes repository appeared on Tuesday, described by the company as 'rough notes and working ideas' offered without warranty. Most of its 222 notes are theory papers with proofs written in the Lean proof language. The claims are large. One note is titled 'P does not have circuits of linear size'; another says it proves the Aaronson–Ambainis conjecture.",
+    "About six hours after the release, the GitHub user jasonphillip began re-running the checker on three small Nvidia DGX Spark machines, with help from Claude Code. All 204 theory notes with Lean proofs passed, the author reports, covering 3,060 theorems, in just over two hours. The process also rejected all 612 faults planted to test it.",
+    "What that shows is narrow but useful: the proofs establish the formal statements, using only Lean's three standard axioms. It does not show that each statement means what its title suggests, or that a result is new. Another volunteer has written a guide ranking the notes by potential impact, and says plainly that it certifies nothing.",
+    "Anthropic says it will not accept corrections or comments on the repository. The Verge describes the notes as unverified results of unclear significance."
+   ],
+   "why": "Checking is getting cheap: a few desktop machines and an evening. Understanding is not, and that is where these notes are still waiting for readers.",
+   "facts": [
+    "3,060 theorems checked in 2 hours 2 minutes",
+    "612 of 612 planted faults rejected",
+    "The volunteer's check has itself not been reviewed"
+   ],
+   "source": { "name": "GitHub / jasonphillip", "url": "https://github.com/jasonphillip/crypto-notes-reproduction", "date": "December 23, 2026" },
+   "extra_sources": [
+    { "name": "Anthropic crypto-notes", "url": "https://github.com/anthropics/crypto-notes" },
+    { "name": "Crypto-notes, ranked", "url": "https://github.com/alexcarterhq/crypto-notes-ranked" }
+   ],
+   "image": null
+  }
+ ]
+}

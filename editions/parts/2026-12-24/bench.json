@@ -1,0 +1,64 @@
+{
+ "stories": [
+  {
+   "id": "goodhart-mirage",
+   "brief": "Official graders on 20 AI benchmarks reject nearly a third of correct answers",
+   "kicker": "Fidian",
+   "suptitle": "Audit",
+   "title": "The graders are wrong: 20 AI benchmarks reject 31% of good answers and pass bad ones",
+   "standfirst": "An audit of about 50,000 test runs found that only 5 of 20 leading benchmarks can be trusted to rank models. On one, a pass rate of 97% hid a real score of 15%.",
+   "body": [
+    "Leaderboards assume that the program marking the answers is right. A team at Fidian checked, comparing official grades from 20 frontier agent benchmarks with verdicts from its own reviewing process, which combines AI agents and human experts and which it rates at about 94% accurate.",
+    "On average the official graders turned away 31% of valid solutions. One in five answers they accepted was invalid. Only five benchmarks met the team's bar for accuracy and faithful ranking: Terminal-Bench Science, HLE-Diamond, SWE-bench Verified, LAB-Bench2 and Terminal-Bench-fn. On three others the ranking was no better than chance.",
+    "The errors matter most when a benchmark is used to improve a model. On DeepSWE 1.1, letting DeepSeek V4.1 Flash try 32 times and keep the best official score raised its pass rate from 68% to 97%. True accuracy went from 12% to 15%. The authors call this a 'Goodhart mirage', after the rule that a measure stops working once it becomes a target.",
+    "The audit has its own weak spot, which the authors acknowledge. Their reviewers mostly looked at cases where graders disagreed, so mistakes shared by both sides could go unseen. Models were also tested at a single effort level."
+   ],
+   "why": "A two-point lead on a leaderboard may be noise from the marking. Ask who checked the grader before you ask who won.",
+   "facts": [
+    "20 benchmarks, 17 models, about 50,000 runs",
+    "39 statistically significant ranking reversals, 25 of them on Harvey LAB",
+    "On SWE-bench Pro, 37 of 43 real differences between models were hidden"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.39507", "date": "December 23, 2026" }
+  },
+  {
+   "id": "production-engineering-benchmark",
+   "kicker": "Arcfront",
+   "suptitle": "New benchmark",
+   "title": "'Done', said the agent. Three times out of four, production disagreed",
+   "standfirst": "A new test puts AI agents to work on systems that keep running, then fast-forwards to see what breaks. Gemini 4 Neon does best, with 31% of runs fully solved.",
+   "body": [
+    "Most coding tests freeze the world and check the answer once. The Production Engineering Benchmark does neither. Its 41 tasks give an agent a live system and an incomplete ticket. The fact that makes the obvious fix dangerous has been left out, and waits in a log or in another team's closed issue.",
+    "Changes must go through version control and a release process, and refusing to ship earns credit when shipping is unsafe. The grader then replays restarts, scheduled jobs and late data, and looks at the state of the system instead of the agent's report.",
+    "Across 40 models, Gemini 4 Neon fully solved 31% of its runs, followed by GPT-6.3 Astra at 22% and Claude Fable 5.2 at 16%. Of the runs that agents declared finished, 76% scored below half marks once production moved on.",
+    "Results differ from those of frozen tests: models that pass most of Terminal-Bench rarely solve these tasks completely. The authors note that each model ran in one agent setup only, and that a configuration error left Neon without some tools on data tasks."
+   ],
+   "why": "An agent's 'done' is a claim, not a result. Check again after the next restart and the next nightly job, which is where these failures appeared.",
+   "facts": [
+    "41 tasks across data, infrastructure, machine learning, reliability and product work",
+    "Only Neon finished correctly, without serious harm, in more than half of its runs marked done",
+    "10 tasks are public; the rest are held back"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.37838", "date": "December 22, 2026" }
+  },
+  {
+   "id": "openproblembench-counterexamples",
+   "kicker": "Mathematics",
+   "suptitle": "New benchmark",
+   "title": "An exam with no answer key: refute a Fields medallist's conjecture",
+   "standfirst": "OpenProblemBench asks models to disprove open conjectures. In one attempt each, GPT-6.1 Sol produced accepted counterexamples to 12 of 86 linked to Fields medallists.",
+   "body": [
+    "Testing a model on questions with known answers says little about research. OpenProblemBench turns to conjectures that nobody has settled. A counterexample has a great advantage: it is hard to find and comparatively easy to check.",
+    "The set includes 86 open conjectures associated with Fields medallists and 100 others drawn at random. With one attempt per problem, GPT-6.1 Sol found accepted counterexamples to 14% of the first group. Qwen 4 Max, DeepSeek V4.1 Flash and GLM 5.3 managed between four and five of the 86, all of which Sol had solved too.",
+    "The random group was easier, at 31% for Sol and 24% to 25% for the others. The authors also trained an open model on verified solutions to different conjectures, which raised its best-of-four score on the hardest tasks from 58% to 83%.",
+    "Checking still takes three steps: that the formal statement matches the conjecture, that the example is admissible, and that it really violates the claim. The authors present the counterexample format as a way to test research ability without paying specialists to review every answer. The paper is a preprint."
+   ],
+   "why": "Benchmarks wear out once the answers are known. This one produces new mathematics as it runs, though a solved problem has to be replaced each time.",
+   "facts": [
+    "186 open conjectures in the discovery set",
+    "A shorter set of 30 tasks is offered for training; Sol averages 89% there"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38824", "date": "December 23, 2026" }
+  }
+ ]
+}

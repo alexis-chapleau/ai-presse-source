@@ -1,0 +1,87 @@
+{
+ "stories": [
+  {
+   "id": "fake-citations-nature",
+   "featured": true,
+   "kicker": "Cornell",
+   "suptitle": "Published in Nature",
+   "title": "128,000 references to papers that do not exist",
+   "standfirst": "That is how many citations invented by AI slipped into the research papers of 2025, a Cornell team estimates after checking 111 million references. Famous scientists get most of the undeserved credit.",
+   "body": [
+    "A citation is a promise that the reader can go and look. A study published Wednesday in Nature checked 111 million of them, from papers posted between 2020 and 2025 on arXiv, bioRxiv, SSRN and PubMed Central. References matching no known work were rare and steady until ChatGPT appeared in late 2022, then climbed, fastest in mid-2024.",
+    "Counting only the rise above the earlier level, the team puts the total for 2025 at about 128,000. It is an estimate and not a list of proven fakes. 'We were shocked by how prevalent this is,' said co-author Yian Yin.",
+    "The invented papers often bear real names. They tend to go to scholars who are already well known, and to men more than women. They are most common in computer science and the social sciences, and among small teams with few earlier papers.",
+    "They also seem to be a warning light. In a small sample of arXiv papers, 57% of those with an untraceable citation contained at least one substantive technical mistake, against 36% of the others. 'Once you have one visible bug in the paper, there may be 10 more invisible' ones suggested by AI, Yin said."
+   ],
+   "why": "Following up a paper's references takes minutes. A single one that leads nowhere is a reason to read the rest with more care.",
+   "facts": [
+    "An early draft in May gave a higher figure: 146,932",
+    "The ICLR conference rejected 648 submissions for 2026 after checking for invented citations",
+    "Paul Ginsparg, who created arXiv, is among the authors"
+   ],
+   "source": { "name": "The Next Web", "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study", "date": "December 23, 2026" },
+   "extra_sources": [
+    { "name": "Nature", "url": "https://www.nature.com/articles/s41586-026-11457-9" }
+   ]
+  },
+  {
+   "id": "blind-ai-reanalysis-166",
+   "brief": "Blind AI agents redo 166 studies: 92% were significant in print, 68% on a fresh look",
+   "kicker": "Social science",
+   "suptitle": "Replication",
+   "title": "AI redid 166 published studies without being told the answer. A quarter of the certainty vanished",
+   "standfirst": "Given only the hypothesis and the data, AI agents found significant results far less often than the original authors. Shown the paper first, they drifted back towards it.",
+   "body": [
+    "When researchers re-examine a published finding, they usually know what it was. A German-led team used AI agents to remove that hint. For each of 166 studies in the social and behavioural sciences, agents received the main hypothesis and the data, but nothing about the published method or result.",
+    "In the published papers, 92% of results passed the usual 5% threshold for significance. When agents did the analysis they thought most appropriate, 68% did. At the much stricter 0.1% level the gap disappeared, at 39% and 37%, so the strongest findings held up about equally often.",
+    "Then the agents were asked to argue. Told to look for support, they found it in 96% of cases. Told to look for contrary evidence, they overturned the significance of nearly all the findings, and in about a fifth of the studies produced a significant effect in the opposite direction. The data were the same throughout.",
+    "An AI judge from another developer, not told which analysis was the published one, ranked the agents' neutral versions above the originals. That verdict should be handled with care, since one AI was marking another. Agents given the original article moved closer to its estimates, which suggests that ordinary re-analyses may overstate how robust results are."
+   ],
+   "why": "The AI did not prove 166 papers wrong. It showed how much a result can depend on defensible choices, and offers a cheap way to print that range beside the headline number.",
+   "facts": [
+    "Five separate sessions per study",
+    "Significant at 5%: 92% published, 68% neutral, 96% when told to support",
+    "Preprint; not yet peer reviewed"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38654", "date": "December 23, 2026" }
+  },
+  {
+   "id": "bitter-lesson-retrosynthesis",
+   "kicker": "Chemistry",
+   "suptitle": "University of Bern",
+   "title": "Take away the chemistry software and the AI plans better chemistry",
+   "standfirst": "Two Bern researchers compared elaborate expert-built systems for planning drug synthesis with a bare coding agent. On strong models, the bare agent won.",
+   "body": [
+    "Working out how to make a molecule means reasoning backwards from the target to chemicals you can buy. AI systems for this are usually wrapped in layers of expert knowledge: search trees, libraries of reaction templates, repair loops. Alejandro Flores Sepúlveda and Jean-Louis Reymond asked whether the wrapping still helps.",
+    "Their agent, Freehand, had Python, a standard chemistry toolkit and a catalogue lookup, with no chemistry instructions. On 100 drug-like molecules never made before, its first suggestion was plausible 16 to 29 points more often than that of a leading tree-search system, at about a quarter of the cost.",
+    "The specialised tools failed in opposite ways. One threw away a good route on 10 of 100 targets and returned a bad one. The checker inside another accepted 89% of the bare agent's failed routes. Expert rules, in other words, were sometimes confidently wrong.",
+    "Nothing was tested in a laboratory; the routes were scored by software. The simple agent still makes chemical blunders, and a classical non-LLM search remains unbeaten for accuracy per dollar."
+   ],
+   "why": "It is another case of the 'bitter lesson': as models improve, hand-built expertise can turn from a help into a handicap. The missing piece is a reliable way to check the chemistry.",
+   "facts": [
+    "100 unsynthesised molecules, plus 100 clinical candidates and agrochemicals",
+    "Strong models only: with weaker ones the bare agent did poorly"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38860", "date": "December 23, 2026" }
+  },
+  {
+   "id": "alibi-ai-protein-detector",
+   "kicker": "Biosecurity",
+   "suptitle": "Proteins",
+   "title": "A detector tells proteins designed by AI from those made by evolution",
+   "standfirst": "ALIBI needs only the sequence. It could help companies that screen DNA orders notice designs that look like nothing in nature.",
+   "body": [
+    "Gene-synthesis firms screen orders by comparing them with known dangerous sequences. AI can now design proteins that work but resemble nothing on the list. Watermarks would help only if every designer used them, and many design tools are free and open.",
+    "Jonathan Ouyang's ALIBI looks for traces that the design tools leave behind. With one false alarm per hundred natural proteins, it flagged 98.8% and 97.5% of designs from two popular programs it had learned from. It also caught nearly all the designs from several related tools it had never seen.",
+    "Tested on proteins in the public structure database labelled as designed since 2022, at a much stricter setting, it found 63 of 66 and raised no false alarm on 225 natural ones. One family of generators, EvoDiff, was harder to detect.",
+    "Sequences that slipped past were also less likely to fold as intended: 23.5% kept the designed shape, against 66.4% of those flagged. The work is a single-author preprint, and being designed by AI does not make a protein dangerous. Many are made for medicine."
+   ],
+   "why": "It is a complement to existing screening, a flag for a closer look. Like any detector, it will be tested by people who try to evade it.",
+   "facts": [
+    "Works after the fact, without the designer's cooperation",
+    "At one false alarm per thousand, detection falls to 90.5% and 76.0% on the two main tools"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38435", "date": "December 23, 2026" }
+  }
+ ]
+}

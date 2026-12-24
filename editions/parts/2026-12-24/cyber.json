@@ -1,0 +1,86 @@
+{
+ "stories": [
+  {
+   "id": "download-sites-hijacked",
+   "brief": "One operator and an AI agent turned five popular download sites into malware traps",
+   "kicker": "Censys",
+   "suptitle": "Malware",
+   "title": "A few lines in Russian, and an AI agent poisons five download sites",
+   "standfirst": "Researchers found the attacker's own logs. They show an AI tool breaking into gaming and software sites, then swapping the downloads for malware.",
+   "body": [
+    "The instructions were short and the damage was wide. A Russian-language operator told an AI agent to replace the download links on a list of websites with an installer of their own. Five sites fell: Vimm's Lair, MyRealGames, Ziperto, Windows10Download and ETS2World. The wider effort targeted 36 domains.",
+    "The security firm Censys found out because the attacker left more than 3,060 files exposed on their own server, including the agent's logs and task records. The tool was PentestCode, an open-source framework for AI-driven penetration testing that supports more than 20 model providers.",
+    "The agent found a different way into each site. It used a database flaw at one, a missing permission check at another, and at Ziperto a recently disclosed bug in a WordPress plugin. A script went onto all 129,444 game pages of Vimm's Lair, along with triggers that undo any clean-up of the database.",
+    "Visitors who ran the files got a program that switches off parts of Microsoft Defender's protection, installs remote access and marks itself as critical, so that stopping it crashes Windows. The attacker also copied account data from two other services."
+   ],
+   "why": "If you downloaded anything from these sites recently, treat it as suspect and scan the machine. For site owners, small and old is no longer a hiding place.",
+   "facts": [
+    "18,792 posts changed on Ziperto; 13,442 listings on Windows10Download",
+    "PentestCode is public, with more than 1,400 stars",
+    "The WordPress plugin flaw: CVE-2026-125812, rated 9.8 out of 10"
+   ],
+   "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html", "date": "December 23, 2026" }
+  },
+  {
+   "id": "cloudflare-react-3000",
+   "kicker": "Cloudflare",
+   "suptitle": "Incident response",
+   "title": "Emergency calls to Cloudflare jump 3,000% in December",
+   "standfirst": "The company says autonomous attack tools go for the weakest door first: test and staging sites that nobody is watching.",
+   "body": [
+    "Calls to Cloudflare's incident-response team have risen 3,000% since December 1, the company says, as attackers hand more of the work to autonomous AI tools. They include state-backed groups going after government targets.",
+    "The pattern has changed as well. AI-driven attacks tend to begin with staging, development and test systems, which are often connected to the internet but lack the monitoring and patching given to live services. An agent can try techniques one after another, or grind through a huge list of passwords, until something gives.",
+    "Cloudflare's advice is to protect test systems like production ones, or put them behind a login, and to make a list of every domain, subdomain and forgotten service. It did not give TechCrunch the number of calls behind the percentage, and it sells the services it recommends.",
+    "Others are preparing for a hard holiday. Several Australian federal agencies are taking online services down until January 4 as a precaution, after the country's signals directorate counted 1,089 incident reports from July 1 to December 21, up 70% on a year earlier."
+   ],
+   "why": "The forgotten test server is the thing to look for before the holidays. A percentage without a base should be read with care, but the advice is sound either way.",
+   "facts": [
+    "The response unit, REACT, was launched in October 2025",
+    "Australia's corporate registry is offline from December 23 to January 4",
+    "The Australian agencies report no breach"
+   ],
+   "source": { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/", "date": "December 23, 2026" },
+   "extra_sources": [
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/" }
+   ]
+  },
+  {
+   "id": "hunt-io-aerospace-campaign",
+   "kicker": "Defence industry",
+   "suptitle": "Espionage",
+   "title": "Agents did most of the work in a campaign against 130 aerospace and defence groups",
+   "standfirst": "Four exposed servers held some 30,000 files. They show a human choosing the targets and AI doing nearly everything after that.",
+   "body": [
+    "More than 130 organisations in the American and European aerospace and defence sectors were targeted in an AI-assisted campaign, according to the security firm Hunt.io. They include component suppliers, weapons makers and policy institutions.",
+    "Between October and November the firm found four servers that laid the whole operation open. A person supplied the target lists and set the scope; agents carried out most of the workflow. Each server had its own job, among them reconnaissance, probing AI assistants and gathering intelligence. The largest ran Artex, the attack framework seen in several recent incidents.",
+    "Hunt.io thinks the servers belong to one operator or a closely linked group. It passed its findings to the US agency CISA and national response teams before publishing."
+   ],
+   "why": "The skilled part of an attack used to limit how many targets one group could handle. Here the human role had shrunk to writing a list.",
+   "facts": [
+    "More than 130 organisations targeted",
+    "Four servers, roughly 30,000 files",
+    "The report describes who was targeted; it should not be read as 130 confirmed breaches"
+   ],
+   "source": { "name": "SecurityWeek", "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/", "date": "December 23, 2026" }
+  },
+  {
+   "id": "hugging-face-probe-repos",
+   "kicker": "Hugging Face",
+   "suptitle": "Supply chain",
+   "title": "Someone is testing how to break into AI services by feeding them booby-trapped models",
+   "standfirst": "JFrog found more than 40 repositories built to probe the machines that download models automatically. One company appears to be the target.",
+   "body": [
+    "Services that let customers plug in a model from Hugging Face must fetch and open files written by strangers. A campaign described by the security firm JFrog seems designed to find out how carefully they do it. More than 40 systematically named repositories contained malicious or malformed files.",
+    "Clues point to the image-generation service fal.ai as the intended target. The files tried six kinds of attack, from code hidden in Python's 'pickle' format to requests aimed at internal services and at cloud credentials on Amazon and Google.",
+    "One repository kept swapping a legitimate file for a malicious one under the same name. JFrog thinks it was testing whether a service checks one version of a file and then loads another.",
+    "One of the two accounts involved had published unrelated models since 2023. JFrog cannot say whether anything was broken into, and the purpose remains unclear: it looks like a security test, but it sent sensitive data to an outside address."
+   ],
+   "why": "If your product loads other people's models, verify and load the very same bytes, refuse pickle files, and keep the loading machine away from internal networks.",
+   "facts": [
+    "Two accounts, one of them created on December 20",
+    "Even files labelled 'safetensors', a format meant to be safe, were used as cover"
+   ],
+   "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html", "date": "December 23, 2026" }
+  }
+ ]
+}

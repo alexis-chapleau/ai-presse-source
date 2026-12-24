@@ -1,0 +1,63 @@
+{
+ "stories": [
+  {
+   "id": "femoco-response-compression",
+   "brief": "AI agents set a record on the molecule that turns air into fertiliser",
+   "kicker": "Quantum chemistry",
+   "suptitle": "New record",
+   "title": "In under a day, AI agents beat the record on one of chemistry's hardest molecules",
+   "standfirst": "FeMoCo helps bacteria turn air into ammonia and has become a showcase problem for quantum computers. Four agents found a more compact way to describe it on ordinary hardware.",
+   "body": [
+    "At the heart of the enzyme nitrogenase sits a small cluster of iron, sulphur, carbon and molybdenum. It makes ammonia at room temperature, a job industry does with great heat and pressure. Its electrons are so entangled that nobody knows its exact lowest energy, but a rule of quantum mechanics helps: any trial solution gives an upper limit, so lower is always better.",
+    "Researchers gave two teams of four AI agents the problem, the published records and 23.5 hours on a machine with four high-end GPUs. They had no web access. One team, led by Claude Fable 5.2 with three Claude Opus 5.5 workers, invented a method the authors call response compression, which rearranges the orbitals so that the calculation has less entanglement to carry.",
+    "Used by the authors in a larger calculation, those orbitals gave an energy 3.333 millihartree below the previous best, with half the usual measure of computing effort. For two arrangements of the electrons' spins, the method matched published energies with 1% to 4% of the operations per pass.",
+    "The record concerns a simplified model of the cluster with 76 orbitals, not the real enzyme. An earlier estimate, which carries no such guarantee, still lies lower. The authors have published their code and the saved solution so that others can check the energy without repeating the search."
+   ],
+   "why": "The problem suits AI agents because the score cannot be faked: a lower energy, once verified, is a better answer whoever found it. It also raises the bar quantum computers will have to clear.",
+   "facts": [
+    "Bond dimension 9,000 against 18,000 for the previous record",
+    "The gain is about 2.09 kcal/mol, a chemically meaningful amount",
+    "Rival team: four Codex agents running GPT-6 Astra; both teams could consult GPT-6 Pro"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.39749", "date": "December 23, 2026" }
+  },
+  {
+   "id": "mas-babel-physics-teams",
+   "kicker": "University of Oslo",
+   "suptitle": "Theoretical physics",
+   "title": "Are several AIs better at physics than one? Slightly, and at a price",
+   "standfirst": "A cosmologist compared teams of AI agents with single models on field theory and cosmology problems. The best trick was to ask a second opinion only when two cheap models disagreed.",
+   "body": [
+    "Teams of agents that solve, criticise and judge are fashionable in science. Andrius Tamošiūnas of the University of Oslo wrote an open-source library of common designs and tested them on problems in quantum field theory, high-energy physics, cosmology and competition mathematics.",
+    "Teams often beat a single model, but usually by a few percentage points, with a maximum gain of 6.7 on the field-theory test, and they cost far more. Sometimes they did worse. The typical culprit was a weak critic that talked a good solver out of the right answer.",
+    "One design stood out. Two small models answer separately, and a stronger one is called in only if they disagree. This 'agreement cascade' performed about as well as the best single model at 33% to 61% of its cost.",
+    "The author lists the limits himself: the tests are small and nearly solved by the newest models, and for reasons of budget most teams were built from small Claude Haiku agents."
+   ],
+   "why": "Agreement between two cheap models turned out to be a useful sign that an answer is right. That is easy to copy in any field where answers can be compared.",
+   "facts": [
+    "Four benchmarks in physics and mathematics",
+    "Library: MAS-Babel, free under the MIT licence"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38051", "date": "December 22, 2026" }
+  },
+  {
+   "id": "microscope-llm-reviewer",
+   "kicker": "Microscopy",
+   "suptitle": "Automated lab",
+   "title": "The microscope could not see the defect. An AI referee knew where to look",
+   "standfirst": "In a self-driving experiment, a language model decided when to stop trusting the picture and start trusting the map, and found a feature planted out of sight.",
+   "body": [
+    "Automated microscopes choose their next measurement with a model of what they expect to find. If the important thing lies outside that model, they can miss it for ever. A team including Rama Vasudevan and Yongtao Liu let a language model oversee the choice.",
+    "Two models competed. One learned from the surface structure in the image. The other knew only positions. The researchers had arranged for a hidden feature that altered the electrical response of the sample without leaving any trace in the picture.",
+    "The language-model reviewer switched between them as evidence came in, moving toward whichever could discover more. The combination sampled both the structures visible in the image and the hidden spot, in real time, on an atomic force microscope.",
+    "It also recorded a hypothesis with every decision, so its reasoning can be read after the experiment. The hidden feature was deliberate and controlled: this shows that the method works, and does not report a new physical discovery."
+   ],
+   "why": "Many automated labs optimise within a box that someone drew in advance. This is a small demonstration of a machine noticing that the box is wrong.",
+   "facts": [
+    "Technique: conductive atomic force microscopy",
+    "A human can also give the reviewer input"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.38313", "date": "December 23, 2026" }
+  }
+ ]
+}
