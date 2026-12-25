@@ -1,0 +1,102 @@
+{
+ "stories": [
+  {
+   "id": "cherny-cloud-workflow",
+   "kicker": "Anthropic",
+   "suptitle": "Workflow",
+   "title": "The creator of Claude Code hardly runs it on his own computer any more",
+   "standfirst": "Boris Cherny does 95% of his work in cloud projects and leaves the chores to weekly robots. A second Claude decides what the first one may do.",
+   "body": [
+    "Boris Cherny, who created Claude Code in 2024, moved his work to the cloud about six months ago. He now does 95% of it in the tool's Projects feature and the rest through Slack. Agents can run there unattended for hours, days or weeks. He goes local only for tasks on his own machine, The Decoder reports.",
+    "He always uses 'auto mode', in which a second Claude judges whether each action is allowed. Anthropic claims this makes better security decisions than developers do; the article does not test that.",
+    "Weekly scheduled jobs handle the upkeep: deleting unused code, fuzzing, repairing flaky tests, speeding up continuous integration, shrinking packages and updating documentation. A 'verify' skill tells the agent how to check its own work, and short files describe the product, the design and the security risks.",
+    "Claude also carries out most code reviews at Anthropic and approves pull requests. Cherny says it reviews more thoroughly than people, but offers no figures, and he is describing his own employer's product."
+   ],
+   "why": "The easiest part to copy is the weekly routine. Pick one chore, such as flaky tests, schedule an agent for it, and write down how it should prove the job is done.",
+   "facts": [
+    "Split: 95% Projects, 5% Slack",
+    "Context files: docs/PRODUCT.md, docs/DESIGN.md, docs/SECURITY.md",
+    "Connected through MCP: GitHub, Datadog, Slack, BigQuery, Google Docs"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "date": "December 24, 2026"
+   }
+  },
+  {
+   "id": "ephemeral-software",
+   "kicker": "Security",
+   "suptitle": "Blind spot",
+   "title": "Coding agents run programs that no reviewer ever sees",
+   "standfirst": "Agents write small scripts, run them and leave them out of the final change. In nearly four in ten automated runs studied, that is what happened.",
+   "body": [
+    "A reviewer sees the code an agent delivers. Igor Santos-Grueiro of the Universidad Internacional de La Rioja looked at the rest: programs an agent writes or downloads, runs, and never mentions in the change it submits. He calls it 'ephemeral software'.",
+    "It is common. Of 12,646 public automated runs that proposed changes, 38.1% launched such a program. The figure was 29.9% across 502,932 sessions of GitHub's cloud agent, and 27.7% in a set of developer sessions.",
+    "The safety nets miss it. In 166 runs, he recovered 763 of these programs, and not one appeared in full in what the threat detector was given to read. In a controlled test, a booby-trapped package sent out a decoy secret in all six automated runs. The firewall let it through and the detector stayed silent.",
+    "The vendor has fixed one related flaw that let code change the detector's copy of the prompt. The study shows exposure, not actual attacks. Its author proposes keeping a record of each session outside the container where the agent works."
+   ],
+   "why": "Reviewing the diff is not enough. Log every command an agent runs somewhere the agent cannot edit, and keep real secrets out of its environment.",
+   "facts": [
+    "Runs with unseen programs: 38.1% of 12,646",
+    "Programs fully visible to the detector: 0 of 763",
+    "Decoy secret leaked: 6 of 6 automated runs",
+    "Engines examined: Copilot CLI, Claude Code, Codex"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41217",
+    "date": "December 24, 2026"
+   }
+  },
+  {
+   "id": "spec-decay",
+   "kicker": "Specifications",
+   "suptitle": "Spec-first",
+   "title": "Write the spec first, then watch it go stale",
+   "standfirst": "Spec-driven development promises a document agents can trust. A study of 257 projects finds that once the code contradicts it, most teams never fix it.",
+   "body": [
+    "In spec-first work, a team describes the behaviour it wants and the agent codes to match. Samra Mehboob and Yannic Noller, of Ruhr University Bochum, checked what happens later in 257 public projects using the OpenSpec format.",
+    "About one in ten test changes contradicted the scenario it was meant to verify: 228 of 2,258. Running the original tests on later code pointed the same way, with 7.7% of 981 scenarios contradicted.",
+    "The bigger problem is that nobody goes back. Of 212 contradicted scenarios the authors followed, 148 were still unchanged at the end of the study.",
+    "The verdicts came from a panel of three open-weight models, and they are rough. When humans checked samples, they confirmed 61% of the labels in one part and 53% in the other. The true rates may therefore be lower."
+   ],
+   "why": "A stale spec is worse than none, because an agent will obey it. Make a spec update part of any change that edits a test.",
+   "facts": [
+    "Projects: 257 (152 TypeScript, 79 Python, 26 Java)",
+    "Contradictory test edits: 10.1%",
+    "Left uncorrected: 148 of 212",
+    "Labels confirmed by humans: 61% and 53%"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40537",
+    "date": "December 24, 2026"
+   }
+  },
+  {
+   "id": "no-claude-license",
+   "kicker": "Licensing",
+   "suptitle": "Open source",
+   "title": "'MIT + NO CLAUDE': the licence that bars one company's AI",
+   "standfirst": "Some developers now publish code that anyone may use except Anthropic and its models. Researchers worked out who would actually feel it.",
+   "body": [
+    "The licence is called MITNC-1.0. It takes the permissive MIT licence and adds an exclusion for Anthropic, its affiliates and systems such as Claude and Claude Code. A paper by Genliang Zhu and three co-authors compares it with nine earlier restrictive licences and with companies' purchasing rules.",
+    "Its central argument is that the effect on businesses that use Claude depends on scale. A firm that meets the licence once can handle it by hand. One that meets it often will need automatic checks, or will avoid the code altogether.",
+    "Adoption looks modest so far. The authors' snapshot of December 23 counts 699 package manifests declaring the licence and 32 package releases. Another 24,736 files mention it, but forks and templates inflate that number.",
+    "The authors ran no experiment on real buyers and stress that this is not legal advice. Restricting who may use the code also puts such a licence at odds with the usual definition of open source."
+   ],
+   "why": "If your team codes with Claude, add this licence to your dependency scanner now. It is easier to flag one package than to unpick it later.",
+   "facts": [
+    "Licence: MITNC-1.0",
+    "Declared in: 699 manifests, 32 package releases",
+    "Status: preprint; policy analysis, not legal advice"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40448",
+    "date": "December 24, 2026"
+   }
+  }
+ ]
+}

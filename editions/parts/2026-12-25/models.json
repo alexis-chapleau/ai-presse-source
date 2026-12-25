@@ -1,0 +1,77 @@
+{
+ "stories": [
+  {
+   "id": "tencent-hy41-flash",
+   "kicker": "Tencent",
+   "suptitle": "Open weights",
+   "title": "Tencent gives away a model that keeps a phrase book on the side",
+   "standfirst": "Hy4.1 flash has 220 billion parameters but uses about 12 billion at a time, and more than a quarter of it is a lookup table for word sequences.",
+   "body": [
+    "Tencent has released the weights of Hy4.1 flash on GitHub, Hugging Face, ModelScope and AtomGit, along with a compressed INT4 version. It reads text and images and accepts up to about one million tokens of context, Pandaily reports.",
+    "The design is unusual. The main language network accounts for 155.5 billion of the 220 billion parameters. Another 63.5 billion are 'Engram' n-gram embeddings, which store information about short word sequences. Only about 12 billion parameters are active for each token, which keeps running costs down.",
+    "Tencent reports a 74.9% success rate on OSWorld 2.1, a test of using a computer through its screen. That is 6.8 points above Hy4 flash. The company itself says that work spanning several applications and specialised professional workflows remain weak points.",
+    "The weights are open, but the licence is Tencent's own and not a standard open-source one such as MIT or Apache 2.0. The benchmark figures come from Tencent's model card, as relayed by Pandaily, and have not been independently checked."
+   ],
+   "why": "Chinese labs keep releasing strong models that others can run themselves. Read the licence first: open weights do not always mean open source.",
+   "facts": [
+    "Size: 220B parameters in total, about 12B active per token",
+    "Context: 1,048,576 tokens, text and images",
+    "OSWorld 2.1: 74.9%, according to Tencent",
+    "Runs with: vLLM and SGLang recipes, plus GGUF builds"
+   ],
+   "source": {
+    "name": "Pandaily",
+    "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "gemini-helium-cyber",
+   "kicker": "Google",
+   "suptitle": "Cyber defence",
+   "title": "Google's cheaper security model matches its bigger one on patches",
+   "standfirst": "Gemini Helium for cyber writes fixes almost as well as Gemini Neon at half the cost, Google says. Only approved defenders can use it.",
+   "body": [
+    "Google has added a version of its new Helium model to its cyber-defence line-up, next to Gemini Neon for cyber. It is open to approved accounts in the company's Fairwind Program, The Decoder reports.",
+    "On CWE-Bench v2, which asks models to write security patches, Helium scored 70.5% on the first attempt. Neon scored 70.7%. Google says Helium got there at half the cost. On WebExploitBench it found 47.2% of the vulnerabilities.",
+    "Google also reports that prompt-injection attacks, which hide instructions in the material a model reads, succeeded 1.3% of the time. That was the lowest rate among the models it compared, which included GPT-6 Sol and Claude Opus 5.5.",
+    "Approved teams get looser limits on cyber work, but the core protections against prompt injection and agent misuse stay on, and activity is logged for 30 days. All the figures are Google's own; the article gives neither prices nor the approval criteria."
+   ],
+   "why": "Security teams must now read far more bug reports than before. A model that patches as well for half the price matters more to them than one that is slightly smarter.",
+   "facts": [
+    "CWE-Bench v2: 70.5%, against 70.7% for Gemini Neon",
+    "Access: Gemini Platform API, approved Fairwind accounts only",
+    "Logging: 30 days, mandatory"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "date": "December 24, 2026"
+   }
+  },
+  {
+   "id": "humaniser-models",
+   "kicker": "Text generators",
+   "suptitle": "Cat and mouse",
+   "title": "New models are trained for one job: sounding like you and not like an AI",
+   "standfirst": "Two companies have released systems that rewrite machine text to slip past detectors. One of them also sells the idea of catching it.",
+   "body": [
+    "Slashy Labs has opened a waitlist for Prose, a paid service that rewrites English text so it reads as human. It adapts the open model Qwen3.8-27B with 250,000 samples of human writing. EcoGPT has released EcoHuman-1, which does a similar job, together with a detector called EcoSlop-9B, The Decoder reports.",
+    "Slashy says the detector Pangram judged 27 of 30 Prose drafts to be human, and GPTZero 28 of 30. Those drafts, however, began as real human answers on Stack Exchange, which GPT-6.2 Astra had rewritten before Prose did.",
+    "A rival, StealthGPT, retested five of Slashy's public examples and found that only one passed both detectors. EcoGPT says its own detector caught 97% of essays written entirely by AI, with no false alarms on 257 documents, but only 61.4% of AI text that had been reworked.",
+    "None of this has been tested independently, the samples are small, and each company marks its own homework."
+   ],
+   "why": "If rewritten AI text escapes even a purpose-built detector four times in ten, a detector score is weak evidence for accusing a student or an employee.",
+   "facts": [
+    "Prose: from $1 per million input tokens, English only",
+    "EcoHuman-1: weights downloadable, research licence",
+    "EcoSlop-9B: 97% on fully AI essays, 61.4% on rewritten text, by its maker's count"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

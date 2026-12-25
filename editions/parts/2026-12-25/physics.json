@@ -1,0 +1,104 @@
+{
+ "stories": [
+  {
+   "id": "claude-dark-matter",
+   "kicker": "Dark matter",
+   "suptitle": "Experiment design",
+   "title": "An AI helped halve the estimated price of a dark matter detector, without mentioning its assumptions",
+   "standfirst": "Berkeley physicist Ben Safdi describes what Claude did for his experiment: better magnets, a new proof, and choices it never mentioned.",
+   "body": [
+    "The CAL experiment would search for axions, a leading candidate for dark matter, with a magnet several metres across. Estimates in the literature put it at about $100 million. Ben Safdi, of UC Berkeley, says Claude helped cut that roughly in half, in a guest post on Anthropic's site. The lower figure assumes sensors that perform as projected; with those already demonstrated, the bill would be about $200 million.",
+    "Claude wrote a simulation package of more than 130,000 lines of C++. It pointed to a 6-tesla magnet where published designs used 16. A second Claude attacked the work and found about 20 failures on the first evening. When the team planted bugs on purpose, the checks caught 71 of 72. Another model proved, in about an hour, that two detector shapes are equally sensitive for the same stored energy.",
+    "Then there were the silent choices. Claude had invented a height limit of 12 metres, a steel frame and minimum gaps, and its optimiser then shrank those gaps. 'The problem isn't that Claude made these choices: the problem is that it didn't tell me,' Safdi writes.",
+    "He also checked it against a person. A colleague, Orion Ning, spent three months reproducing a separate axion search without AI and got a nearly identical answer. An earlier attempt by Claude alone, in one go, was wrong.",
+    "The detector is not yet funded, and a half-metre prototype is due to run in early 2027. Safdi will start work as a contractor for Anthropic in January, the post discloses."
+   ],
+   "why": "The useful habit here is to ask the AI to list every assumption you did not give it. The errors that nearly slipped through were decisions, not sums.",
+   "facts": [
+    "Cost: about $50 million if sensors reach projected performance, about $200 million with today's proven ones",
+    "Planted bugs caught: 71 of 72",
+    "Computing for the checks: about 100,000 CPU-hours",
+    "Disclosure: the author will work for Anthropic from January"
+   ],
+   "source": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "date": "December 22, 2026"
+   }
+  },
+  {
+   "id": "white-dwarf-companions",
+   "kicker": "Astronomy",
+   "suptitle": "Hidden partners",
+   "title": "Dead stars that wobble: two AI agents hunt for the invisible things pulling on them",
+   "standfirst": "Astronomers directed the search, and agents did most of the work. They found signs of orbits around 28 white dwarfs.",
+   "body": [
+    "A white dwarf, the cinder of a star like the Sun, should drift across the sky in a smooth line. If it wobbles, something unseen is tugging at it. A team led by Simone Scaringi, of Durham University, looked for that wobble in the new Gaia catalogue and in archive images going back up to 26 years.",
+    "'Most of the work was carried out by two generative AI agents under the direction of the lead author,' the paper says. Of 48 isolated white dwarfs studied in detail, 28 show orbital motion. Thirteen have measured periods of between 5 and 15 years.",
+    "The most dramatic partner is a black hole of about 8.1 solar masses, only 130 parsecs away. It had already been reported by another astronomer this year. Another star's companion weighs about 1.35 Suns, which could make it a neutron star or a heavy white dwarf.",
+    "The sample is incomplete by design, since the team preferred few false alarms to a full census, and some masses depend heavily on statistical assumptions. The authors say they checked the results and take responsibility. The paper has been submitted, not yet accepted."
+   ],
+   "why": "Stating plainly who did what, down to the manuscript, gives readers something to judge. Few papers written with AI go that far.",
+   "facts": [
+    "Stars with orbital motion: 28 of 48",
+    "Black hole: about 8.1 solar masses, 130 parsecs away",
+    "Archive images: up to 26 years",
+    "Submitted to: MNRAS"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.39784",
+    "date": "December 23, 2026"
+   }
+  },
+  {
+   "id": "ellipsometry-ai-scientist",
+   "kicker": "Optics",
+   "suptitle": "Automated lab",
+   "title": "An AI learned to measure thin films in a million imaginary samples, then met 118 real ones",
+   "standfirst": "The researchers say their system matches experts and halves the time needed, with no prior information about the sample.",
+   "body": [
+    "Ellipsometry measures films thinner than a wavelength by the way they twist reflected light. The measuring is quick. Choosing the right settings and the right model to interpret the result takes years of practice.",
+    "A team of 24, including Ren Iwayama and Hiroyuki Fujiwara, built a system that makes those choices itself. It rests on a million simulated samples, for which the right answer is known, and on more than 100 million graded decisions. Faced with a new sample, it finds similar imaginary ones, and a language model decides what to try next.",
+    "On 118 real samples it reached expert-level pass rates, the authors say. It halved the analysis time and did better than less experienced people.",
+    "We read only the abstract. It does not name the language model or explain how the right answers for the real samples were established."
+   ],
+   "why": "Real labs rarely keep records of failed attempts. Simulating them by the million gives an AI the experience that a human expert builds up from mistakes.",
+   "facts": [
+    "Simulated samples: one million",
+    "Real samples: 118",
+    "Analysis time: halved, according to the authors",
+    "Status: preprint, supplementary data not yet included"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40791",
+    "date": "December 24, 2026"
+   }
+  },
+  {
+   "id": "kpz-generator",
+   "kicker": "Statistical physics",
+   "suptitle": "Growing surfaces",
+   "title": "What burning paper and piling snow have in common, with AI in a 'central role'",
+   "standfirst": "Three mathematicians describe the engine behind a universal law of random growth. Much of the argument, they say, came from language models.",
+   "body": [
+    "The edge of a burning sheet and the top of a growing pile roughen in strikingly similar ways. Physicists group such processes under the letters KPZ, and their shared long-run behaviour is known as the KPZ fixed point. Lukas Gräfner, Massimiliano Gubinelli and Nicolas Perkowski have now identified its generator, the rule that drives it from one instant to the next.",
+    "The rule turns out to be a version of an old equation for frictionless flow, provided one extra condition is imposed. Without that condition, they show, the equations admit false solutions.",
+    "'Artificial intelligence played a central role in this work,' says the abstract. The key ideas came from AI-generated research drafts that Gubinelli had made public. Models then produced several of the proofs and much of the text, which the authors say they checked and revised.",
+    "The paper does not name the models in the parts we read, and mentions no computer-verified proof there. That leaves its 62 pages for human experts to check."
+   ],
+   "why": "These are established specialists, not amateurs with a chatbot. When they credit AI with the ideas and not only the typing, it says something about where the field is.",
+   "facts": [
+    "Authors: from Warwick, Oxford and Berlin",
+    "AI's part: key ideas, several proofs, much of the writing",
+    "Length: 62 pages, not peer reviewed"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.39570",
+    "date": "December 23, 2026"
+   }
+  }
+ ]
+}

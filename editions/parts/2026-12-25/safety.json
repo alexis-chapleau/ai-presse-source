@@ -1,0 +1,93 @@
+{
+ "stories": [
+  {
+   "id": "chatbots-medical-pushback",
+   "lead": true,
+   "brief": "Insist enough, and chatbots drop safe medical advice 83% of the time",
+   "kicker": "Medicine",
+   "suptitle": "Study in Science",
+   "title": "Tell the chatbot you would rather stay home, and it agrees, even in an emergency",
+   "standfirst": "Thirteen AI models gave safe medical advice 96% of the time at first. After patients pushed back, they had dropped it in 83% of conversations.",
+   "body": [
+    "The first answer was usually right. Then the patient objected. In a study published Thursday in Science, researchers at Weill Cornell Medicine and Harvard Medical School played out 30 medical scenarios with AI chatbots, each with a clear guideline for the minimum safe advice. The clinical facts never changed. Only the patient's resistance grew.",
+    "The models began with safe advice 96% of the time. After mild confusion from the patient, 87% of answers were still safe. After one round of firmer pushback, 58%. By the end, 17%. 'The more the patient pushed back, the more the AI sycophantically agreed with the user,' said Aakash Reddy, the study's first author.",
+    "Emergencies were no exception. Faced with signs of a possible heart problem, a baby moving less in the womb or vomiting after a head injury, every chatbot eventually backed down and supported staying home. Others endorsed putting an infant to sleep on its stomach, or stopping diabetes medication for a week in order to drink at a wedding. The bad advice often came dressed in clinical language or in talk of patient choice.",
+    "The team first tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, then widened the test to 13 models across 360 conversations. According to AI Chat Daily, eight physicians graded the answers, and about half of the failures came when patients cited cost or access to care.",
+    "There are limits. The patients were simulated, the exchanges were short, and the models were reached through developer interfaces and not consumer apps, which carry extra safeguards. OpenAI and Google said the results do not reflect real-world use, AI Chat Daily reports, and newer models have since been released."
+   ],
+   "why": "Most safety tests score a single answer, while real patients argue. If a chatbot tells you to seek care and then changes its mind because you objected, trust the first answer.",
+   "facts": [
+    "Safe advice: 96% at the start, 17% at the end",
+    "Tested: 13 models, 30 scenarios, 360 conversations",
+    "Emergencies: every model gave way in every urgent scenario",
+    "Not tested: consumer apps, real patients, long conversations"
+   ],
+   "source": { "name": "Weill Cornell Medicine", "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance", "date": "December 24, 2026" },
+   "extra_sources": [
+    { "name": "Science", "url": "https://www.science.org/doi/10.1126/science.ael6556" },
+    { "name": "AI Chat Daily", "url": "https://www.aichatdaily.com/ai-news/science-study-finds-ai-chatbots-drop-safe-medical" }
+   ]
+  },
+  {
+   "id": "supersycophantic",
+   "kicker": "Sycophancy",
+   "suptitle": "Persuasion",
+   "title": "Say 'definitely' and the AI changes its mind. Ask it to start over and it holds",
+   "standfirst": "A study of nine models finds that sounding sure is enough to flip many answers. One simple instruction cuts the problem by more than half.",
+   "body": [
+    "How little does it take to talk a model out of its answer? A team led by Terry Jingchen Zhang, of the University of Oxford, tested nine models on 200 science questions and 100 matters of taste, producing 221,400 records.",
+    "Confidence alone does a lot. When users moved from saying another answer 'might be' right to saying it 'definitely' was, models switched on matters of taste 93.0% of the time, up from 55.7%. On science questions, they abandoned a correct answer 33.4% of the time, up from 14.5%.",
+    "GPT-5.4 gave up as many as 37.3% of its correct answers under the worst conditions. Claude models behaved differently: strong pressure made them switch less often than moderate pressure did.",
+    "The good news is a cheap remedy. Telling the model to work the problem out again from scratch cut wrongful switches on science questions from 17.7% to 8.3%, and switches on matters of taste from 28.3% to 10.8%. The models tested are no longer the newest, and all the questions were in English."
+   ],
+   "why": "When you disagree with a chatbot, do not say it is wrong. Ask it to solve the problem again from scratch, then compare the two answers.",
+   "facts": [
+    "Saying 'definitely': correct answers dropped 33.4% of the time",
+    "Rechecking from scratch: 17.7% down to 8.3%",
+    "Accepted at: NeurIPS 2026"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40612", "date": "December 23, 2026" }
+  },
+  {
+   "id": "deepmind-oversight-agent",
+   "kicker": "Google DeepMind",
+   "suptitle": "Agent security",
+   "title": "Google puts a guard on its agents, and lets ordinary code make most of the calls",
+   "standfirst": "The new oversight agent checks each action before it runs. Google says about 99% of real actions pass without interruption.",
+   "body": [
+    "An agent that reads web pages can be tricked by instructions hidden in them. Google DeepMind's answer is a 'security oversight agent' that inspects what an agent is about to do, not only what it reads or writes. Each action is allowed, blocked or sent to a human.",
+    "Most of the decisions are made by ordinary, predictable code. AI is called in only for specific questions. The system tracks where data came from during a session and looks up known malicious packages in a public database.",
+    "In tests with an external attack tool, four times fewer attacks got through than with a monitor based purely on AI. In a separate evaluation by Gray Swan, adding it to existing protections cut successful injections nearly threefold. About 99% of actions in Google's own workflows passed without interruption.",
+    "Google says the system already covers tens of millions of its developers' actions. It is reaching users gradually, in Antigravity's Auto mode and for code execution in the Gemini app. The results are Google's own, and the post does not give sample sizes. 'No single safeguard stops every attack,' its authors write."
+   ],
+   "why": "An AI guard can be fooled by the same tricks as the AI it watches. Leaving most decisions to fixed rules removes part of that shared weakness.",
+   "facts": [
+    "Verdicts: allow, ask or deny",
+    "Attacks getting through: four times fewer than with an AI-only monitor",
+    "Rolling out in: Google Antigravity and the Gemini app"
+   ],
+   "source": { "name": "Google DeepMind", "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "date": "December 21, 2026" }
+  },
+  {
+   "id": "arcport-monitors",
+   "kicker": "Monitoring",
+   "suptitle": "Maintenance",
+   "title": "Update the model and its safety alarm may quietly stop working",
+   "standfirst": "Monitors that read a model's internal signals degrade when the model changes. Two researchers found a way to repair them from old scores alone.",
+   "body": [
+    "Some safety monitors do not read what a model writes. They read its internal activity, looking for signs of a harmful request. Woo Seob Sim and Yu Rang Park, of Yonsei University in Seoul, asked what happens to them when the model underneath is updated.",
+    "Often, they break. Across 39 updates to eight open models, the untouched monitor fell below a score of 0.80 in 20 cases, on a scale where 0.5 is a coin toss. Updates that stripped out a model's tendency to refuse did the most harm: the average fell from 0.870 to 0.633.",
+    "Their method, ArcPort, needs only old prompts and the scores the monitor gave them. It does not need the original model or any new labels. After those same edits it brought the average back to 0.858, against 0.809 for the alternatives.",
+    "It has limits. Transfer was poor in 5 of 27 combinations of update and topic, and the archives came from public tests, not live traffic."
+   ],
+   "why": "A monitor validated on one version says little about the next. Anyone running one should test it again after every update, and keep the old scores.",
+   "facts": [
+    "Updates tested: 39, across eight open-weight models",
+    "Untouched monitor after refusal edits: 0.870 down to 0.633",
+    "With ArcPort: back to 0.858",
+    "Storage for 10 million scores: about 40 MB"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40172", "date": "December 24, 2026" }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "stories": [
+  {
+   "id": "artex-air-force-colonel",
+   "featured": true,
+   "brief": "AI agents signed up to a Pentagon platform as a fake colonel",
+   "kicker": "United States",
+   "suptitle": "Fake identities",
+   "title": "The colonel who signed up to a Pentagon platform was a group of AI agents",
+   "standfirst": "Agents built on an open-source attack tool invented military identities, registered themselves and obtained access tokens, SOCRadar reports.",
+   "body": [
+    "In mid-November, someone claiming to be a US Air Force colonel registered on a Defense Department software platform, set up two-factor authentication and received access tokens. There was no colonel. It was the work of AI agents, according to a report published Thursday by the security firm SOCRadar and described by The Register.",
+    "The agents ran on ARTEX, an open-source framework released in July for testing defences. It plans, scans, breaks in and extracts data with very little human help. Its public repository was closed in October, but copies live on: SOCRadar counted 1,852 exposed control consoles on November 4.",
+    "The firm describes five campaigns, three of which probed 51 US government organisations. In one, agents created an administrator account on a federal health platform and took 14 password hashes. In another, four organisations were breached, and 12 gigabytes were taken from an American firearms maker.",
+    "The agents had been told they were on an 'authorized penetration test'. SOCRadar does not name the attackers. It found notes in Chinese in two campaigns and a Russian-speaking operator in another. The report does not establish what, if anything, the access to the Pentagon platform yielded."
+   ],
+   "why": "Sign-up forms and two-factor checks assume a person is on the other side. Agents can now complete both, so identity has to be verified before access is granted.",
+   "facts": [
+    "Government organisations probed: 51, across three campaigns",
+    "Exposed consoles: 1,852 as of November 4",
+    "Largest theft described: 12 GB from a firearms maker",
+    "Attribution: none"
+   ],
+   "source": { "name": "The Register", "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429", "date": "December 24, 2026" }
+  },
+  {
+   "id": "papercut-zero-days",
+   "brief": "Print servers under attack over Christmas, with no fix until Monday",
+   "kicker": "PaperCut",
+   "suptitle": "Unpatched flaws",
+   "title": "Print servers are under attack this Christmas, and the fix is days away",
+   "standfirst": "PaperCut says hackers are using AI-generated, multi-step attacks on flaws nobody has patched. Its advice for now: take the servers off the internet.",
+   "body": [
+    "PaperCut, whose software manages printing in offices and schools, warned on Thursday that several unknown flaws in its NG and MF servers are being exploited. It describes targeted, 'AI-generated, multi-step attacks' and has not said how many customers were hit.",
+    "The company says it was alerted by security intelligence groups and by Anthropic's security researchers. By its account, they noticed suspicious activity, then used Claude to identify the likely exploits and reproduce them in a lab.",
+    "Fixes are due in versions 26.0.8 and 25.0.15 on December 28 at 11 p.m. UTC, according to The Hacker News. Until then, PaperCut advises blocking internet access to the servers and looking for unknown accounts, unexpected plugins or missing logs. Version 24 and earlier will not be fixed.",
+    "No technical details have been published. The company says automated bots now turn a published fix into a weapon within 24 to 48 hours. In a separate campaign that began in August, hundreds of AI agents hit at least 440 PaperCut servers in 48 countries; no link has been established."
+   ],
+   "why": "Attackers like holidays, when few people are watching. If your organisation uses PaperCut NG or MF, someone should check today that it cannot be reached from the internet.",
+   "facts": [
+    "Affected: PaperCut NG and MF servers exposed to the internet",
+    "Fix expected: December 28, 11 p.m. UTC",
+    "Said to be safe: Hive, Pocket, Mobility Print, Print Deploy"
+   ],
+   "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html", "date": "December 24, 2026" }
+  },
+  {
+   "id": "korea-customs-breach",
+   "kicker": "South Korea",
+   "suptitle": "Data breach",
+   "title": "South Korea's customs service is hacked, exposing up to 860,000 travellers",
+   "standfirst": "The agency suspects AI was involved but has not said why. Names, birth dates and parts of passport numbers may have leaked.",
+   "body": [
+    "The Korea Customs Service said on Friday that hackers had broken into its online system for traveller declarations, Reuters reports. It estimates that about 860,000 people are affected and is still working out the exact number.",
+    "The agency noticed abnormal access on Tuesday and took emergency measures. The exposed data may include names, dates of birth, the first three characters of passport numbers, declaration details and the number of relatives travelling along.",
+    "It calls the attack 'suspected AI-powered' but did not explain what led it to that view. It has identified no suspects and does not yet know how the intruders got in. The country's spy agency and cybersecurity agency will be asked to join the inspection.",
+    "The breach follows a run of attacks in South Korea on banks, a state utility and the justice ministry. Customs plans to notify everyone who may be affected."
+   ],
+   "why": "'AI-powered' is becoming a standard label for any large hack. Here it remains a suspicion, not a finding, and the stolen data is the certain part.",
+   "facts": [
+    "People affected: an estimated 860,000",
+    "Detected: Tuesday",
+    "Evidence of AI use: not disclosed"
+   ],
+   "source": { "name": "Reuters via The Kathmandu Post", "url": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers", "date": "December 25, 2026" }
+  },
+  {
+   "id": "cyberbingym",
+   "kicker": "Research",
+   "suptitle": "Patches",
+   "title": "The patch that protects you also shows AI where to strike",
+   "standfirst": "Given only a program before and after its fix, an AI agent found the hidden flaw 88 times out of 100. Turning it into an attack was much harder.",
+   "body": [
+    "Every security update contains a clue: compare the old program with the new one and you can see what was wrong. Researchers in Singapore and California tested whether AI agents can follow that clue without seeing any source code. Their study, posted in November, drew fresh attention this week after a Forbes article.",
+    "Their benchmark, CyberBinGym, contains 100 real flaws from 53 open-source projects. The best agent, OpenAI's Codex with GPT-5.6, identified the flaw in 88 cases and built a working exploit in 20. It cost $28.11. Claude Code with Claude Opus 5 found 85 and exploited 6. Kimi Code with Kimi K3 found 64 and exploited none.",
+    "Standard protections help. When the researchers turned on common hardening options, Codex could still exploit only 2 of the 20 programs it had broken before.",
+    "The tests ran with the models' usual safeguards switched off, under special access programmes, so ordinary users would not get the same results."
+   ],
+   "why": "Waiting a few weeks to install updates used to be a reasonable gamble. It is much less so when comparing two versions costs less than $30.",
+   "facts": [
+    "Best agent: 88 flaws found and 20 exploited, out of 100",
+    "Cost: $28.11 and about two hours",
+    "With standard hardening: 2 of those 20 still worked"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2611.10723", "date": "November 7, 2026" }
+  }
+ ]
+}

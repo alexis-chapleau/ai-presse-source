@@ -1,0 +1,88 @@
+{
+ "stories": [
+  {
+   "id": "multiverse-agents",
+   "brief": "The best AI assistant fails three everyday tasks in ten",
+   "kicker": "Google DeepMind",
+   "suptitle": "Everyday tasks",
+   "title": "The best AI assistant fails three errands in ten, often because it did not ask",
+   "standfirst": "Twelve models were let loose in simulated inboxes, calendars and chats. A common mistake was guessing when a short question would have done.",
+   "body": [
+    "You ask your assistant to move a dinner, but the new time is nowhere in your inbox or calendar. A good assistant asks. Many AI agents simply pick the usual hour. That is one of the traps in MultiVerse, a benchmark by Google DeepMind researchers and colleagues, described by The Decoder.",
+    "It contains 796 tasks spread over 35 simulated services, among them stand-ins for Gmail and Slack. Twelve models took part. The best combination, GPT 6 Astra running in the OpenHands software, succeeded 70.0% of the time. The best open-weight one, Kimi K3 with OpenClaw, reached 52.4%.",
+    "In tasks that required talking to the user, 29.5% of attempts ended without the agent asking anything. The habit varies widely: Astra checked in 96.2% of the time, Gemini 3.5 Flash 47.7%.",
+    "Another trap was getting the result while ignoring how the user wanted it done. That explains 30.6% of failures in the tasks with such instructions. The paper gives no human score to compare with, and newer models have since been released."
+   ],
+   "why": "Before handing an agent an errand, add one line: 'If anything is missing, ask me.' And check which model you use, because some are far more likely to do it.",
+   "facts": [
+    "Best score: 70.0%, GPT 6 Astra with OpenHands",
+    "Best open-weight score: 52.4%, Kimi K3 with OpenClaw",
+    "Attempts that never asked when they should have: 29.5%",
+    "Tasks: 796, over 35 simulated services"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/", "date": "December 25, 2026" },
+   "extra_sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2611.37957" } ]
+  },
+  {
+   "id": "omni-cowork",
+   "kicker": "Meetings",
+   "suptitle": "Video understanding",
+   "title": "Sit an AI in on the meeting, then ask it to do what was decided. It mostly cannot",
+   "standfirst": "Agents had to watch a discussion and edit the files accordingly. With human-recorded videos, none did better than 4%.",
+   "body": [
+    "Two colleagues discuss a slide. One wants both charts in blue, the other only the one on the right. Someone has to work out what was agreed and change the file. Omni-CoWork, a benchmark by researchers at Alibaba and several universities, asks AI agents to be that someone.",
+    "The agents get the video and no written instructions. On 124 tasks with human-recorded views, the best of seven agents succeeded at most 4.0% of the time. On 1,213 synthetic tasks, the ceiling was 24.3%. The Decoder reports that people completed most tasks.",
+    "The editing is not the hard part. Given clear written instructions, the agents did much better. What defeats them is working out what the people meant. Longer descriptions of the video did not help on their own; going back to the recording while working did.",
+    "A set of instructions written by the authors gave consistent gains to two agents, but left most tasks unsolved. We read the abstract and an article, not the full paper."
+   ],
+   "why": "Do not hand an agent a meeting recording and hope. Write three lines on what was decided first. It is the step the machines still cannot do.",
+   "facts": [
+    "Human-recorded tasks: 4.0% at best",
+    "Synthetic tasks: 24.3% at best",
+    "Main obstacle: understanding intent, not editing files"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.33997", "date": "December 21, 2026" },
+   "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/" } ]
+  },
+  {
+   "id": "bio-leaderboards",
+   "kicker": "Biology",
+   "suptitle": "Leaderboards",
+   "title": "Who has the best AI for biology? In 12 rankings out of 16, nobody can say",
+   "standfirst": "Researchers rebuilt six well-known leaderboards under different choices of test and scoring. First place was usually a statistical tie.",
+   "body": [
+    "A leaderboard names a winner. Tian Cai and four colleagues asked how solid that is, treating six biology benchmarks as experiments and rebuilding them in different ways. They cover protein shape and fitness, single cells, genomics, pathology and drug discovery, with about 530 entrants and 840 tasks.",
+    "In 12 of 16 configurations, no single best model could be identified. Changing the test design and scoring together altered a median of 16% of the comparisons between leading models.",
+    "The data do show which gaps to trust. Where a difference was statistically clear, it was reversed in only 4% of rebuilds. Where it was not, 32% flipped.",
+    "More data of the same kind helps less than variety. For one protein benchmark, the authors estimate that adding 50 proteins of under-represented types would sharpen the ranking by 27%, against 10% for 50 typical ones. This account rests on the abstract, as the full text was not available to us."
+   ],
+   "why": "The authors want leaderboards to publish a group of possible winners and not a single name. Until then, treat a narrow lead as a tie.",
+   "facts": [
+    "No clear winner: 12 of 16 configurations",
+    "Clear differences reversed: 4% of rebuilds",
+    "Unclear differences reversed: 32%"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40659", "date": "December 24, 2026" }
+  },
+  {
+   "id": "dogmabench",
+   "kicker": "Research agents",
+   "suptitle": "From DNA to protein",
+   "title": "Great programmers, uneven biologists: AI agents take on real lab studies",
+   "standfirst": "On 46 long tasks drawn from published experiments, the best agent solved two in three. Several strong coding models stayed below 30%.",
+   "body": [
+    "DogmaBench, built at North Carolina State University and Shanghai AI Laboratory, gives agents up to eight hours and a computer to solve problems taken from published lab studies on DNA, RNA and proteins. Fifteen agent set-ups took part.",
+    "Codex with GPT-6.2 Astra came first with 67.4% of tasks solved. GPT-6 Astra followed at 63.0% and GPT-6.1 Terra at 56.5%. The lowest score, 15.2%, went to GLM-5.3.",
+    "Being good with a computer is not enough. Scores tracked those on Terminal-Bench, a general test of computer work, only loosely. The authors write that agents 'routinely build working software pipelines yet miss key biophysical constraints'.",
+    "The agents could use the internet, and the authors discarded attempts that looked up hidden answers. With 46 tasks, a single one is worth about two points, so small gaps mean little."
+   ],
+   "why": "The code runs, the chart looks right and the biology is wrong. That is the kind of error a non-specialist will not catch.",
+   "facts": [
+    "First: Codex with GPT-6.2 Astra, 67.4%",
+    "Range: 15.2% to 67.4% across 15 set-ups",
+    "Time allowed: up to 8 hours per task"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40388", "date": "December 24, 2026" }
+  }
+ ]
+}

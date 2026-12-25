@@ -1,0 +1,88 @@
+{
+ "stories": [
+  {
+   "id": "erdos-longest-cycles",
+   "featured": true,
+   "brief": "A 1975 Erdős conjecture falls, with help from ChatGPT",
+   "kicker": "Graph theory",
+   "suptitle": "Erdős, 1975",
+   "title": "How long is the longest loop in a random network? ChatGPT helps settle Erdős's question",
+   "standfirst": "Three mathematicians in China say they have proved a 1975 conjecture on random graphs, starting from conversations with ChatGPT.",
+   "body": [
+    "Take a large number of points and join pairs at random. How long is the longest loop you can walk without visiting any point twice? In 1975 Paul Erdős conjectured that, once you fix the average number of links per point, the answer is almost always the same fraction of all the points.",
+    "Hanzhi Bai and Jin Yan of Shandong University and Xiaohan Wu of Nankai University now say he was right. Earlier work had covered dense networks and those near the point where loops first appear. Their result covers every density, and shows the fraction grows without jumps from zero towards one.",
+    "'We found the following result with assistance of ChatGPT, which settles the conjecture and confirms both suggestions,' the abstract says. The paper's AI statement credits discussions with ChatGPT for the main result and a first proof of the central theorem. It does not say which version was used.",
+    "The authors say a complete version has been checked in Lean, the software that verifies proofs line by line. We have not seen an outside expert's review; the preprint was posted on Thursday."
+   ],
+   "why": "Erdős left hundreds of short questions that anyone can read and few can answer. This one held for half a century, and the Lean check means readers need not take the AI's word for it.",
+   "facts": [
+    "Conjecture: Paul Erdős, 1975",
+    "Authors: Hanzhi Bai, Xiaohan Wu, Jin Yan",
+    "Checked in: Lean 4, according to the authors",
+    "Status: 22-page preprint"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40658", "date": "December 24, 2026" }
+  },
+  {
+   "id": "calabi-hypersurfaces",
+   "kicker": "Geometry",
+   "suptitle": "Soap films",
+   "title": "An endless soap film that fits in a ball, now in every dimension",
+   "standfirst": "A Copenhagen mathematician extends famous counterexamples to two conjectures by Calabi, after months of trying one public AI model after another.",
+   "body": [
+    "Minimal surfaces are the mathematical cousins of soap films. Eugenio Calabi conjectured that a complete one, with no edge, could not be squeezed into a limited space. For ordinary surfaces he was proved wrong, in 1980 for one version of the conjecture and in 1996 for the other.",
+    "Niels Martin Møller of the University of Copenhagen now builds such objects inside a ball in every higher dimension, which contradicts both versions. He notes that parts of the lowest-dimensional cases were already known among specialists.",
+    "He is open about the method. The argument came out of several months of attempts with successive public models from OpenAI, Anthropic and Google. 'The proof details were first drafted by these models and then extensively rewritten by the author,' he writes.",
+    "The result was then formalised in Lean twice, once by Gemini Neon and once by Claude Opus 5.5. Møller thanks Google and Anthropic for free account upgrades. The paper has not been peer reviewed."
+   ],
+   "why": "Asking two rival AIs to formalise the same proof separately is a cheap form of insurance. Expect other authors to copy it.",
+   "facts": [
+    "Author: Niels Martin Møller, alone",
+    "Formalised twice: Gemini Neon and Claude Opus 5.5",
+    "Earlier counterexamples for surfaces: 1980 and 1996"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.41446", "date": "December 24, 2026" }
+  },
+  {
+   "id": "automorphism-towers",
+   "kicker": "Algebra",
+   "suptitle": "Finite groups",
+   "title": "A team of agents climbs the tower of symmetries and finds no way to loop back",
+   "standfirst": "The symmetries of an object have symmetries of their own, and so on. Can the climb ever return to its start? Agents found the proof that it cannot.",
+   "body": [
+    "Every finite group, the mathematical description of symmetry, has its own group of symmetries. That one has another, and the chain goes on. Simon Thomas asked whether a chain could wander off and come back to where it began after two or more steps.",
+    "Hazel Mak's paper says no. If a finite group ever reappears in its own chain, then it was already there at the first step. The abstract states that 'the argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean'.",
+    "The paper's appendix describes agents from several companies in different roles: some proposed arguments, others tried to refute them and others revised. Mak directed the work, which took four days.",
+    "The paper is candid about what is missing. People have yet to review the wording of the theorem and whether it is new, and other proofs appeared while the project was under way."
+   ],
+   "why": "Lean can guarantee that a proof is correct. It cannot say whether the question was the right one or whether someone else got there first. That part remains human work.",
+   "facts": [
+    "Author: Hazel Mak",
+    "Proof found by: a system of AI agents",
+    "Duration: December 21 to 24",
+    "Still to come: human review of the statement and its novelty"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.41408", "date": "December 24, 2026" }
+  },
+  {
+   "id": "golden-library",
+   "kicker": "Lean",
+   "suptitle": "Formal libraries",
+   "title": "77 million lines of proof, and a mathematician asking who checks the definitions",
+   "standfirst": "David Jordan and a team at Anthropic had Claude write a vast library of quantum topology. Their audit of other AI libraries is the sobering part.",
+   "body": [
+    "Lean can certify that a proof follows from its definitions. It cannot tell you that the definitions mean what you think. That is the problem David Jordan, a quantum topologist, tackles in a guest post on Anthropic's site about a library of his field written by several versions of Claude.",
+    "The library covers 385 landmark theorems and 36 conjectures, in about 77 million lines. Just stating one of them, the cobordism hypothesis, took 15,661 lines. The set-up includes a referee that plants deliberate errors to see whether the tests catch them, and a rule that locks a statement before anyone starts proving it.",
+    "The team also checked AI-made libraries built by others. In six of them, about 1% of 13,605 sampled items had a critical or major error. A tougher audit of 11 libraries flagged 3,916 suspect items, which people have yet to confirm.",
+    "Jordan warns that 1% is not small in mathematics, where one flawed definition spoils everything built on it. It appeared in the same week that mathematicians called for a boycott of an Anthropic researcher over unreadable machine proofs. It is published by the company whose model did the work."
+   ],
+   "why": "The argument over AI mathematics is moving from 'is the proof valid?' to 'does it prove what it claims?'. This is an attempt to measure the second.",
+   "facts": [
+    "Size: about 77 million lines of Lean",
+    "Error rate in six outside AI libraries: about 1% of sampled items",
+    "Models: Claude Opus 5.5, Claude Opus 5.6, Claude Fable 5.2"
+   ],
+   "source": { "name": "Anthropic", "url": "https://www.anthropic.com/research/tools-for-a-golden-library", "date": "December 23, 2026" }
+  }
+ ]
+}
