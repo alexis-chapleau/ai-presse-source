@@ -1,0 +1,67 @@
+{
+ "stories": [
+  {
+   "id": "university-firewall-wordpress",
+   "kicker": "WordPress",
+   "suptitle": "AI-assisted attack",
+   "title": "351,000 sites scanned, six broken into: the modest yield of an attack built with AI",
+   "standfirst": "An attacker used an Indonesian university's firewall as a base and what looks like an AI coding agent to write the tools. Patched plugins did the rest.",
+   "body": [
+    "Researchers at Censys found 1,103 files that an attacker had left publicly readable on a firewall belonging to an Indonesian university. They describe a campaign against WordPress sites that began around December 22, The Hacker News reports.",
+    "One operation alone scanned more than 351,000 sites for a weakness in a file-upload plugin. The toolkit covers 14 vulnerabilities disclosed this year, plus others with no official number.",
+    "Several signs point to AI help. Seven of the 15 compiled scanners refer to a folder associated with OpenCode, an open-source coding agent, and 171 of 474 script names end in a version number, a mark of rapid revision.",
+    "The result was small. Censys counted six compromised sites belonging to five organisations, because many targets had installed the fixes. The attacker is unknown; a file path and a clock setting are consistent with Iran's time zone, which proves little."
+   ],
+   "why": "AI makes the attempts cheap and numerous, but it does not make a patched site vulnerable. If you run WordPress, turn on automatic updates for plugins.",
+   "facts": [
+    "Sites scanned for one plugin: more than 351,000",
+    "Confirmed break-ins: six sites, five organisations",
+    "Toolkit: 424 Python scripts, 15 compiled scanners",
+    "Found by: Censys"
+   ],
+   "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html", "date": "December 25, 2026" }
+  },
+  {
+   "id": "cinnabar-starling",
+   "brief": "Spies used off-the-shelf AI tools against US think tanks, says Acronis",
+   "kicker": "Espionage",
+   "suptitle": "Cinnabar Starling",
+   "title": "Off-the-shelf AI hacking tools turn up on a server aimed at American think tanks",
+   "standfirst": "Acronis describes a campaign against US policy and defence research groups in which AI did the scouting and a human kept the controls.",
+   "body": [
+    "Between July 22 and October 26, a group that Acronis calls Cinnabar Starling targeted American policy organisations, defence-related research institutes and groups involved in relations between China and Taiwan. The firm believes it serves Chinese strategic interests, based on the targets and the Chinese-language tools, The Hacker News reports.",
+    "The operator left a server exposed. On it were two publicly available AI platforms for testing security, CyberStrike AI and Xalgorix. They were used for reconnaissance, for assessing weaknesses and for attempts to exploit them.",
+    "The same machine ran an automated search for new flaws, powered by the DeepSeek v4-flash model. It worked through 22 open-source products, reading their source code and trying to write working exploits.",
+    "Acronis says a human still chose the targets, managed the tasks and reviewed what the agents produced. The summary we read does not say whether any target was actually breached."
+   ],
+   "why": "None of this required a secret model. The tools are public and the AI is cheap, so small organisations with interesting contacts should expect the attention once reserved for ministries.",
+   "facts": [
+    "Period: July 22 to October 26, 2026",
+    "Tools: CyberStrike AI, Xalgorix, DeepSeek v4-flash",
+    "Software searched for new flaws: 22 open-source products",
+    "Attribution: Acronis's assessment, not proven"
+   ],
+   "source": { "name": "The Hacker News", "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html", "date": "December 25, 2026" }
+  },
+  {
+   "id": "french-ministry-hesperis",
+   "kicker": "France",
+   "suptitle": "Investigation",
+   "title": "France investigates a hack of its interior ministry, and tells firms to rehearse going offline",
+   "standfirst": "Fewer than 20 accounts out of 15,000 appear to be affected. Nothing so far links the attack to AI, but the state is preparing for agents that attack by themselves.",
+   "body": [
+    "France's domestic intelligence agency is investigating a break-in at Hesperis, the system that gives interior ministry staff email on their work phones. The ministry disclosed it on Thursday and shut the system down, The Next Web reports.",
+    "So far, fewer than 20 of 15,000 accounts appear to be affected. The phones used by police officers and gendarmes in the field are not concerned. Part of the inquiry is whether the hackers worked for a foreign power. No country has been named.",
+    "In a separate case, the ministry suspended the online payment of traffic fines after a hacker published data that one specialist site says covers 2.7 million fines. The ministry says nothing shows the data came from its own systems.",
+    "On December 21, the country's cyber crisis centre told organisations to prepare to cut themselves off from the internet if AI agents attack them, according to Le Monde Informatique. It added that nothing links the attacks seen this Christmas to such agents."
+   ],
+   "why": "Unplugging is the oldest defence there is. Knowing in advance what must keep running without the internet is a useful exercise for any organisation, whoever the attacker turns out to be.",
+   "facts": [
+    "Accounts affected: fewer than 20 of 15,000, so far",
+    "Investigating: the DGSI, on instruction from the Paris prosecutor",
+    "Link to AI agents: none established"
+   ],
+   "source": { "name": "The Next Web", "url": "https://thenextweb.com/news/french-interior-ministry-hack-hesperis-dgsi-foreign-power", "date": "December 25, 2026" }
+  }
+ ]
+}

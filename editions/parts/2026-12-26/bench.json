@@ -1,0 +1,69 @@
+{
+ "stories": [
+  {
+   "id": "programbench-pro",
+   "brief": "Eight hours to clone Audacity: the best agent gets 69%",
+   "kicker": "Software",
+   "suptitle": "Rebuild it",
+   "title": "Eight hours to rebuild Audacity without seeing the code: the best agent gets 69 out of 100",
+   "standfirst": "A new benchmark gives AI agents a finished program and asks for a copy made from scratch. Seven of the 11 models score below 35.",
+   "body": [
+    "ProgramBench Pro asks a hard question: can an agent build a complete application by itself? Researchers from Tsinghua, Peking University and others chose 37 mature programs. The Decoder names Audacity, Zotero and Gitea among them. The agent can use the original as much as it likes, but gets no source code and no list of features.",
+    "After eight hours, the copy is tested on full usage scenarios. A scenario counts only if every step works. The best score is 69.1. According to The Decoder, it belongs to Claude Sonnet 5.5, followed closely by GPT-6 Astra, Claude Opus 5.5 and GPT-6.1 Sol. All the others are below 35.",
+    "The models tend to fail in the same ways. They miss less obvious variants of a feature, struggle with desktop programs that must be operated by eye, and misjudge how much time is left or whether they are finished.",
+    "Letting several agents explore and build in parallel, then compare their copy with the original, improved coverage. The newest models, such as GPT-6.3 Astra and Opus 5.6, are not among the names we saw."
+   ],
+   "why": "Two uses follow. Agents can now copy a good part of a mature program from its behaviour alone, which will worry software makers. And the last third is still out of reach, which should reassure them a little.",
+   "facts": [
+    "37 applications, 11 models, eight hours each",
+    "Best score: 69.1 out of 100",
+    "Below 35: seven models out of 11",
+    "Common failure: declaring victory too early"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.33947", "date": "December 21, 2026" },
+   "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/" } ]
+  },
+  {
+   "id": "3dgameagentbench",
+   "kicker": "Coding agents",
+   "suptitle": "Changing your mind",
+   "title": "The last request works. Look at what broke along the way",
+   "standfirst": "Agents built 65 games through 529 successive requests. Of 53 versions that passed every test of the final request, 25 had broken an earlier one.",
+   "body": [
+    "Real projects change as they go: a feature is added, then altered, then dropped. Most benchmarks test only the last request. 3DGameAgentBench follows the whole conversation, and works out which old rules still apply at each point.",
+    "The task is to build 3D games that run in a browser, over five to 11 turns. Researchers compared 25 combinations of model and tool. Counting the earlier rules changed the order at the top: GPT-6.3 Astra overtook GPT-6.2 Astra, 68.3 to 67.8. That gap is small.",
+    "Whole games are much harder than single features. The best agent satisfied every test of a game in only 15% of cases.",
+    "There is good news too. When the user changed a rule, agents applied it in 72 of 76 runs, and in all 72 the change lasted until delivery. They follow new orders well. What suffers is what nobody mentioned again."
+   ],
+   "why": "When you work with a coding agent over many requests, keep a list of what must still be true and have it tested after every change, not only the feature you just asked for.",
+   "facts": [
+    "65 games, 529 requests, 1,071 tests",
+    "Passed the final request but failed an earlier one: 25 of 53",
+    "Best share of games fully correct: 15.2%, GPT-6.3 Astra with Codex",
+    "Rule changes applied: 72 of 76 runs"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.41291", "date": "December 24, 2026" }
+  },
+  {
+   "id": "rsi4s-bench",
+   "kicker": "Research agents",
+   "suptitle": "Self-improvement",
+   "title": "Let a research agent rewrite its own tools, and it gets worse almost as often as better",
+   "standfirst": "A Peking University benchmark measures whether AI can improve its own scientific methods. The top model hardly ever tried.",
+   "body": [
+    "RSI4S-Bench turns 48 published studies, from life sciences to energy, into computer projects of four hours each. One agent does the work and another reviews it. At the higher levels, the reviewer may rewrite its own prompts, tools and code, Pandaily reports.",
+    "Over 384 comparisons with eight models, self-rewriting gave 183 better results, 171 worse ones and 30 ties. In about half of the runs, the agent changed nothing at all.",
+    "The best model, Gemini 4 Argon, modified its review program in only one of 48 tasks. Qwen 3.8 Flash did so in 40. Frequent editing did not bring steadier progress.",
+    "The benchmark was released together with Fili, a research assistant from YuanKong Intelligence, a company that took part in the study. We read a news summary and not the preprint itself."
+   ],
+   "why": "Self-improving AI is the great hope of some labs and the great fear of others. In this test, at this scale, it is close to a coin toss.",
+   "facts": [
+    "183 better, 171 worse, 30 ties",
+    "No self-modification: 49.7% of runs",
+    "Base: 48 published studies, four hours per project",
+    "Licence: MIT"
+   ],
+   "source": { "name": "Pandaily", "url": "https://pandaily.com/yuankong-intelligence-pku-proactive-research-agent-fili-rsi4s-bench-open-source", "date": "December 25, 2026" }
+  }
+ ]
+}

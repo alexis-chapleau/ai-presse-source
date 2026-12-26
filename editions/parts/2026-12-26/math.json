@@ -1,0 +1,91 @@
+{
+ "stories": [
+  {
+   "id": "coarse-hadwiger-astra",
+   "featured": true,
+   "brief": "ChatGPT finds two graph theory proofs that had resisted experts",
+   "kicker": "Graph theory",
+   "suptitle": "Step by step",
+   "title": "The AI failed when asked directly. So the mathematician took it around the back",
+   "standfirst": "Bartosz Walczak of Kraków publishes two proofs found by ChatGPT-6.3 Astra, along with the exact sequence of questions, failures included.",
+   "body": [
+    "Hadwiger's conjecture, from 1943, links the number of colours a network needs to the simpler networks hidden inside it. Its 'coarse' version looks at networks from far away, where small details blur. Walczak, of Jagiellonian University, now presents a proof of one form of it, found by ChatGPT-6.3 Astra.",
+    "The way there is instructive. Asked for the proof outright, the model failed. Walczak then gave it a related problem in a simple case, and it produced an argument. On the general case it failed again. Asked instead to adapt its first argument to a neighbouring question, it succeeded, and from there it reached the original goal.",
+    "The second proof concerns Scott's conjecture, which is known to be false in general. The new result implies, together with earlier work, that a known family of networks, Burling's construction, is in a precise sense the only thing that breaks it.",
+    "An earlier model wrote the first draft, and Codex drew the figures and checked arguments. Walczak revised the text and says he has verified every proof and takes full responsibility. There is no mention of a check in Lean, and the preprint has not been peer reviewed. A second paper will give a sharper form of the first result, also found by the AI."
+   ],
+   "why": "The human contribution here was choosing the next question. If a model fails on your problem, try an easier relative, then ask it to carry the method across.",
+   "facts": [
+    "Author: Bartosz Walczak, Jagiellonian University, alone",
+    "Proofs found by: ChatGPT-6.3 Astra",
+    "Checked by: the author; no Lean version mentioned",
+    "Direct attempts that failed: two"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40211", "date": "December 24, 2026" }
+  },
+  {
+   "id": "borodin-kostochka",
+   "kicker": "Graph colouring",
+   "suptitle": "Photo finish",
+   "title": "A 1977 conjecture is proved twice in three days, and AI worked on the second one",
+   "standfirst": "Brian Rabern and Chris Vlessis checked their proof by computer, then discovered that a mathematician named Wang had posted one two days earlier.",
+   "body": [
+    "How many colours do you need so that no two connected points share one? In 1977 Oleg Borodin and Alexandr Kostochka made a conjecture about networks whose busiest point has nine links or more. One colour fewer than that number of links is enough, unless they contain an equally large cluster in which everything is connected to everything.",
+    "On December 22, Rabern and Vlessis verified a full proof in Lean. 'Only then did we learn that Wang had posted a proof two days earlier,' they write. Their paper gives a second, different proof that borrows ideas from Wang's ending. It is verified in Lean as well.",
+    "The authors directed AI agents to develop and formalise both proofs and to prepare the text. To show that they had not copied, they went through all 648 recorded sessions with Codex and Claude, and report finding no reference to Wang's paper before their own verification.",
+    "The work grew out of years of research by Landon Rabern on the same problem, which the authors credit. The preprint has not been peer reviewed."
+   ],
+   "why": "With AI, several teams can reach an old problem in the same week. Session logs may become the new laboratory notebook, the evidence of who found what and when.",
+   "facts": [
+    "Conjecture: Borodin and Kostochka, 1977",
+    "Session files reviewed: 648, from Codex and Claude",
+    "Verified in: Lean 4, for both proofs",
+    "Length: 35 pages, with a four-page outline"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.39535", "date": "December 23, 2026" }
+  },
+  {
+   "id": "agentic-q-series",
+   "kicker": "Number theory",
+   "suptitle": "Manifesto",
+   "title": "'At some point enough is enough': two number theorists let the agents run, and stop",
+   "standfirst": "Their paper is packed with new results about series and partitions, all found, proved and formalised by AI. The point, they say, is how easy it was.",
+   "body": [
+    "Chris Jennings-Shaffer and Ali Uncu asked Claude Code to collect articles on their field, q-series and modular forms, which deal among other things with the ways of writing a number as a sum. They discussed with it what might be worth trying, and gave almost no guidance on how.",
+    "The agents checked conjectures numerically, proved them, wrote Lean versions and then readable proofs, while other agents audited the work. The authors wrote only the introduction and a section on the code. The rest comes from Claude Opus 5.5.",
+    "'This is what one can easily do following known paradigms, so imagine what could be done if someone really tried,' they write. They could have gone on, but 'at some point enough is enough'. They suspect that some colleagues are not honest about their use of AI in research, and add that there is no shame in it.",
+    "The agents also went through Jennings-Shaffer's own published papers and found many errors. 'We can make published sign errors a thing of the past.' The authors do not even recommend their code: anyone can ask an AI to build the same thing."
+   ],
+   "why": "Where the methods are known, routine theorems are becoming cheap. The authors' suggestion can be tried today: ask an AI to look for mistakes in work you have already published.",
+   "facts": [
+    "Authors: Chris Jennings-Shaffer (Fred Hutchinson) and Ali Uncu (Bath)",
+    "Model: Claude Opus 5.5, in Claude Code",
+    "Formalised in Lean: all results, according to the authors",
+    "Status: preprint"
+   ],
+   "opinion": true,
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40125", "date": "December 24, 2026" }
+  },
+  {
+   "id": "thrackle-six-fifths",
+   "kicker": "Geometry",
+   "suptitle": "Conway's puzzle",
+   "title": "Conway's drawing puzzle gives up a little more ground, with four AI systems on the job",
+   "standfirst": "The late John Conway asked how many lines a 'thrackle' can have. The best upper limit moves closer to his guess.",
+   "body": [
+    "A thrackle is a drawing of points and curves in which every pair of curves meets exactly once. Conway conjectured that it can never have more curves than points. Anyone can play with it on paper; nobody has proved it.",
+    "Ivan Filković now shows that the number of curves is at most about 6/5 of the number of points. A recent result had reached 29/24, so the limit moves from about 1.208 to 1.2. That is a small step, and he shows that his inequalities cannot go further by themselves.",
+    "Part of the proof is a large computer search that rules out eight troublesome figures. The correctness of the checker is proved in Lean, though the check itself runs as ordinary compiled code.",
+    "Filković thanks Astra, Fable, Neon and Codex for 'extensive assistance throughout this project', from exploring the problem to drafting the text. He takes full responsibility for the result, which has not been peer reviewed."
+   ],
+   "why": "Progress on famous puzzles often comes in fractions like this one. The careful statement of what Lean does and does not guarantee is worth imitating.",
+   "facts": [
+    "New bound: about 6/5 as many curves as points",
+    "Previous bound: 29/24",
+    "Conway's conjecture: no more curves than points",
+    "Author: Ivan Filković, alone"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.39642", "date": "December 23, 2026" }
+  }
+ ]
+}

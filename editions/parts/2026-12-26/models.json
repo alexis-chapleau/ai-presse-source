@@ -1,0 +1,67 @@
+{
+ "stories": [
+  {
+   "id": "glm-54-open-weights",
+   "brief": "Zhipu opens its 754-billion-parameter flagship, with a clause for big cloud firms",
+   "kicker": "Zhipu AI",
+   "suptitle": "Open weights",
+   "title": "Zhipu gives away its flagship, then tightens the small print four hours later",
+   "standfirst": "GLM-5.4 has 754 billion parameters and runs some of its layers more than once. Large companies that resell access must pass a security review first.",
+   "body": [
+    "Zhipu AI, known abroad as Z.ai, put the weights of GLM-5.4 on Hugging Face and ModelScope on December 23. The model had been announced a month earlier and sold through an API since December 2, Pandaily reports. The main download weighs about 780 GB.",
+    "Zhipu calls it its first flagship built on a 'Loop Transformer'. A set of layers with shared weights is executed repeatedly, so the model can compute for longer without gaining parameters. The company claims this puts it level with models of 2 to 3 trillion parameters. That is its own assessment.",
+    "GLM-5.4 reads text, images, video and files, and accepts up to a million tokens. Zhipu pitches it for coding in a broad sense, including games, 3D models and mechanical design.",
+    "The licence is Zhipu's own. Individuals, small teams and companies that build the model into their own products can use it commercially for free. Providers that sell access to the model itself must pass a security review if their revenue exceeds $1 billion over 12 months. Chinese reports say the first version of the licence set that bar at $10 billion, and that it was changed about four hours after the upload."
+   ],
+   "why": "Repeating layers is a way to get more thinking out of the same memory. If independent tests confirm it, model size will say even less about ability than it does now.",
+   "facts": [
+    "Size: about 754B parameters, 780 GB in the main format",
+    "Context: 1 million tokens in, 128K out",
+    "Licence threshold: $1 billion in revenue for companies reselling access",
+    "Runs with: SGLang, vLLM, TokenSpeed, Transformers"
+   ],
+   "source": { "name": "Pandaily", "url": "https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer", "date": "December 25, 2026" }
+  },
+  {
+   "id": "ling-33-flash",
+   "kicker": "Ant Group",
+   "suptitle": "Open source",
+   "title": "Ant's new open model gains 11 points without growing at all",
+   "standfirst": "Ling-3.3-flash is the same size as its predecessor, makes things up less often by its maker's count, and carries the permissive MIT licence.",
+   "body": [
+    "Ant Group's inclusionAI lab released Ling-3.3-flash on Saturday. It has 560 billion parameters, of which 25 billion work on each token, exactly like the previous version. It handles text, images and video, with a context of one million tokens, Pandaily reports.",
+    "The lab says the model scores 41 on the Artificial Analysis Intelligence Index, up from 30. On a test of factual questions, its rate of invented answers fell from 34.7% to 20.8%, while correct answers rose only slightly, from 31.8% to 34.0%. In other words, it mostly learned when to stay silent.",
+    "The model card is open about one thing that deserves attention. The team changed some of the benchmarks it reports on, refining 32 of 87 tasks in SkillsBench and 28 of 108 in Toolathlon. It says it corrected rubrics and instructions and added protection against cheating.",
+    "Running it at full context takes eight data-centre GPUs of the H200 class."
+   ],
+   "why": "An MIT licence is about as free as it gets, which sets Ling apart from this week's Tencent and Zhipu releases. Treat the scores on the edited benchmarks with care.",
+   "facts": [
+    "Size: 560B parameters, 25B active",
+    "Intelligence Index: 41, up from 30, as reported by inclusionAI",
+    "Invented answers: 20.8%, down from 34.7%",
+    "Licence: MIT"
+   ],
+   "source": { "name": "Pandaily", "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source", "date": "December 26, 2026" }
+  },
+  {
+   "id": "happyshrimp-2",
+   "kicker": "Alibaba",
+   "suptitle": "Music",
+   "title": "Alibaba's music model borrows a singer's voice, and their accent",
+   "standfirst": "HappyShrimp 2.0 writes songs of up to ten minutes and can take the melody from one recording and the voice from another. It asks for permission only in the documentation.",
+   "body": [
+    "Alibaba has released HappyShrimp 2.0, a model that imitates singing voices from reference recordings. The company says it captures technique, pronunciation and regional accent as well as tone, The Decoder reports.",
+    "Users can combine up to three recordings, for instance the tune of one and the voice of another. Duets work, and single lines can be rewritten with a text prompt while the rest of the song is meant to stay the same.",
+    "The API documentation requires users to have permission for other people's voices, songs or lyrics. Each song ends with an audible notice that it was made by AI, but developers can switch it off.",
+    "The rival service Suno goes further to check identity: users who want to sing with their own voice must record a randomly generated phrase. YouTube is launching a tool that looks for AI copies of participating artists' voices, so they can ask for removal."
+   ],
+   "why": "At about six cents a song with a reference voice, copying a singer now costs almost nothing. The only barrier described here is a rule in the documentation.",
+   "facts": [
+    "Length: up to ten minutes",
+    "Price: 0.2 yuan a song, 0.4 with reference audio (about 3 and 6 US cents)",
+    "Outside China: free trial at happyshrimp.ai, plans from $5 a month"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/", "date": "December 26, 2026" }
+  }
+ ]
+}
