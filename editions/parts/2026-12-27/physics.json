@@ -1,0 +1,83 @@
+{
+ "stories": [
+  {
+   "id": "dwarf-planet-claude",
+   "featured": true,
+   "brief": "Asked to find Planet 9, Claude found a dwarf planet candidate instead, in old public photos",
+   "kicker": "Astronomy",
+   "suptitle": "The solar system",
+   "title": "Asked to find Planet 9, an AI came back in five hours with a new dwarf planet candidate",
+   "standfirst": "The object had been photographed for more than a decade without being noticed. A student who studies galaxies found it with Claude, a week before learning that a team at MIT had seen it too.",
+   "body": [
+    "Nolan Koblischke, a doctoral student at the University of Toronto, studies galaxies and had until recently never searched for a dwarf planet. In November, Koblischke gave Claude Fable 5.2 a hard problem: find Planet 9, a large planet some astronomers suspect beyond Neptune, or failing that, a dwarf planet.",
+    "It did not find Planet 9. In just under five hours, it found a bright object moving slowly through old public images. The student's account was published by Anthropic, the maker of Claude, on December 8. We had not covered it.",
+    "The model chose to look along the Milky Way, where crowded stars hide faint objects and few had searched. It wrote its own software to subtract the stars, then tested up to 25,000 possible paths for each patch of sky. Having found a dot in 2019 images from NASA's TESS telescope, it followed it through other archives from 2010 to 2023.",
+    "The strongest proof came from people. A specialist, Mario Jurić, suggested other archives, and a Japanese telescope image showed the object exactly where the orbit predicted. It had not been used to calculate that orbit.",
+    "Then came a surprise. On November 16, a team at MIT published eleven new objects, and one of them was the same dot. The two sides pooled their measurements, which made the orbit about four times more precise, and Koblischke joined the paper as an author. The object remains a candidate: its size is estimated, not measured."
+   ],
+   "why": "The images had been public for years. As Koblischke notes, someone outside astronomy could have written the request. The next discoveries may already be sitting in an archive, waiting for someone to ask.",
+   "facts": [
+    "Estimated size: 700 to 900 km, about a third of Pluto's diameter",
+    "Rank: around 20th among known dwarf planets and candidates",
+    "Search time: just under five hours",
+    "Independent confirmation: a team at MIT, working separately"
+   ],
+   "source": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "date": "December 8, 2026"
+   }
+  },
+  {
+   "id": "irrational-cfts",
+   "kicker": "Theoretical physics",
+   "suptitle": "Phase transitions",
+   "title": "Physicists hunting for irregular worlds report five, with AI doing most of the calculations",
+   "standfirst": "The theories describe flat systems at the exact point where they change state. All the well-understood examples are unusually tidy. These appear not to be.",
+   "body": [
+    "When a magnet loses its magnetism, or a fluid is poised between liquid and gas, very different materials obey the same mathematics. For flat, two-dimensional systems, these descriptions are called conformal field theories. A number, the central charge, roughly measures how much is going on in each.",
+    "Up to a value of 1, the main family has been completely classified. Beyond that, most known examples have extra symmetries that make them solvable. Physicists expect a typical one to be messier, but no example has been conclusively established.",
+    "Dalimil Mazáč, in France, and Zechuan Zheng, at Canada's Perimeter Institute, now propose five candidates. The lowest has a central charge of about 1.1175, below the previous record for this class, 8/7, or about 1.143.",
+    "They started from the edge of the system and rebuilt the interior from it. They then found models on a grid that should behave the same way. Separate simulations of those grids gave closely matching results.",
+    "The paper is direct about the method: AI models 'carried out most of the numerical work'. GPT-6.3 Astra and Claude Opus 5.5 and 5.6 designed the searches, wrote and tested the programs, ran them and analysed the results. The authors take responsibility for the content."
+   ],
+   "why": "If confirmed, these would be rare examples of what nature may do most often: change state without hidden order. They remain candidates, supported by precise numbers and not by a proof.",
+   "facts": [
+    "Candidates: five, at four values of the central charge",
+    "Lowest: about 1.1175253",
+    "Cross-check: simulations on a grid agree closely",
+    "Models used: GPT-6.3 Astra, Claude Opus 5.5 and 5.6"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41365",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "rendezvous-rules",
+   "kicker": "Spaceflight",
+   "suptitle": "Trajectories",
+   "title": "An AI learns to plan spacecraft meetings by writing down its own mistakes",
+   "standfirst": "A Stanford team lets an agent fail, checks the orbit with ordinary software, and turns each failure into a short rule for next time.",
+   "body": [
+    "Bringing two spacecraft together is a delicate exercise. The path must respect safe distances, fuel and timing. AI agents can turn a request in plain language into such a calculation, but usually only after experts have written detailed instructions for them.",
+    "Researchers from Stanford and Italy's AI4I institute tried to let the agent write those instructions itself. Each trajectory it proposes is checked against the mission's requirements by conventional software. Failures are distilled into short rules, which guide later attempts.",
+    "On requests it had not seen, the number of complicated ones solved rose by up to 87.5%. Performance on ordinary requests was largely preserved.",
+    "The rules remain readable, so an engineer can inspect what the agent has learned. For now the work is limited to design on the ground, and the authors have yet to test whether the rules carry over to other phases of a mission."
+   ],
+   "why": "The recipe is worth remembering outside space: a strict automatic check, a written lesson after each failure, and a human who can read the lessons.",
+   "facts": [
+    "Gain on complex requests: up to 87.5% more solved",
+    "Check: deterministic software, not another AI",
+    "Institutions: Stanford, AI4I, Nvidia",
+    "Accepted at the AIAA SciTech conference, 2027"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40340",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

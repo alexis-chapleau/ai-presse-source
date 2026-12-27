@@ -1,0 +1,120 @@
+{
+ "stories": [
+  {
+   "id": "strong-bsd-openai",
+   "lead": true,
+   "kicker": "OpenAI",
+   "suptitle": "Millennium Prize Problems",
+   "title": "Six days after the weak form, OpenAI says its AI has proved the full Birch and Swinnerton-Dyer conjecture",
+   "standfirst": "Eight new papers claim the exact formula at the heart of one of mathematics' million-dollar problems, and well beyond the original question. No outside expert has yet reviewed them.",
+   "body": [
+    "OpenAI has posted eight manuscripts that claim to prove the strong form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems. They are dated December 25 and appeared on the company's GitHub page early on Sunday. The author is an internal model that OpenAI has still not named.",
+    "The conjecture concerns elliptic curves, a family of equations central to number theory. The weak form, which OpenAI claimed on December 19, says how many independent families of fractional solutions a curve has. The strong form goes further. It gives an exact formula for a number attached to the curve, called the leading coefficient, in terms of the curve's other properties.",
+    "The new papers state that formula for every elliptic curve over the rational numbers, then for every abelian variety, a higher-dimensional relative, over any number field. To get there, the model built a theory it calls synthetic arithmetic cohomology, set out in four companion papers. Formal proofs in the Lean language come with them, and OpenAI's notes say Lean covers the main formula.",
+    "Abhishek Saha, a mathematician in London, called the result 'incredible from a mathematical perspective', The Decoder reports. What struck Saha most was the pace: six days from the weak form to the strong one. Saha sees in it 'the clearest sign yet of something RSI-like going on internally', a reference to recursive self-improvement, an AI improving itself. That is one mathematician's inference, not something OpenAI has said.",
+    "Caution is in order. A Lean check confirms that a proof follows from its definitions, not that people understand it, and we found no independent check of the new files yet. The December 19 proof did pass one, run by Andrew Sutherland of MIT among others, according to Quanta. OpenAI also corrected a sentence in one of those earlier papers this week; it says the theorem is unchanged. In October it withdrew three other manuscripts because of a sign error."
+   ],
+   "why": "If it holds, a problem open since the 1960s has fallen in its fullest form, through theory that no human wrote. The work of reading it, and of deciding whether to believe it, now falls to a small group of experts who have not finished with the previous batch.",
+   "facts": [
+    "New: eight manuscripts, listed as family 387 in OpenAI's collection",
+    "Claimed: the exact formula for all abelian varieties over number fields",
+    "Weak form: claimed December 19 in an 896-page paper",
+    "Status: formalized in Lean by OpenAI; no human review published"
+   ],
+   "source": {
+    "name": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math",
+    "date": "December 27, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+    },
+    {
+     "name": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
+    }
+   ],
+   "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+    "credit": "THE DECODER"
+   }
+  },
+  {
+   "id": "np-hard-public-key",
+   "kicker": "Cryptography",
+   "suptitle": "Lattices",
+   "title": "A long-sought foundation for encryption, and its authors say every breakthrough idea came from ChatGPT",
+   "standfirst": "Two researchers claim to base public-key encryption on the difficulty of a problem known to be NP-complete. It is a draft, published fast, and it carries a condition.",
+   "body": [
+    "Most encryption rests on problems that are believed to be hard, without strong evidence that they must be. A preprint by Isaac Hair and Amit Sahai, of UC Santa Barbara and UCLA, claims a firmer footing: public-key encryption whose security follows from the worst-case difficulty of an NP-complete problem, one of the hardest puzzles whose answers are easy to check.",
+    "The problem asks whether a lattice, a regular grid in many dimensions, contains a very short step or only long ones. The authors say they recently proved it NP-complete at the precision they need. The encryption scheme itself is a known one, proposed by Oded Regev, with unusual settings. The novelty is the security proof.",
+    "There is a catch. The proof needs the lattice problem to resist even algorithms that run for a very long time, not only fast ones. NP-completeness alone does not guarantee that, and the authors say so. This is therefore a result about foundations, not a product to replace today's encryption.",
+    "The paper includes a table of who did what. Asking the research question: no AI. Approach, proof, writing and bug checking: AI. The authors 'emphasize that all breakthrough ideas' came from ChatGPT 6.3 Astra, run in persistent mode with the Codex tool. They call the text a preliminary draft and promise a revision in the coming weeks."
+   ],
+   "why": "After weeks of AI attacks on cryptography, this one builds rather than breaks. It also shows a new kind of author's note, in which the humans claim the question and hand the ideas to the machine.",
+   "facts": [
+    "Authors: Isaac Hair and Amit Sahai",
+    "Assumption: the lattice problem resists subexponential-time algorithms",
+    "Models used: ChatGPT 6.3 Astra; Claude Opus 5.5 and Fable 5.1 helped in trying to simplify",
+    "Status: preliminary draft, not peer reviewed"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40922",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "delaunay-ramulus",
+   "kicker": "Geometry",
+   "suptitle": "Multi-agent research",
+   "title": "How long can the detour be? A team of agents pins down a number sought since 1987",
+   "standfirst": "The answer is 1.5934986 and a string of further digits. A single AI, given the same question, found only half of the proof.",
+   "body": [
+    "Take points on a map and join them into triangles by a classic recipe called the Delaunay triangulation. Travel along the edges, and you will sometimes go farther than a straight line. How much farther, at worst? The question had been open for nearly four decades.",
+    "The first upper limit, in 1987, was 5.08 times the direct distance. Successive papers squeezed the answer between 1.5932 and 1.5949. Researchers at the University of Science and Technology of China now report the exact value, 1.5934986 and so on, proved in two different ways by a system of AI agents called Ramulus.",
+    "Ramulus breaks the work into many small jobs, each given to a fresh agent. An ordinary program, not an AI, keeps the record of which claims have been established, so that nothing depends on one agent's memory over a long session.",
+    "The comparison is telling. GPT-6.3 Astra on its own, both in ChatGPT and as a single coding agent, found the right lower limit but never proved the upper one.",
+    "The authors say they have checked both proofs, which run to more than 300 pages, and that computer programs verify the numerical steps. They also note that another researcher, Yutong Ai, independently posted a proof of the same value while they were working."
+   ],
+   "why": "The gain came less from a cleverer model than from better bookkeeping. One closed problem does not show how often the method works, as the authors acknowledge.",
+   "facts": [
+    "Exact value: 1.5934986…",
+    "Previous limits: 1.5932 below, 1.5949 above",
+    "Proofs: two, more than 300 pages together",
+    "Code and proofs are public on GitHub"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41435",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "sharp-second-main-theorem",
+   "kicker": "Complex analysis",
+   "suptitle": "A question from 1925",
+   "title": "'Our role was to formulate the questions': GPT-6.3 extends a century-old theory to surfaces",
+   "standfirst": "Three mathematicians publish a preliminary proof in a field founded by Rolf Nevanlinna. The model wrote it; they steered.",
+   "body": [
+    "In 1925, Rolf Nevanlinna found a precise way to measure how often a function takes each possible value. It sharpened a famous theorem of Picard, which says that a non-constant function on the whole complex plane can miss at most two values. Extending his theory to higher dimensions has kept specialists busy ever since.",
+    "Bin Guo, Lei Hou and Song-Yan Xie now post a proof for complex surfaces. It bounds how fast a curve drawn on such a surface can grow by how often it meets a chosen boundary. They say the bound is the best possible, and that it drops an assumption earlier work needed.",
+    "Their description of the work is candid. They put questions to GPT-6.3 and guided its successive attempts. The model generated the proof, then was used to test the arguments, look for counterexamples and revise the text.",
+    "They are sharing the paper early, they write, to encourage work on a related open problem, the Green–Griffiths–Lang conjecture, in higher dimensions. A more polished version is promised."
+   ],
+   "why": "The division of labour is becoming familiar: people choose the question and judge the answer, and the model does what lies between. Other specialists have yet to check this proof.",
+   "facts": [
+    "Model used: GPT-6.3",
+    "Setting: curves on two-dimensional complex surfaces",
+    "Status: preliminary version, not peer reviewed"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40979",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

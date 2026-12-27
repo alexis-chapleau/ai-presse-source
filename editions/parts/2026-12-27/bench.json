@@ -1,0 +1,82 @@
+{
+ "stories": [
+  {
+   "id": "rsibench",
+   "brief": "Seven models try to improve their own tools: all gain a little, then stall",
+   "kicker": "Self-improvement",
+   "suptitle": "New benchmark",
+   "title": "Told to improve their own tools, seven AI models all gain a little, then hit a wall",
+   "standfirst": "RSIBench measures a modest, concrete version of self-improvement. The best model gained 8 points in five rounds. Thirty rounds brought no more.",
+   "body": [
+    "Talk of AI improving itself usually stays abstract. RSIBench, by a team from the University of British Columbia, Waterloo, Google and other institutions, tests a limited form of it. The model itself stays fixed, but it may rewrite its 'harness', the surrounding code and instructions that decide how it uses tools and handles errors.",
+    "Seven models each had five rounds to study their past work and revise that code. They were then judged on 50 tasks they had not seen, in terminal work, software engineering, science and adapting to new environments.",
+    "All seven improved overall. Claude Opus 5 gained the most, 8.33 points, to reach 44.75%. Kimi K3 gained 7.05 points at about a fifth of the cost. GPT-5.5 gained only 0.55: it got better on the science tasks it practised and lost 8.33 points on new ones.",
+    "Improvements did not always travel, either. A harness tuned for one field could help in another or harm it. And in two longer trials of 30 rounds, no revision was accepted after the fourth.",
+    "The authors warn that small differences mean little here. Each result rests on a single search and between 8 and 15 test tasks per field."
+   ],
+   "why": "This is what self-improvement looks like today: real, small and soon exhausted. The gap between practised and new tasks is the figure to ask for whenever a company claims its agent 'learns'.",
+   "facts": [
+    "Best gain: Claude Opus 5, +8.33 points",
+    "Smallest: GPT-5.5, +0.55 points",
+    "Long trials: nothing accepted after round 4 of 30",
+    "What changes: the code around the model, not the model"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "cadflow",
+   "kicker": "Engineering",
+   "suptitle": "Design software",
+   "title": "Drawing a part is easy, finishing the job is not: 12 models take on professional design work",
+   "standfirst": "GPT-6 Astra leads with 72 out of 100 on assignments an engineer might receive. Eight of the twelve models stay below 50.",
+   "body": [
+    "Computer-aided design is a good test for AI that claims to do professional work: it demands a sense of space, patience and precision, and mistakes can be checked. CADFlow offers 130 assignments, from mechanical parts and buildings to circuit boards.",
+    "Each comes with a detailed brief and the usual pile of drawings, specifications and existing files. The agent must work in real design software and deliver a coherent project. Programs check the hard constraints; another AI inspects the rest.",
+    "GPT-6 Astra scored 71.93, ahead of GPT-6.1 Sol at 69.22 and Claude Opus 5.5 at 66.11. Then comes a drop: Claude Fable 5.1 reached 52.42, and everyone else fell below 50. Seed2.1 Pro closed the list at 11.67.",
+    "Basic shapes are no longer the obstacle. Models stumble on long projects, on parts that must fit together, on exporting files and on preparing for manufacture.",
+    "One reservation: the judge was GPT-6 Astra, the model that came first. The authors say their scores agree with those of human experts, and they tested other judges."
+   ],
+   "why": "For engineers, AI is already a decent drafter and not yet a colleague to whom you can hand a whole project. Check the assembly and the exports first.",
+   "facts": [
+    "130 assignments in five fields",
+    "Top three: GPT-6 Astra 71.93, GPT-6.1 Sol 69.22, Claude Opus 5.5 66.11",
+    "Claude Opus 5.5 used almost five times as many tokens as the leader",
+    "Judge: GPT-6 Astra, compared with human experts"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41332",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "titrate",
+   "kicker": "Method",
+   "suptitle": "Cheaper testing",
+   "title": "How many questions does an exam for AI really need?",
+   "standfirst": "Testing an agent on every task is slow and expensive. A new method stops early, once the score is accurate enough.",
+   "body": [
+    "Running an AI agent through a full benchmark can cost a great deal. Much of it is unnecessary, argue Junda He and colleagues. On SWE-bench Verified, a coding test, a score can miss by twenty successes and still land within four points of the final figure. On a smaller test, CORE-bench Hard, two is already too many.",
+    "Their method, called Titrate, asks first how precise the score has to be. It then picks tasks one after another and stops when that precision is reached. To know when, it replays the procedure on earlier agents whose full results are known.",
+    "With a tolerance of four points and a target of 95% reliability, the method achieved 91% to 97% across six benchmarks. The strongest rival fell as low as 73% in places.",
+    "Where each task is normally attempted several times, choosing which ones to repeat took about 20% fewer runs for much the same error."
+   ],
+   "why": "Rankings often separate models by a point or two. This work is a reminder to ask how wide the margin of error is before declaring a winner.",
+   "facts": [
+    "Tested on six benchmarks against six other methods",
+    "Reliability: 91% to 97%, for a target of 95%",
+    "Repeated attempts: about 20% fewer runs",
+    "To be presented at ICLR 2027"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40453",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

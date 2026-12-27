@@ -1,0 +1,85 @@
+{
+ "stories": [
+  {
+   "id": "hy-world-3",
+   "kicker": "Tencent",
+   "suptitle": "3D worlds",
+   "title": "Tencent's new model builds a 3D room from a photo, then lets you move the chair",
+   "standfirst": "Hy World 3 turns text or pictures into scenes that can be explored and rearranged. It beat its rivals in Tencent's own comparison, but missed the company's own standard for geometry.",
+   "body": [
+    "Tencent has released Hy World 3, a model that turns a sentence, one or more images or a panorama into a three-dimensional scene. The company launched it on December 22, Pandaily reports. It sees uses in video games, virtual reality and the training of robots.",
+    "Earlier systems of this kind mostly produced scenery to walk through. This one separates objects from the background and turns them into individual models. A coding agent then looks at the scene from several angles and adjusts where each object sits. A user can move a chair in Blender, a common 3D program, without rebuilding the room.",
+    "The system starts with a very detailed panorama, then imagines the views from other positions. A memory of viewpoints helps it recognize places it has already shown, even hundreds of frames later.",
+    "The Decoder notes that Hy World 3 came out ahead of its rivals in a comparison published by Tencent, but fell short of the company's own standard for geometry. We found no independent test."
+   ],
+   "why": "A scene you can edit is worth far more to a game studio or a robotics lab than a pretty backdrop. Here, the coding agent is what makes the difference.",
+   "facts": [
+    "Input: text, one or several images, or a panorama",
+    "First step: an 8K panorama",
+    "Released: December 22",
+    "Comparisons: published by Tencent itself"
+   ],
+   "source": {
+    "name": "Pandaily",
+    "url": "https://pandaily.com/tencent-hunyuan-hy-world-3-navigable-editable-3d-worlds",
+    "date": "December 23, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+    }
+   ]
+  },
+  {
+   "id": "neutrino-2",
+   "kicker": "Fermion Research",
+   "suptitle": "Models that fit on a laptop",
+   "title": "A big reasoning model squeezed to 4.8 gigabytes. Some users say it goes round in circles",
+   "standfirst": "Neutrino-2 is small enough for a fanless MacBook Air. The start-up reports almost no loss of accuracy, but early testers describe endless loops.",
+   "body": [
+    "Fermion Research, a start-up, has released Neutrino-2, a reasoning model with 26.4 billion parameters packed into a 4.8-gigabyte file. That is a quarter of the size of the official download, and small enough for modest laptops and graphics cards, Tom's Hardware reports.",
+    "It is not a new model but a compressed copy of Inkling 2 Mini, released last month by Thinking Machines Lab. Compression works by storing each number with less precision. Models usually use 16 bits per number; Neutrino-2 averages about 1.5, by the site's estimate.",
+    "The company says it keeps 98.8% of the original's accuracy on average. The loss is larger on a test of graduate-level science questions, where the score falls from 85.6% to 78.8%.",
+    "In Fermion's own tests, none of 11,689 prompts ended in a loop. Users tell another story. One counted the same command run 164 times in a row over about 30 minutes. The original model has a similar weakness, and Fermion has already issued fixes."
+   ],
+   "why": "A private, offline assistant on an ordinary laptop is getting closer. For now, give it short tasks and keep an eye on it.",
+   "facts": [
+    "File: 4.8 GB, against about 19.5 GB for the official version",
+    "Speed on a MacBook Air: up to 102 tokens a second with a helper model, 44.4 without",
+    "Weak spot: specialized knowledge",
+    "Based on: Inkling 2 Mini, from Thinking Machines Lab"
+   ],
+   "source": {
+    "name": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+    "date": "December 26, 2026"
+   }
+  },
+  {
+   "id": "lightmanip-0",
+   "kicker": "Robotics",
+   "suptitle": "Shenzhen",
+   "title": "One model for many robots: a Chinese start-up doubles the best rival's score, and still fails most tasks",
+   "standfirst": "LightManip-0 plans first and acts second, and can drive arms it was not tuned for. The company has opened it to developers.",
+   "body": [
+    "Light Origins, a robotics company in Shenzhen, unveiled LightManip-0 on December 24. It is a single model meant to handle objects with robots of different designs, without being retrained for each task. Developers and researchers can try it through a public beta, Pandaily reports.",
+    "The model writes a detailed plan, then alternates between looking and moving. It changes the plan only when the goal or the physical situation changes, so one plan can guide dozens of movements.",
+    "In the company's own simulated tests, on six tasks with three different two-armed robots, it succeeded 43.8% of the time. The best competitor reached 19.9%. On a public benchmark with another arm, it managed 28.5%.",
+    "One experiment stands out. With the same model, replacing short instructions with detailed plans raised success from 57.4% to 75.1%."
+   ],
+   "why": "Robots still fail more often than they succeed at general tasks. The jump that came from better plans alone suggests that part of the problem is how we give them orders.",
+   "facts": [
+    "Success on six tasks, simulated: 43.8%, against 19.9% for the best baseline",
+    "Public benchmark RoboDojo Open-8: 28.5%",
+    "From first training to release: a little over two months",
+    "All figures come from the company"
+   ],
+   "source": {
+    "name": "Pandaily",
+    "url": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

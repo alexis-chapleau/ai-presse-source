@@ -1,0 +1,56 @@
+{
+ "stories": [
+  {
+   "id": "additive-illusion",
+   "brief": "AI predicts each ingredient well and the mixture badly, a study of five fields finds",
+   "kicker": "Method",
+   "suptitle": "The 'additive illusion'",
+   "title": "AI knows each ingredient and misses the recipe",
+   "standfirst": "Models that predict experiments look impressive because single effects are easy. On how two things act together, where surprises hide, their guesses often make matters worse.",
+   "body": [
+    "Give an AI two cancer drugs and it can tell you how each behaves. Ask what they do together and it may be better to ignore its answer. That is the finding of a study from Shenzhen University covering five fields: human behaviour, chemical reactions, cancer drug combinations, proteins and gene activity in single cells.",
+    "The researchers split each prediction in two: the sum of the separate effects, and the interaction between them. Models did well on the first. On the second, simply replacing their predictions with zero made the overall result more accurate, except close to examples they had already seen.",
+    "Newer and larger models did not fix it. In the behavioural tests, four commercial models, including GPT-6 Astra and Claude Fable 5, tracked single effects closely, with correlations of 0.85 to 0.88. On interactions they were near zero. Letting models reason longer made those errors larger.",
+    "Combining rival AIs did not help either, because they tend to make the same mistakes. Independent humans do not. In simulated laboratories, choosing the AI's highest-scoring combinations gave good short-term results but kept missing the best synergies."
+   ],
+   "why": "Discovery often lies in the interaction: two weak drugs that work together, or a catalyst that suits only one reaction. The authors' advice is to keep complete controls, independent human judgment, and an eye on where the models disagree.",
+   "facts": [
+    "Five fields tested, from psychology to single cells",
+    "Single effects, behavioural tests: correlation of 0.85 to 0.88",
+    "Interactions, same models: about zero",
+    "Status: preprint, code published"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40334",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "skydive-to-lab",
+   "kicker": "Laboratories",
+   "suptitle": "Robots and screens",
+   "title": "Full marks for all 16 scans. Only four used the right voltage",
+   "standfirst": "A new test bed follows an AI's clicks all the way to what the instrument did. It shows how a perfect score can hide a wrong measurement.",
+   "body": [
+    "Many laboratory instruments are run from a screen, so AI agents that click like people could in principle operate them. But when a tube stays in its rack, what went wrong? The agent may have missed the button, or tried to grip too early. A simple score does not say.",
+    "SkydivetoLab, built by an academic team, links every click to the operation it triggered and to the resulting movement or measurement. Ten agents were put through 200 trials in simulation, on robot tasks and scientific software.",
+    "Often the agents knew what to do but could not point. In paired trials, pressing the button the agent named, instead of the spot it clicked, raised successful tube transfers from 10 to 17 out of 18.",
+    "Elsewhere the problem was procedure. Given only the goal, the agents never managed to remove a cap. With written steps, they did it 10 times out of 18 by clicking and 16 by naming the button.",
+    "The most troubling result came from a microscope program. It gave full credit to 16 scripted scans, of which only four used the voltage requested."
+   ],
+   "why": "Automated labs will be judged by automated checks. If the check looks only at whether a scan was made, and not how, wrong data will enter the record with a perfect grade.",
+   "facts": [
+    "200 trials, ten agents, eight tasks, all simulated",
+    "Tube transfer: 10 of 18 by click, 17 of 18 by button name",
+    "Cap removal: impossible without written steps",
+    "Code and data are public"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40507",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}
