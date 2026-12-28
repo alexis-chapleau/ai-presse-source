@@ -1,0 +1,79 @@
+{
+ "stories": [
+  {
+   "id": "deterministic-travel-agent",
+   "kicker": "Production agents",
+   "suptitle": "Field report",
+   "title": "They kept rewriting the prompt. What fixed the travel agent was ordinary code",
+   "standfirst": "Of 308 corrections to an AI agent at a large travel site, 80% changed only code and 2% only the instructions. Its author explains the rule behind that, and the incidents that led to it.",
+   "body": [
+    "For three weeks, travellers who asked an AI agent for flights to London or Rome were told that flight search was unavailable. Nothing was down. The model was sending a city code where the supplier wanted an airport code. In another week, more than a quarter of car searches came back in pounds or euros, because the model had filled in an optional field.",
+    "The agent runs as an internal pilot inside a large online travel platform, which the paper does not name. Its author, Anantharaman Janakiraman, writes that the first fixes were sentences added to the prompt, 'and they did not hold'. One made things worse: it told the model to report an outage and not to try again.",
+    "The team rebuilt the agent around one rule. The model does two things: it works out what the traveller means and writes the reply. Code decides everything that has to be right, such as currency, totals, filters and what gets saved. It works from structured data, never by searching the traveller's words.",
+    "Testing has four layers, including simulated travellers with personalities who talk to the real system. In eight days they held 696 conversations. An AI judge raised 223 problems, and people confirmed 121 of them. Nearly half of the judge's findings, in other words, were not defects.",
+    "This is one team's account of its own system, with no comparison group. The author used Claude to help draft the paper."
+   ],
+   "why": "Try it on your next agent bug: before adding a sentence to the prompt, ask whether a function could make the mistake impossible. And check your AI judge's findings by hand before trusting the score.",
+   "facts": [
+    "Setup: one agent on LangChain's Deep Agents and LangGraph, about 50 tools, 13 skills",
+    "308 merged fixes: 80% code only, 2% instructions only",
+    "Tests: 6,123 offline tests and 136 reference cases",
+    "Simulated travellers: 121 real defects found in eight days, 65 fixed"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40356",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "agent-handoffs-change-meaning",
+   "kicker": "Agent teams",
+   "suptitle": "Handoffs",
+   "title": "'Must' becomes 'could': what gets lost when one agent briefs the next",
+   "standfirst": "In one handoff out of six, a claim changes status along the way. The facts survive, but the decision can flip.",
+   "body": [
+    "An agent resuming a job, or taking over from another, usually starts from a written summary. A study of 360 tasks looks at what those summaries do to the work.",
+    "The authors give an example. One reviewer requires payment tests to pass before a release. Another suggests adding dark mode some day. The handoff lists both under 'open items'. The next agent may ship without testing, or wait for dark mode.",
+    "They found an unjustified change of status in 16.8% of single handoffs: a requirement turns into a suggestion, or an open question into a conclusion. More surprising, even when every fact asked about could still be recovered, agents reversed 32.7% of the decisions they had made with the full record.",
+    "Wording matters too. The same plan is followed more often when presented as a commitment. And a handoff that rightly says 'wait' can keep the next agent waiting after the evidence has arrived. Highlighting unresolved issues helped agents respect limits, but also discouraged action that was justified."
+   ],
+   "why": "In your handoff notes, label each item as required, suggested or undecided, say what evidence would change the decision, and link to the original record.",
+   "facts": [
+    "Tasks: 360, from six public collections",
+    "Change of status: 16.8% of single handoffs",
+    "Decisions reversed although the facts were recoverable: 32.7%",
+    "Preprint, 30 pages"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40097",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "security-advisor-says-none",
+   "kicker": "Secure code",
+   "suptitle": "Coding agents",
+   "title": "The security adviser for coding agents works better when it is allowed to say 'nothing here'",
+   "standfirst": "Constant warnings make agents block legitimate users. A short, local hint, given only when needed, does more.",
+   "body": [
+    "Coding agents often leave out security checks that the project already contains. Researchers tested a remedy that needs no training: before the agent edits a function, a second model reads the surrounding file and says in one sentence which input an attacker controls and what must be enforced there.",
+    "They tried it on 138 real security fixes from 110 open-source projects. There was a catch. An adviser that always asks for a check gains security partly by rejecting valid input. With the Haiku model, 7 to 17 percentage points of normal behaviour were lost where no fix was needed.",
+    "The answer was to let the adviser reply 'none', and to make it name the legitimate inputs that must keep working. That brought normal behaviour back to the level of a simple reminder. The compact version beat that reminder on security by 13 to 17 points, depending on the model.",
+    "There are limits. Attackers who can rewrite code in the repository reduce the benefit, and it did not help when agents had to build whole features."
+   ],
+   "why": "If you add security instructions to your agent, make them specific to the file and say which inputs must keep working. Then test that valid requests still pass, not only that attacks fail.",
+   "facts": [
+    "Test set: 138 fixes from 110 Go, npm and PyPI projects",
+    "Gain over a generic reminder: 14.7 points (Haiku), 13.0 (DeepSeek), 17.4 (Sonnet)",
+    "Cost: about a fifth more with Haiku as adviser"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40693",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

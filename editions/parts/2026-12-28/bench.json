@@ -1,0 +1,80 @@
+{
+ "stories": [
+  {
+   "id": "cartoon-caption-contest",
+   "brief": "AI thinks AI is funny. People disagree, three times out of four",
+   "kicker": "Humour",
+   "suptitle": "New Yorker contest",
+   "title": "AI models find their own jokes hilarious. The New Yorker's finalists do not",
+   "standfirst": "In 74% of duels, former finalists of the caption contest preferred the human line to GPT-6.2 Astra's. AI judges mostly chose the machine.",
+   "body": [
+    "Every week, The New Yorker prints a cartoon without a caption and picks three finalists from about 4,000 entries. Researchers at the company Mercor gave 141 of these cartoons to GPT-6.2 Astra. A panel of 40 former finalists and winners then compared its captions with the published ones, without being told at the start that AI was involved.",
+    "The humans won 74% of the duels. On a scale from 0 to 7, their captions averaged 3.2, a full point above the machine's. People with no background in comedy also preferred the human lines, but less often: 62%.",
+    "Win rates have barely moved since GPT-4o. The scores tell a kinder story: about a third of the gap has closed. The models did well on originality and wordplay. Humans won on brevity and clarity.",
+    "When Claude, Gemini and Astra models judged, they usually preferred the AI's captions, and saw great progress from one generation to the next. The researchers suspect that models trained with AI judges learn to write what those judges like."
+   ],
+   "why": "The joke is on the graders. Many tests of AI now use AI to mark the answers, and this is a case where the marks rose while the people in the room barely noticed.",
+   "facts": [
+    "Cartoons: 141",
+    "Judges: 40 former finalists and winners",
+    "Human win rate: 74% with experts, 62% with non-experts",
+    "Heavy human defeats of the AI ('much better'): down from 31% to 18% over the generations"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+    "date": "December 27, 2026"
+   }
+  },
+  {
+   "id": "code-migration-benchmark",
+   "kicker": "Software",
+   "suptitle": "New benchmark",
+   "title": "Translate a whole program into another language: the best model gets just over halfway",
+   "standfirst": "The leader costs $112 a test and stumbles on the old bank language COBOL, where three cheaper rivals do better.",
+   "body": [
+    "Moving old software to a modern language is among the most expensive jobs in computing. Australia's Commonwealth Bank spent around $750 million over five years leaving COBOL. A new benchmark checks whether AI can do it alone.",
+    "It contains 30 command-line programs to translate between five modern languages, and 10 COBOL systems to move to Java. The new program must behave like the old one in hidden tests, 6,972 in all. A checker gives zero to submissions that cheat, for example by calling the original.",
+    "Of 23 models, Claude Fable 5 came first with 55.1%, followed by Claude Opus 4.8 at 47.2% and GPT 5.5 at 45.2%. On COBOL the order changes: GPT 5.5, Claude Opus 4.7 and GLM-5.2 share first place at 70%, while Fable 5 gets 40%.",
+    "The price gap is wide. Fable 5 cost about $112 a test, GPT 5.5 about $6. Python was the easiest target and Rust the hardest. The paper does not include the newest models, such as Opus 5.6 and GPT-6.3 Astra, among its top seven, and uses a single agent program for all."
+   ],
+   "why": "Half a migration is not half the value: a program that fails some of its tests cannot replace the old one. The result does suggest choosing a model by task, not by overall rank.",
+   "facts": [
+    "Best overall: Claude Fable 5, 55.1%",
+    "Best on COBOL: three models tied at 70.0%",
+    "Most open-weight models: between 9% and 28%",
+    "Hidden tests: 6,972"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40054",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "edgecase-ehr",
+   "kicker": "Medicine",
+   "suptitle": "New benchmark",
+   "title": "Shown the strangest patients in the literature, AI raises the alarm too often and misses the lesson",
+   "standfirst": "On rare cases, warnings of sepsis or organ failure from one of the best models were right about one time in five.",
+   "body": [
+    "Case reports, the short articles in which doctors describe a baffling patient, have often been the first sign of something new. The first warnings about AIDS came that way. A team including Microsoft's Eric Horvitz has turned such reports into a test for AI.",
+    "Each report is rewritten as an ordinary hospital record, with checks to remove information that was only known later. The model must do two things: predict what will happen from the admission note, then read the full record and say what is unusual about it.",
+    "Fifteen models took part. On sepsis and acute organ failure, GPT-6.3 Astra's precision was between 16.7% and 20.4%: when it predicted trouble, it was usually wrong. Diagnoses relied heavily on conditions already named on arrival.",
+    "On the second task, models missed more than half of the insights the doctors had drawn, especially about mechanisms and new research questions. Training open models on the collection improved their predictions. The records are reconstructions, not real files."
+   ],
+   "why": "Medical exams reward knowing the usual. Discovery often begins with noticing the unusual, and here models still trail the doctors who wrote the reports.",
+   "facts": [
+    "Models tested: 15",
+    "Precision on sepsis and organ failure: at most 20.4%",
+    "Insights missed: more than half",
+    "Data: case reports published after the models were trained; public"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41423",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

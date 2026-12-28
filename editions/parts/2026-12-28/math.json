@@ -1,0 +1,110 @@
+{
+ "stories": [
+  {
+   "id": "density-hales-jewett-seven-pages",
+   "kicker": "Combinatorics",
+   "suptitle": "New proof",
+   "title": "A famous theorem now fits in seven pages, with help from ChatGPT and a computer check",
+   "standfirst": "Three mathematicians give a short, self-contained proof of the density Hales–Jewett theorem. 'We take full responsibility for the paper and are proud of it.'",
+   "body": [
+    "Think of noughts and crosses in a great many dimensions. The density Hales–Jewett theorem says that if you fill any fixed share of the squares, however small, then with enough dimensions you cannot avoid completing a line. Furstenberg and Katznelson proved it first.",
+    "Jan Hubička, Matěj Konečný and Stevo Todorčević now offer a proof in a seven-page paper. It relies only on counting arguments and assumes no earlier result.",
+    "The authors say plainly what AI did. The basic idea came out of their discussions about another project. ChatGPT Sol 6.2 then served as 'a proof-writing assistant' and produced the version in Lean, the language in which a computer checks each step. ChatGPT Astra 6.3 and Gemini Carbon helped polish the text.",
+    "Small green marks in the margin link each statement to its verified version. The paper is a preprint, but the formal check covers the full proof."
+   ],
+   "why": "After weeks of proofs running to thousands of pages, this is the other way to use AI: people have the idea, the machine helps write and check it, and the result is short enough to teach.",
+   "facts": [
+    "Length: 7 pages",
+    "Theorem first proved by: Furstenberg and Katznelson",
+    "Formal proof in Lean: complete and public",
+    "AI used: ChatGPT Sol 6.2 and Astra 6.3, Gemini Carbon"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40705",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "hochster-human-vs-ai",
+   "kicker": "Human and machine",
+   "suptitle": "Formal proofs",
+   "title": "A person and an AI formalize the same theorem. The AI needed the person's notes",
+   "standfirst": "A rare fair comparison of human and machine proofs in Lean ends without a winner.",
+   "body": [
+    "Hochster's theorem, from 1969, connects algebra and topology. Nobody seems to have put it in a form a computer can check, which made it a good test. Fangming Li did it by hand. Archibald Browne had it done by Logos, an AI system. Neither version used code from the other.",
+    "The machine failed at first. It succeeded once Li gave it a rewritten version of Hochster's text with more detail in the proofs.",
+    "The human version required invention: concepts missing from the standard library had to be built, and one of Hochster's definitions was changed to make the work manageable. The result can be reused by others. The authors compared the two on concision, speed of checking and faithfulness to the original.",
+    "They found it 'difficult to say' which was better overall, since each had its strengths. The idea for the comparison came from Kevin Buzzard, a leading figure in formal mathematics. Li also used Claude Code to revise the human version after reviewers' comments."
+   ],
+   "why": "Millions of lines of machine-made proof have appeared this year. This comparison asks the question that will decide their value: can anyone build on them?",
+   "facts": [
+    "Theorem: Hochster, 1969",
+    "AI system: the Logos harness",
+    "Key help: a more detailed text written by the human formalizer",
+    "Both versions are public"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40714",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "cubic-splines-counterexamples",
+   "kicker": "Numerical analysis",
+   "suptitle": "Counterexamples",
+   "title": "The rule had two known exceptions. With Claude, mathematicians find infinitely many",
+   "standfirst": "A formula for smooth surfaces, long suspected to be exact, fails far more often than anyone had shown.",
+   "body": [
+    "Engineers draw smooth surfaces by gluing together simple pieces over a network of triangles. How much freedom does that leave? A formula by Larry Schumaker gives a minimum. Whether it was always exact had been an open question since 1974.",
+    "The answer came this year: no. Two teams each found a network of triangles that breaks the rule. But these were isolated points, as if the exceptions were accidents.",
+    "Ming-Jun Lai and Jayant Parashar show that they are not. Their paper gives a smaller exception, with 16 triangles, then a family with infinitely many, then a recipe that produces one inside any polygon. One example exceeds the formula by two, instead of one.",
+    "All were found with Claude Code running Claude Opus 5.5. The authors say they checked them 'very carefully'. The main algebra was verified in Lean and every example confirmed in exact arithmetic."
+   ],
+   "why": "Finding a counterexample is a search, and a computer can check the answer. That is where today's AI is most useful to mathematicians, and easiest to trust.",
+   "facts": [
+    "Open question since: 1974; answered in 2026",
+    "Smallest exception found: 16 triangles, 11 vertices",
+    "Tool: Claude Code with Claude Opus 5.5",
+    "Checks: Lean and exact arithmetic"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40071",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "bsd-correction-and-scope",
+   "kicker": "OpenAI",
+   "suptitle": "Birch and Swinnerton-Dyer",
+   "title": "2,478 pages, and a correction: what is still missing from OpenAI's big proof",
+   "standfirst": "The day after the announcement, no outside check of the new code has been published. OpenAI had to repair a step in an earlier paper the proof depends on.",
+   "body": [
+    "OpenAI's claimed proof of the full Birch and Swinnerton-Dyer conjecture, our lead yesterday, fills eight manuscripts and 2,478 pages, according to a review by CASRAI. The code that comes with it adds almost 4.3 million lines.",
+    "In the same update, OpenAI corrected a paper from December 19 on which the new proof relies. One sentence, on page 479, applied a bound to two lists when it held for only one. The company says the theorem itself is unchanged.",
+    "On the earlier results there is outside evidence. Andrew Sutherland of MIT ran the formal checks for six of them. All 48 passed on December 20, and again on December 24 under a stricter procedure. His page did not yet cover the new release.",
+    "The documents also state their limits. For one refinement, the formal version proves only part of the claim, and one step in another result relies on comparisons made 'outside Lean'. A formal check shows that a proof matches its statement. Whether the statement says what mathematicians mean still has to be judged by people."
+   ],
+   "why": "A mistake found and repaired is normal in mathematics. That it sat on page 479 shows how long human review is likely to take.",
+   "facts": [
+    "New release: eight manuscripts, 2,478 pages",
+    "Code: almost 4.3 million lines in 20,964 files",
+    "Outside checks of the December 19 results: 48 of 48 passed",
+    "Outside check of the new results: none found"
+   ],
+   "source": {
+    "name": "CASRAI",
+    "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026",
+    "date": "December 27, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "OpenAI (GitHub)",
+     "url": "https://github.com/openai/math"
+    }
+   ]
+  }
+ ]
+}

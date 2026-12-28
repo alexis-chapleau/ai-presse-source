@@ -1,0 +1,54 @@
+{
+ "stories": [
+  {
+   "id": "yang-mills-specification-gap",
+   "kicker": "Yang–Mills",
+   "suptitle": "Formal physics",
+   "title": "The computer said yes. A physicist found what the question forgot to ask",
+   "standfirst": "The official test for half of a million-dollar problem leaves a loophole. The solution accepted from OpenAI does not use it, but another could have.",
+   "body": [
+    "In November, a group of well-known physicists and mathematicians published a precise, machine-readable statement of the first half of the Yang–Mills problem: prove that the theory behind the nuclear forces exists. With it came a submission from OpenAI that satisfies it. The second half, the 'mass gap', remains open.",
+    "Shigemi Ohta tried to write the second half on top of the first and hit a snag. The statement never requires that inserting nothing gives nothing. Without that, one cannot conclude from the statement alone that the theory has a finite mass, as the original problem demands.",
+    "Could the missing property follow from the rest? Ohta shows that it does for one insertion and fails for two or more. The cause is a convention. In formal mathematics, an integral that makes no sense is given the value zero, so a wild enough function can satisfy the condition while saying nothing.",
+    "The good news is that the construction that was actually accepted does not exploit the gap. Ohta proves that it meets the finite-mass condition. All the results are checked in Lean, and the paper has been submitted to a journal. Claude gave 'substantial assistance' with the proofs and the first draft, he writes."
+   ],
+   "why": "A computer check guarantees the proof, not the question. As AI produces solutions to formal statements, finding the loophole in the statement becomes work for physicists.",
+   "facts": [
+    "Working group: Douglas, Gross, Jaffe, Klebanov, Nekrasov",
+    "Covered: existence only, not the mass gap",
+    "Loophole: undefined integrals count as zero",
+    "Accepted construction: meets the condition, according to the paper"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40437",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "femoco-verified-circuits",
+   "kicker": "Quantum computing",
+   "suptitle": "Chemistry",
+   "title": "AI agents trim a quantum recipe for the molecule that makes fertilizer, and a computer certifies it",
+   "standfirst": "The calculation would still need a machine that does not exist. But its error is now guaranteed in advance.",
+   "body": [
+    "FeMoco is the metal cluster that lets bacteria turn nitrogen from the air into food for plants. Its chemistry is too tangled for ordinary computers, which makes it a standard goal for future quantum ones. The open question is how large such a machine would have to be.",
+    "Hao Wu and Honghui Shang used AI agents, OpenAI Codex and Google Gemini, to search for cheaper quantum circuits. Each candidate then had to pass a check in Lean of both its cost and its accuracy.",
+    "Their best design uses 2.5 billion of the most expensive operations on 734 error-corrected qubits, 9% fewer than their own starting point. They estimate about six and a half hours for each run just to supply these operations, 26% less than one earlier design and 17% less than another in the same model.",
+    "They also reworked a verified circuit for another enzyme, published by Google DeepMind, and cut it by 0.57%. The guarantee applies to a simplified model of FeMoco with rounded numbers, not to the molecule itself. The full FeMoco files are to be released on publication or on request."
+   ],
+   "why": "On a machine that costs a fortune per hour, a hidden error in a billion-step circuit would be very hard to spot. Certifying it beforehand, while agents hunt for savings, looks like a good division of labour.",
+   "facts": [
+    "Error guaranteed: within 1 millihartree on average, for the model used",
+    "Logical qubits: 734",
+    "Expensive operations (T gates): 2.5 billion",
+    "Tools: OpenAI Codex and Google Gemini; checks in Lean 4"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41007",
+    "date": "December 25, 2026"
+   }
+  }
+ ]
+}

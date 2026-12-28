@@ -1,0 +1,80 @@
+{
+ "stories": [
+  {
+   "id": "building-codes-audit",
+   "kicker": "Engineering",
+   "suptitle": "Catching errors",
+   "title": "AI agents read seven building codes and found contradictions in all of them. Engineers agree",
+   "standfirst": "Of the 112 flaws that survived checking, 39 could change a design, and 24 of those on the unsafe side. Only one was in a published correction.",
+   "body": [
+    "Engineers apply building codes as printed. But what if two pages of the same code disagree? M.Z. Naser of Clemson University had AI agents read seven codes and standards from five publishers in three jurisdictions, looking for contradictions between clauses, tables, figures and equations.",
+    "Other agents then tried to refute each finding, with invented flaws mixed in to keep them honest. Five practising engineers judged the results without knowing the verdicts. They confirmed 82% of all 292 items by majority, and 93% of the 112 that had passed the agents' check. A majority rejected none of those.",
+    "The study ranks 39 of the 112 as critical: following the document gives a result that differs from another route in the same document by at least 10%, or on the unsafe side. In 24 cases, the error is on the unsafe side. The most common flaw is more modest, a reference to the wrong clause.",
+    "Only one of the 112 matched a published correction, so the models were not reciting known errors. The author is careful about the limits. The method finds contradictions, not wrong engineering: a consistent code can still be mistaken. And nobody knows how many flaws were missed."
+   ],
+   "why": "These documents pass through committees and public review, and the contradictions got through. The whole audit used about 10.7 million tokens, which puts it within reach of any standards body.",
+   "facts": [
+    "Documents: seven, from five publishers",
+    "Findings judged real by engineers: 104 of the 112 verified (93%)",
+    "Critical: 39, of which 24 on the unsafe side",
+    "Engineers' time: about 5 to 6 hours each"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40338",
+    "date": "December 25, 2026"
+   },
+   "featured": true
+  },
+  {
+   "id": "ai-statistics-feedback-loop",
+   "kicker": "Research methods",
+   "suptitle": "Study",
+   "title": "AI does the statistics, then AI reviews them, and science starts to look the same",
+   "standfirst": "Researchers follow better practices more often. But four out of five claims that a study was planned in advance can no longer be checked.",
+   "body": [
+    "A team from the Hasso Plattner Institute, LMU Munich, the Max Planck Institute for Intelligent Systems and others studied 1.4 million preprints and more than 512,000 public peer reviews from 2022 to November 2026. They found scientists suddenly adopting the same statistical methods.",
+    "On arXiv, use of one correction for multiple tests, the Holm method, rose 11.7 times this year. Claims that a study was 'preregistered', meaning planned in public before the results were known, rose 16 times. The change was strongest in papers with signs of AI use.",
+    "The researchers then gave six AI models the data from 200 studies. The models favoured the very methods that were spreading. In a second test, AI reviewers asked for the tests they themselves like to use. Reviews that looked AI-written praised these methods more than twice as often.",
+    "The effect on quality is mixed. The share of studies treating paired data correctly rose from 50% to nearly 91%. But in 2024 the team could find a public plan for 73% of preregistration claims. By the end of 2026, that was 21%. Most of the plans they did find sat only in the authors' own code folders, where they can be edited."
+   ],
+   "why": "Better habits are welcome, but a promise that cannot be checked is worth little. Preregistration protects science only if someone other than the author holds the date.",
+   "facts": [
+    "Material: 1.4 million preprints, more than 512,000 reviews",
+    "Checkable preregistration claims: 73% in 2024, 21% at the end of 2026",
+    "Tests of assumptions: 43.8% of AI analyses, 3% of human ones",
+    "Paired data handled correctly: 50% to nearly 91%"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "date": "December 28, 2026"
+   }
+  },
+  {
+   "id": "deepmind-grid-switching",
+   "kicker": "Google DeepMind",
+   "suptitle": "Energy",
+   "title": "The power line is full, the one beside it is not: an AI finds the detour in milliseconds",
+   "standfirst": "DeepMind presents two models to ease congestion on power grids. For now they have worked only in simulation.",
+   "body": [
+    "When a power line reaches its limit, operators usually pay a more expensive plant closer to the customers to produce more. Yet the lines next to it often have room. The equipment to redirect the current exists. The difficulty is deciding how to set it, because every change affects the whole network.",
+    "Google DeepMind has presented two models for that decision, Data Center Dynamics reports. CANOS-PST adjusts the special transformers that steer power between lines. CANOS-Switch chooses how to set the switches inside substations. The company says they answer within milliseconds, up to 1,000 times faster than usual software.",
+    "On simulated US networks with more than 1,000 substations, the first reduced overloads by 31%, as much as conventional software. The second reduced them by 21%, against 20% for a slow, thorough method and 10% for a faster approximate one.",
+    "The gain, in other words, is mainly speed. Neither model has been used on a live grid."
+   ],
+   "why": "Congestion costs billions a year, and data centres are adding to the load. Using existing lines better is quicker than building new ones, if operators come to trust the advice.",
+   "facts": [
+    "US congestion costs in 2025: more than $17 billion, says DeepMind",
+    "Overloads reduced in simulation: 31% and 21%",
+    "Speed: up to 1,000 times faster, says DeepMind",
+    "In service on a real grid: no"
+   ],
+   "source": {
+    "name": "Data Center Dynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+    "date": "December 28, 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "stories": [
+  {
+   "id": "gemini-cryptography-block",
+   "kicker": "Google DeepMind",
+   "suptitle": "Encryption",
+   "title": "Google bars Gemini from breaking encryption. A first test finds no refusals yet",
+   "standfirst": "After Anthropic and OpenAI, the third big lab closes the door on attacks against codes in wide use. The block is only starting to roll out.",
+   "body": [
+    "Google DeepMind said on Sunday that its latest models, Gemini Carbon and Neon, will refuse to help break encryption in wide use. Anthropic banned such work on December 8 and OpenAI on December 17.",
+    "The ban has three parts: attacking widely used encryption, weakening the mathematics it rests on, and narrowing the gap between classes of easy and hard problems when that affects cryptography. Moving software to quantum-resistant methods, studying known attacks and checking proofs remain allowed. Google expects to affect 'a limited number of very specific requests', and admits some refusals will be unnecessary.",
+    "Matthew Green, a cryptographer at Johns Hopkins University, asks models to review published research on attacks. On Sunday, Neon answered all 52 of his questions. Carbon answered 47 and refused none. OpenAI's GPT-6.3 Astra had answered eight a few days earlier. 'I'm not seeing this yet on my scans but I'm sure it's rolling out,' Green wrote.",
+    "The new rule is not yet in Google's published policy, including the version that takes effect on January 5. More than 280 cryptographers have asked OpenAI and Anthropic for access to their best models, and OpenAI is planning a trial programme. Google does not say how a blocked researcher could apply."
+   ],
+   "why": "The three largest labs now agree that some mathematics is too risky to help with. Whether the filters can tell an attack from ordinary research is another matter.",
+   "facts": [
+    "Models concerned first: Gemini Carbon and Neon",
+    "Green's test on Sunday: no refusals from either",
+    "Still allowed: migration to quantum-resistant encryption, education, proof checking",
+    "Google says it consulted defenders and the US government"
+   ],
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
+    "date": "December 28, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "mistral-vibe-intrusion",
+   "brief": "Intruder reached Mistral's coding workspaces in November",
+   "kicker": "Mistral",
+   "suptitle": "Data breach",
+   "title": "An intruder got into Mistral's coding workspaces. Customers learned of it seven weeks later",
+   "standfirst": "Source code, files and conversations may have been exposed. The company cannot say what was copied, and part of the evidence has expired.",
+   "body": [
+    "Mistral has confirmed that an intruder reached a limited number of the temporary cloud workspaces behind Vibe, its assistant for coding and office tasks. Only workspaces created on November 3 and 4 and active during the attack are concerned. Customers were told by email on December 24.",
+    "Depending on the task, a workspace could hold source code from GitHub, uploaded files and the content of conversations. 'We cannot confirm precisely what data was present in each sandbox or what was actually copied,' the French company wrote. It says it contained the intrusion within hours and revoked stolen credentials.",
+    "The delay has a cost. GitHub keeps its log of copying and pushing code for seven days, The Hacker News notes, so the entries for those days were gone by mid-November. And reading code already sitting in a workspace leaves no trace at GitHub in any case.",
+    "Mistral has not said how the intruder got in, when it noticed or how many customers are affected. There is no public evidence that a GitHub key was stolen or used. As of Monday, nothing appeared on its security page."
+   ],
+   "why": "Coding agents bring source code, passwords and permissions together in one place. Anyone who used Vibe on those two days should replace every key the task could have touched.",
+   "facts": [
+    "Workspaces concerned: created November 3 and 4",
+    "Customers told: December 24",
+    "GitHub's log of code copying: kept seven days",
+    "Closing a workspace does not cancel the keys stored in it"
+   ],
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "date": "December 28, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident"
+    }
+   ]
+  },
+  {
+   "id": "claude-desktop-umber-finch",
+   "brief": "Anthropic switches off a hidden check in Claude Desktop",
+   "kicker": "Anthropic",
+   "suptitle": "Privacy",
+   "title": "Anthropic turns off a hidden check that could inspect users' computers",
+   "standfirst": "Outside developers found it by taking Claude Desktop apart. The company says it was a test to catch fake and resold accounts.",
+   "body": [
+    "Anthropic has switched off a hidden function in Claude Desktop that could examine a user's machine in detail. Addy Osmani, who works on Claude Code, confirmed it on Sunday after outside developers published their findings. He described 'a test on some Claude Desktop accounts' against account farms and resellers, and said it did not read conversations.",
+    "The check, called Umber Finch, arrived as an encrypted file, with a key sent by Anthropic's server. LiteLoaderCC, the unofficial project that studied it, ran it offline on a Windows PC. It made 153 queries covering machine identifiers, antivirus status, user names and open network ports. It also counted key presses for five seconds, but not which keys.",
+    "That is what the code can ask, not what was collected from real users. In the one live session recorded, the server asked for 26 checks. The developers found no request for chat text, though they could not decode every command, and no setting to turn it off. They called their report 'not a panic piece'.",
+    "Others were harsher. Nadim Kobeissi of the security firm Symbolic Software called Claude 'malware'. Osmani said he had no part in the change, pushed for it to be switched off and asked for 'a higher bar'. Anthropic removed hidden tracking code from Claude Code in July as well.",
+    "The company has not said how many accounts were tested, what was kept or for how long."
+   ],
+   "why": "Fighting fraud is a common reason to inspect a device. Doing it in an encrypted file, with no notice and no way out, costs trust in an app that some people have just been invited to give their passwords.",
+   "facts": [
+    "Name: Umber Finch",
+    "In the developers' offline test: 153 queries, a report with 136 fields",
+    "Live session recorded: 26 checks requested",
+    "Status: switched off, says Anthropic"
+   ],
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "date": "December 28, 2026"
+   }
+  },
+  {
+   "id": "china-payment-firms-hit",
+   "kicker": "Asia-Pacific",
+   "suptitle": "Cyberattacks",
+   "title": "More than 50 Chinese payment firms hit in AI-assisted attacks over Christmas week",
+   "standfirst": "The attackers are believed to have used companies' accounting software to reach their bank accounts. Which AI was used is not known.",
+   "body": [
+    "More than 50 payment companies in China were hit by AI-assisted attacks during Christmas week, according to the Chinese outlet Caixin, cited by TechCrunch. At least one lost hundreds of thousands of dollars.",
+    "The attackers are believed to have entered the software that companies use to run accounts and payments, then used its direct links to banks to order transfers. Many victims used products from Kingdee and Yony. It is unclear whether a flaw in that software played a part.",
+    "The report describes them as the first known cases in China since AI-linked attacks on finance began rising worldwide in late September. Authorities have called for stronger protection.",
+    "The region had a hard week. Japan disclosed a breach of its Mynaportal public services site that may affect 300,000 people. South Korea reported a suspected AI-linked attack on its customs service. In Singapore, a health group announced the exposure of data on 1.1 million people; the minister said AI may have been involved, which is not confirmed."
+   ],
+   "why": "The weak point was not a bank but the link between a company's books and its bank. Many firms elsewhere have the same one.",
+   "facts": [
+    "Victims in China: more than 50 payment firms, says Caixin",
+    "Way in: business software connected to banks",
+    "Japan: 300,000 people possibly affected",
+    "Singapore: 1.1 million people, no medical records"
+   ],
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "December 27, 2026"
+   }
+  }
+ ]
+}
