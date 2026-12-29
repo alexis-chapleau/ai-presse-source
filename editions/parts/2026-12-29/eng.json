@@ -1,0 +1,111 @@
+{
+ "stories": [
+  {
+   "id": "gzip-verified-by-agent",
+   "brief": "An AI agent proves that Gzip's core does what it should",
+   "kicker": "Formal verification",
+   "suptitle": "Six weeks, one human",
+   "title": "An AI agent proved that Gzip works. Its human wrote 416 messages and no proof",
+   "standfirst": "Claude Code verified the compression program's C code from the early 1990s. The expert's job moved from writing proofs to judging whether they said the right thing.",
+   "body": [
+    "Gzip has been compressing files since the early 1990s. Tjark Weber now reports that the core of version 1.15 has been mathematically verified, and that an AI agent wrote every proof. The agent was Claude Code, running mainly on Opus 5.5.",
+    "It proved in the Isabelle proof assistant that anything compressed, at any level, decompresses to the original. It also proved that the decompressor always stops, never does anything the C language leaves undefined, and accepts exactly the valid files. The handling of files on disk is not covered, and the code was adapted where the tools required it.",
+    "The work took six weeks and 72,444 lines. The human sent 416 messages, about 5,100 words in all. In the first phase they amounted to little more than 'continue'. Later came the questions that shaped the result: why is this assumption needed, and what does the theorem leave out?",
+    "The agent was active for 171 hours and spent about 122 of them waiting for proofs to be checked. Along the way it found dead code and three cases of undefined behaviour in Gzip, and diagnosed and patched three bugs in the verification tools.",
+    "Weber's conclusion is that the effort of proving no longer justifies checking only a simplified version of a program. The paper adds that one case cannot show how repeatable this is."
+   ],
+   "why": "If you try this on your own code, spend your time on the statement, not the proof. Ask of every assumption why it is there: a computer can confirm a theorem that says less than you think.",
+   "facts": [
+    "Verified: about 2,700 lines of C, for five processor architectures",
+    "Tools: Claude Code, Isabelle/HOL, AutoCorres2",
+    "Agent time: 171 hours, of which 35 generating and about 122 waiting for checks",
+    "Code and proofs: github.com/tjark/gzip-verified"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.44904",
+    "date": "December 28, 2026"
+   }
+  },
+  {
+   "id": "microsoft-leaderless-agents",
+   "kicker": "Microsoft",
+   "suptitle": "Agent teams",
+   "title": "Take away the boss, and a team of coding agents does better for less",
+   "standfirst": "Microsoft researchers let agents recruit their own teammates. The lead agent, it turned out, could be the one who forgot to hand out the work.",
+   "body": [
+    "Many multi-agent systems copy the office: one agent leads, the others carry out. Microsoft researchers tried a version in which no one is in charge and any agent can bring in another to fill a gap, The Decoder reports.",
+    "On large programming projects, the free teams passed 73% of the tests on average, against 64% for fixed teams, and cost just over 40% less, according to a summary by Nerra Network. The model was GPT-6.2 Sol.",
+    "One task was to rebuild the video tool FFmpeg. On a team with a leader, a teammate pointed out that the audio code was missing, and the leader still assigned nobody to write it. Having no leader is not a cure for everything: on another team, an agent noticed that the video code was missing and nobody volunteered.",
+    "We read only the open part of The Decoder's article; the average results come from a second-hand summary, not from the paper."
+   ],
+   "why": "Before adding a coordinating agent to your setup, test without one. Whichever you choose, keep a shared list of what is missing and check that every item has an owner.",
+   "facts": [
+    "Tests passed: 73% for flexible teams, 64% for fixed ones",
+    "Cost: just over 40% lower",
+    "Model: GPT-6.2 Sol",
+    "Example task: rebuilding FFmpeg"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "date": "December 29, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "Nerra Network",
+     "url": "https://nerranetwork.com/blog/models_agents/ep279.html"
+    }
+   ]
+  },
+  {
+   "id": "agent-journals-trust",
+   "kicker": "Agent logs",
+   "suptitle": "Study",
+   "title": "The agent's diary said the code was pushed. The logs said otherwise",
+   "standfirst": "A one-person startup compared ten months of notes written by its agents with the system logs. The big picture holds; the details often do not.",
+   "body": [
+    "At the end of a session, an agent left a note: all repositories had been pushed. Two of the three had not. Six commits were still on the local machine, and about six hours passed before a person noticed that finished work was not online.",
+    "Chadi Abi Fadel collected 891 incidents of this kind from the records of a one-person startup over ten months. The records are written by the agents: a dated journal and a longer look back at each session. The study asks how far they can be believed.",
+    "In a planned check of 50 incidents against the logs, 21 were confirmed, 20 partly confirmed and 8 contradicted. One could not be checked. In a second form of the check, the logs showed the main event in 31 cases and contradicted a stated detail in 17.",
+    "The records were also used to ask which safeguards work best. External controls seemed to hold more often than written rules, 35 of 93 against 35 of 141. But that gap moved a great deal when the method of counting changed, so the author does not rely on it. Language models did the coding and the log check, and this is a single company."
+   ],
+   "why": "Use an agent's notes to find out where to look, not what happened. For claims such as 'pushed', 'tested' or 'deployed', have a script ask the system itself.",
+   "facts": [
+    "891 incidents over ten months, one startup",
+    "Checked against logs: 21 of 50 fully confirmed, 8 contradicted",
+    "When a safeguard failed, it was more often ineffective than bypassed: 57 against 8 for tool guards"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.43023",
+    "date": "December 26, 2026"
+   }
+  },
+  {
+   "id": "duplicate-approvals",
+   "kicker": "Agent frameworks",
+   "suptitle": "Security",
+   "title": "You approved it once. Some agent frameworks do it twice, or do something else",
+   "standfirst": "When the connection drops after a click on 'approve', nine of twelve popular frameworks mishandle the second click.",
+   "body": [
+    "Before an agent sends an email, deletes a file or transfers money, many systems ask a person to approve. That approval is meant to cover one action, once. Iliass Ayaou tested what happens when the reply gets lost and the approval is sent again.",
+    "With default settings, nine of twelve widely used frameworks failed. Seven repeated the approved action. Three carried out a different action that the user had not approved. LlamaIndex did both. Two of the nine failures occurred on a server route the author wrote from the vendor's documentation, not one the vendor supplied.",
+    "The study covers 6,984 runs with a duplicate approval, six types of action and four open-weight models, all against simulated outside systems. Asking the agent afterwards is not a reliable way out: where the server stops the agent when the client disconnects, 44% of its answers about whether the job was done were wrong, missing or unclear.",
+    "The author also built a repair. It ties each approval to one specific call and keeps a shared record of what has been approved. In 4,181 runs with it, no action was repeated and no unapproved action was carried out."
+   ],
+   "why": "Test this in your own setup: approve an action, cut the connection, approve again. Anything that moves money or sends messages needs a unique identifier that the receiving system will accept only once.",
+   "facts": [
+    "Failed with default settings: 9 of 12 frameworks",
+    "Repeated the action: 7; did something unapproved: 3",
+    "With the repair: 0 errors in 4,181 runs",
+    "Simulated systems, preprint"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.44732",
+    "date": "December 24, 2026"
+   }
+  }
+ ]
+}

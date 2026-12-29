@@ -1,0 +1,81 @@
+{
+ "stories": [
+  {
+   "id": "fluid-agent-sign-error",
+   "featured": true,
+   "kicker": "Fluid mechanics",
+   "suptitle": "The AI was right",
+   "title": "Told to redo a published theory, AI agents got a different answer. The paper had a sign wrong",
+   "standfirst": "The effect that the original authors had predicted disappears once a minus becomes a plus. Three researchers built the system that made the mistake visible.",
+   "body": [
+    "Put a tiny charged particle in a liquid, switch on an electric field, and it drifts. How fast depends on its shape. A recently published theory predicted something curious: under certain conditions the effect of the shape changes direction.",
+    "Haoran Luo, Zeyu Li and Lihao Zhao gave the problem to their Fluid Research Agent, a team of AI agents with separate roles for theory, computation, statistics and coordination. The agents had to work it out without being shown the published solution. Their formula had no such reversal.",
+    "To check, the system solved the equations a second way, by numerical computation. The two agreed at every value tested. When the authors compared this with the original paper, they traced the reversal to a wrong sign in one of its equations.",
+    "In two further studies, the agents worked out how elongated particles tumble in random flows, and found that an off-balance disc in a flowing liquid can settle into either of two motions, spinning or tumbling, under the same conditions.",
+    "The article is a preprint by the system's own developers. We found no response from the authors of the theory it corrects."
+   ],
+   "why": "Redoing a published result from scratch is dull work that people rarely get credit for. It is also how such errors come to light, and a job that agents can do without getting bored.",
+   "facts": [
+    "System: Fluid Research Agent, with roles for theory, numerics, statistics and more",
+    "Error: the wrong sign of one term in a published equation, according to the authors",
+    "Check: independent numerical solution at three settings",
+    "Other finding: two stable motions for an off-balance disc"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.43379",
+    "date": "December 27, 2026"
+   }
+  },
+  {
+   "id": "lensed-gamma-ray-burst",
+   "kicker": "Astronomy",
+   "suptitle": "Gravitational lensing",
+   "title": "One explosion, seen twice, 29 days apart: an AI-assisted search finds the pair",
+   "standfirst": "Two gamma-ray bursts recorded in late 2025 appear to be the same event. A galaxy on the way bent the light onto two paths of different length.",
+   "body": [
+    "On November 15, 2025, satellites recorded a powerful flash of gamma rays. On December 14 came another, about a third as bright. Astronomers now believe they saw the same explosion twice.",
+    "The explanation is gravity. A massive galaxy in between bends the light, so that it reaches us by two routes, one of them 29.23 days longer. C. Buccellato noticed the pair in an AI-assisted search. A team led by Péter Veres then tested the idea with data from the Fermi and Swift satellites.",
+    "Both flashes have the same shape, with a broad beginning, a sharp second peak and a soft tail, and they come from nearly the same spot in the sky. Taking into account how many bursts were searched, the authors put the significance at about five sigma, the level at which physicists usually speak of a discovery.",
+    "The delay is known to within a few hundredths of a second. With more precise positions and distances, the pair could provide an independent measurement of how fast the universe is expanding, to within roughly 4% to 16%. We read the abstract only; it is a preprint."
+   ],
+   "why": "The catalogues of old observations are full of pairs nobody has compared. The AI found the candidate; the evidence comes from the ordinary analysis that followed.",
+   "facts": [
+    "Bursts: GRB 251115A and GRB 251214B",
+    "Delay: 29.23 days; the first was 3.14 times brighter",
+    "Significance: about 5 sigma after accounting for the search",
+    "Lens: a galaxy at an estimated redshift of 0.70"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.45298",
+    "date": "December 28, 2026"
+   }
+  },
+  {
+   "id": "vibe-lcao-dft",
+   "kicker": "Computational physics",
+   "suptitle": "Written by an agent",
+   "title": "Nobody has read the code. It simulates 2,992 atoms in 74 minutes",
+   "standfirst": "Three researchers had an AI agent write a complete program for simulating chip materials, and judged it only by its results.",
+   "body": [
+    "The layers in a modern transistor are a few nanometres thick, and how they behave is decided where they meet. Simulating such a contact between metal and insulator takes around a thousand atoms and one of the more costly methods in quantum physics.",
+    "Atsushi Takigawa, Akihide Hayashi and Iori Kurata had an AI agent write a program for it from scratch, in about five weeks. It combines three known techniques that, as far as the authors know, had not been used together in this way. No human read the code. They named it Vibe-LCAO-DFT.",
+    "They checked what comes out instead. For 22 well-known materials, the program's predictions of a key electronic property miss the measured values by 17.1% on average, against 14.7% for an established program. A stack of 748 atoms took four hours on one older graphics processor; an earlier study with a different arrangement reported nine hours.",
+    "The largest test, with 2,992 atoms, finished in 74 minutes on eight modern processors."
+   ],
+   "why": "It is a bold bet: trust the tests, not the text. For well-understood physics with reference values to compare, it can work. For a new material without a known answer, it is harder to say who would notice a mistake.",
+   "facts": [
+    "Development time: about five weeks",
+    "Average error for 22 materials: 17.1%, against 14.7% for ABACUS",
+    "2,992 atoms: 74 minutes on eight Nvidia H200 processors",
+    "Preprint by the program's own makers"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.44744",
+    "date": "December 28, 2026"
+   }
+  }
+ ]
+}

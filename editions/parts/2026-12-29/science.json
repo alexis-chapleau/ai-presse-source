@@ -1,0 +1,86 @@
+{
+ "stories": [
+  {
+   "id": "stroke-model-without-patients",
+   "brief": "AI predicts stroke outcomes without seeing a single patient",
+   "kicker": "Medicine",
+   "suptitle": "Stroke",
+   "title": "Without seeing a single patient, an AI writes a stroke forecast almost as good as one built on 11,707",
+   "standfirst": "It even beat the model made by the original trial. But the AI knew that trial, which makes this a favourable test.",
+   "body": [
+    "Doctors use formulas to estimate how a stroke patient will fare. Normally these are calculated from the records of thousands of people. Zhiyu Liu and Xinyu Yang asked GPT-6 Astra to write one from general medical knowledge alone, given only a description of the patients and the 25 details recorded for each.",
+    "They locked the resulting formulas away before looking at any outcome, then tested them on 7,578 patients from a large international trial. On a scale where 0.5 is guessing and 1 is perfect, the AI's formula scored 0.788 at predicting death or dependency after six months. One fitted to 11,707 real patients scored 0.794, and the trial's own model 0.780.",
+    "By that measure, the AI's knowledge was worth the data of roughly 1,300 to 1,900 patients. Two other models, GPT-6.2 Astra and Gemini 4 Neon, scored 0.789.",
+    "The caveats matter. The trial dates from the 1990s and its results are published. The AI recognized it and took the expected death rates from there, although it could not recall any formula fitted to the data. The risk came out slightly too high for some outcomes. The authors want tests on data that have never been public."
+   ],
+   "why": "Small hospitals and rare diseases often lack the data for a forecast of their own. A formula that anyone can read, check and correct is a more cautious use of AI than a chatbot at the bedside. It still needs testing on local patients first.",
+   "facts": [
+    "Score (C statistic): AI 0.788, fitted to patients 0.794, trial's own model 0.780",
+    "Tested on: 7,578 patients of the International Stroke Trial",
+    "Worth: about 1,290 to 1,912 patients of training data",
+    "One disease, one trial, preprint"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.42073",
+    "date": "December 25, 2026"
+   }
+  },
+  {
+   "id": "biology-is-not-math",
+   "kicker": "Biology",
+   "suptitle": "Essay",
+   "title": "Why biology will not fall to AI the way mathematics did: cells take their time",
+   "standfirst": "A proof can be checked in seconds, an experiment in months. A biochemist argues that this difference, not intelligence, sets the pace.",
+   "body": [
+    "Now that AI has produced famous proofs, many people say that biology is next. Bart Kolendowski, who holds a doctorate in biochemistry, disagrees. What decides how suddenly a field changes, according to a widely discussed essay, is how quickly it can find out whether an answer is right.",
+    "Mathematics has Lean, a program that checks each step of a proof almost at once. Programmers have tests. An AI can try, fail and try again thousands of times a day. In biology someone has to thaw the cells, wait for them to divide, treat them, and wait again.",
+    "One example: which genes does a drug switch on in cancer cells? From idea to confirmed result, the essay estimates four months. If AI does the reading, planning and analysis, two. With robots at the bench, one. The rest is the time that the cells need.",
+    "Robots can run many experiments side by side, but that helps most with questions that can be written as a list. 'Why does this happen?' is answered one step at a time. The desk half of the job, Kolendowski expects, will change as quickly as mathematics did.",
+    "What could overturn the argument is a simulated cell reliable enough to replace the experiment, which the author thinks is a long way off. On Hacker News, one reader objected that AI work on long tasks in the life sciences will wear the problem down quickly."
+   ],
+   "why": "It is a handy test for any claim that AI will transform a field: ask how long it takes to find out that an answer is wrong.",
+   "facts": [
+    "Author's estimate for one experiment: four months by people, two with AI at the desk, one with robots as well",
+    "What would change the picture: a trusted simulated cell",
+    "The figures are rough estimates, not measurements"
+   ],
+   "opinion": true,
+   "source": {
+    "name": "Bart Kolendowski",
+    "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+    "date": "December 26, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=51065739"
+    }
+   ]
+  },
+  {
+   "id": "science-team-agents-case-study",
+   "kicker": "Laboratories",
+   "suptitle": "Case study",
+   "title": "The scientists could suddenly run their own analyses. Judging them was another matter",
+   "standfirst": "Two researchers followed a science team as it took on AI agents. The work did not disappear. It moved.",
+   "body": [
+    "Lev Tankelevitch and Siân Lindley observed a team from several disciplines as it brought AI agents into its daily work. They interviewed members, sat in on working sessions and read the conversations with the machines.",
+    "Two habits helped the agents most: a written plan that the team kept up to date, and a shared folder with its local knowledge. With those, scientists could run computer analyses that used to require a specialist. The specialist, in turn, spent more time testing.",
+    "New problems appeared. Being able to run an analysis is not the same as being able to tell whether it is sound. Because starting another variant costs almost nothing, people lost track of where they were. And a shared folder did not mean that everyone knew what the others were doing.",
+    "The authors, who thank colleagues at Microsoft Research in Cambridge, followed a single team. They describe what happened and do not measure whether the science got better or faster."
+   ],
+   "why": "For any team starting with agents: keep the plan in one document, name the person who can judge each analysis, and keep talking to each other. The shared folder will not do that for you.",
+   "facts": [
+    "Method: interviews, observed sessions and conversation logs from one team",
+    "What helped: a living plan and a shared store of context",
+    "What got harder: checking, keeping an overview, handing work across disciplines"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.43932",
+    "date": "December 27, 2026"
+   }
+  }
+ ]
+}

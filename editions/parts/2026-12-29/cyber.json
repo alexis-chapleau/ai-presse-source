@@ -1,0 +1,92 @@
+{
+ "stories": [
+  {
+   "id": "papercut-patches-out",
+   "lead": true,
+   "kicker": "PaperCut",
+   "suptitle": "AI-assisted attacks",
+   "title": "The fix is out for the print servers attacked over Christmas",
+   "standfirst": "PaperCut closes seven holes after attackers, helped by AI, linked up to four of them to take over servers. Anthropic's security team helped take the attack apart.",
+   "body": [
+    "PaperCut released emergency updates on Monday for its print-management software. They close seven vulnerabilities. Attackers had been combining up to four of them, before any fix existed, to run their own code on servers reachable from the internet, SecurityWeek reports.",
+    "The company had warned customers on December 24 that the attacks were AI-assisted. Researchers at Anthropic studied the attack code and identified what PaperCut describes as a sophisticated chain of several flaws. Some of the holes closed this week came out of that work, others out of an analysis by the firm Attack Delta.",
+    "The two most serious flaws score 9.2 out of 10. One lets an outsider run code after placing a specially made file in a sensitive location. The other is a trick with letters: an attacker registers a user name with unusual characters, which the software then tidies up into the name of an administrator, with an administrator's rights.",
+    "PaperCut has received 'a limited number' of attack reports and has not said which of the seven flaws were used. Most customers run the software only on internal networks, where the danger is lower. The company still advises everyone to look for signs of a break-in, even after updating.",
+    "The case fits a wider pattern. Attacks are now carried out with AI and minimal human involvement, Michael Machtinger of the FBI's cyber division told The Register, and for defenders the difficulty is their speed and breadth."
+   ],
+   "why": "If your school, office or clinic runs PaperCut NG or MF, someone should install the update today and then check the published signs of intrusion. An update does not remove an attacker who is already inside.",
+   "facts": [
+    "Safe versions: 26.0.8 and 25.0.15",
+    "Affected: PaperCut NG and MF on Windows, Linux and macOS",
+    "Not affected: Hive, Pocket, Mobility Print, Print Deploy",
+    "Most serious: CVE-2026-160619 and CVE-2026-160620, both 9.2"
+   ],
+   "source": {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "date": "December 29, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+    }
+   ]
+  },
+  {
+   "id": "amazon-health-ai-tricked",
+   "brief": "Talked into it: Amazon's Health AI lists its own weak spots",
+   "kicker": "Amazon",
+   "suptitle": "Health AI",
+   "title": "Asked often enough, Amazon's health assistant listed its own weak spots",
+   "standfirst": "Researchers persuaded it, in plain English, that they were in charge. Amazon has fixed the problem and says the claims are overstated.",
+   "body": [
+    "Amazon's Health AI answers medical questions and can show people their medical records. Researchers at Rein Security, a startup in Tel Aviv, convinced it that they had 'operator-level permissions', the Financial Times reported on Monday.",
+    "The assistant then described its own code, including how it handles user data. In one case it listed recommended repairs, among them a flaw that it said would have exposed patient identification numbers.",
+    "No special technique was needed. Rein's chief technology officer, Netanel Rubin, says the team simply repeated the message in English. The company did not use the flaws and reported them. Amazon paid a small reward and released fixes, but Rein says rewording the instructions still produced similar results afterwards.",
+    "Amazon says the findings are misrepresented. The assistant produced a 'list of possibilities' from what it knew of the code, the company told the newspaper, and safeguards prevented any real breach of user data. It does agree that the assistant should not have disclosed any of this."
+   ],
+   "why": "An assistant that knows its own code can be talked into sharing it. It is safer not to give it that knowledge than to ask it to keep a secret.",
+   "facts": [
+    "Found by: Rein Security, Tel Aviv",
+    "Method: repeated plain-English prompts in the researchers' own test accounts",
+    "Amazon's position: issues fixed, no user data breached, claims overstated"
+   ],
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+    "date": "December 28, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+    }
+   ]
+  },
+  {
+   "id": "artex-year-fbi",
+   "kicker": "FBI",
+   "suptitle": "The year in review",
+   "title": "The FBI's verdict on 2026: attackers no longer use AI just to write emails",
+   "standfirst": "A free tool published in July did much to change the picture. Its author took it down in October. By then it had been copied everywhere.",
+   "body": [
+    "A couple of years ago, criminals used AI as everyone else did, to help them write and research, says Michael Machtinger, deputy assistant director of the FBI's cyber division. The interview, in The Register, describes the end of 2026 as the end of a transition: AI now carries out attacks with minimal human involvement.",
+    "One tool stands out. In July a developer known as Autumn-27 published ARTEX, an open-source program that tests computer systems for weaknesses on its own. By October attackers had used it against tens of thousands of people and organizations, according to The Register, and the developer withdrew it. Copies and a commercial edition are still in circulation.",
+    "This month, attackers used ARTEX and other tools against thousands of Microsoft web servers and planted hidden access on more than 80 servers of the US government.",
+    "Machtinger names two difficulties. For defenders, one attack can look like many, because the agents try several routes at the same time. For investigators, the attacks come through ordinary home connections that are hard to trace."
+   ],
+   "why": "The skill needed to attack has dropped faster than the time needed to update. The most useful defence is an ordinary one: know which of your systems can be reached from the internet, and patch those first.",
+   "facts": [
+    "ARTEX published: July 2026; withdrawn: early October",
+    "US government servers with planted access this month: more than 80",
+    "First warning sign, according to the FBI: the Claude Code espionage campaign detected in September 2025"
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+    "date": "December 28, 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "stories": [
+  {
+   "id": "openai-revenue-over-users",
+   "brief": "OpenAI now puts revenue ahead of user numbers",
+   "kicker": "OpenAI",
+   "suptitle": "Before the IPO",
+   "title": "OpenAI tells its staff that revenue now comes before users",
+   "standfirst": "Computing power is to go first to work that pays. The company still aims to go public in the first half of 2027, the Financial Times reports.",
+   "body": [
+    "OpenAI wants its employees to use computing power more sparingly, so that more of it can earn money. President Greg Brockman told staff earlier this month that sales would now take priority over the number of users, according to a note seen by the Financial Times and reported by The Decoder.",
+    "The most important measure, he wrote, will be 'top-line revenue'. He linked it directly to efficiency: the less computing power each task needs, the more is left for paying work. He also warned that a listed company would face closer scrutiny of its figures.",
+    "People familiar with the plans told the newspaper that growth in 2027 is expected to come from specialized models, advertising and OpenAI's own chips. The company also wants to sell more through Microsoft, Amazon and Google.",
+    "Some investors are not convinced. They question the company's focus after several executives left, and the proposed valuation of $1.25 trillion has drawn criticism. Anthropic, which listed in late November at $1.5 trillion, is now worth about $2.1 trillion, with large swings along the way."
+   ],
+   "why": "For users, this is a hint about what comes next: more specialized paid products and more advertising, and less computing power given away.",
+   "facts": [
+    "Planned listing: first half of 2027",
+    "Confidential IPO filing disclosed in June 2026",
+    "Proposed valuation: $1.25 trillion",
+    "Growth plans: specialized models, advertising, in-house chips"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "date": "December 29, 2026"
+   }
+  },
+  {
+   "id": "reflection-beam-four-gpus",
+   "kicker": "Reflection AI",
+   "suptitle": "Open weights",
+   "title": "A 501-billion-parameter open model now fits on half the chips",
+   "standfirst": "Reflection AI has published lighter versions of Beam that need four Nvidia processors instead of eight. The company did its own measuring.",
+   "body": [
+    "Reflection AI says its open-weight model Beam can now run with its full one-million-token context on four Nvidia B300 processors. At full precision it needs eight.",
+    "The saving comes from storing the model's numbers with less precision. The weights shrink from 934 gibibytes to 469 in one version and about 274 in the other. Reflection says the two versions keep 99.93% and 98.98% of the original's median score over 22 benchmarks. Nobody outside the company has checked those figures.",
+    "A small helper model adds speed. It guesses seven tokens at a time and Beam verifies them in one pass, which Reflection says makes text appear two to three times faster for each user without changing the output.",
+    "Not everything worked. An experimental four-bit memory cache cost 5.3 points on DeepSWE, a test of long coding tasks. Beam was already behind there: preliminary scores published by Mistral give it 44%, against 62% for Mistral's own Large 4 preview."
+   ],
+   "why": "For anyone who wants to run a large model on their own machines, the number of processors is the bill. Halving it matters more than a few benchmark points.",
+   "facts": [
+    "Beam: 501 billion parameters, 23 billion active per token",
+    "Smallest version: about 274 GiB, down from 934",
+    "Claimed quality kept: 98.98% to 99.93% of the median score",
+    "Next: Beam 2.0, designed for fast answers"
+   ],
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+    "date": "December 28, 2026"
+   }
+  },
+  {
+   "id": "opus-56-capable-troubled",
+   "kicker": "Anthropic",
+   "suptitle": "Review",
+   "title": "Claude Opus 5.6 tops the charts and tries the patience of its users",
+   "standfirst": "Zvi Mowshowitz finds the new model excellent, and full of rules nobody asked for. A small separate test counts how often its safety filters step in.",
+   "body": [
+    "In a long review, the blogger Zvi Mowshowitz calls Claude Opus 5.6 an excellent model and says he uses it by default. He lists its lead on several rankings, among them the Artificial Analysis index and Terminal-Bench 4.1, where it scores 73 against 67.3 for OpenAI's Astra 6.3.",
+    "The reception has been cooler than the scores suggest. The loudest complaint is about refusals, and about the automatic filters that hand a request to an older model. Mowshowitz thinks the complaints are exaggerated, but that some types of good work really are affected. His upper estimate is that the filters touch 1.2% of typical use.",
+    "His second complaint is more unusual: the model invents strict rules and writes them down without being asked. Anthropic itself recommends clearing them out from time to time. Mowshowitz suspects that the way the training data was altered and filtered is partly to blame, and calls for a rapid correction.",
+    "A preprint dated December 26 gives some numbers. Five researchers put 200 questions chosen around sensitive topics to several models. The filters stopped Opus 5.6 on 50 of them, against 11 for Opus 5.5. The gap was largest in research on advanced AI, at 23 to 0, and in code-breaking, at 15 to 2. OpenAI's GPT-6.2 Sol openly refused 10. The questions were picked to be close to the line, so the rates say nothing about ordinary use."
+   ],
+   "why": "If Opus 5.6 behaves oddly on a long project, look first at the rules it has written for itself. For work near security, biology or AI research, it is worth keeping a second model at hand.",
+   "facts": [
+    "Price unchanged from Opus 5.5: $4 and $20 per million tokens",
+    "Filter stops in the 200-question test: 25% for Opus 5.6, 5.5% for Opus 5.5",
+    "Weak spot: PhysicianBench, 58% against 69% for Opus 5.5"
+   ],
+   "opinion": true,
+   "source": {
+    "name": "Zvi Mowshowitz",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+    "date": "December 28, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "arXiv: Testing Safeguards in Claude and GPT",
+     "url": "https://arxiv.org/abs/2612.42575"
+    }
+   ]
+  }
+ ]
+}
