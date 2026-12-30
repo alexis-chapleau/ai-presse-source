@@ -1,0 +1,84 @@
+{
+ "stories": [
+  {
+   "id": "photonbench",
+   "kicker": "Optics",
+   "suptitle": "Chips that use light",
+   "title": "One question to an AI was worth more than 900 extra simulations",
+   "standfirst": "To design light-guiding chips, engineers let software try thousands of variants. Asking a language model for advice first works better than trying ten times more.",
+   "body": [
+    "Designing a component that guides light on a chip means choosing widths, gaps and voltages, simulating, and starting over. PhotonBench gathers 64 such tasks, from a single ring to a complete circuit.",
+    "The researchers asked a model one question before the search began: suggest some designs, sensible ranges and safety margins. A standard optimizer then did the rest. On 32 tasks, it succeeded 85.4% of the time with 100 simulations. The best conventional optimizer reached 62.5% with 1,000.",
+    "An agent that stays involved does better still. Limited to 20 simulations and given the full specification, GPT-6.3 Astra found a valid design for all 46 tasks where this could be tested.",
+    "Is it knowledge or a better way of searching? Some of both. Even when shown only anonymous numbers, with no hint that they described optics, the two strongest GPT models beat all nine optimizers. All of this is simulation: no chip was made."
+   ],
+   "why": "A practical recipe for any engineer with a slow simulator: ask a model for starting points and margins, then let the usual tool do the searching.",
+   "facts": [
+    "One question plus 100 simulations: 85.4% success",
+    "No question and 1,000 simulations: 62.5%",
+    "Models: GPT-6.3 Astra and GPT-6.2 Sol"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46612", "date": "December 30, 2026" }
+  },
+  {
+   "id": "eight-mechanics-formulas",
+   "kicker": "Mechanics",
+   "suptitle": "Eight problems",
+   "title": "The textbook formula falls short. AI agents work out why, and write a better one",
+   "standfirst": "From warped wafers to fatigue cracks, agents looked for what the classical approximations leave out, eight times over.",
+   "body": [
+    "Engineers like formulas they can read. Many of the classic ones are approximations that drift when a part is too thin, too hot or too worn. Exact simulations exist, but they are slow and explain little.",
+    "A team at the National University of Singapore, with a colleague at Imperial College London, gave eight such problems to AI agents. They cover metals that yield, welds, warped wafers, heat, lubrication, buckling shells and growing cracks. The agents ran their own numerical experiments, worked out which effect was missing, and wrote a new formula.",
+    "The results clearly beat the classical approximations and match or surpass several recent specialized methods, the authors report. Each comes with the limits beyond which it should not be used. In the buckling problem, a first version failed a blind test and had to be revised.",
+    "Claude did the discovering. GPT-6 Pro prepared the problems and reviewed the results, and a human researcher set the goals. The check is against simulations, not laboratory measurements, and the data and code are not yet public."
+   ],
+   "why": "The output is a formula that an engineer can read, question and reuse, not a black box that returns a number.",
+   "facts": [
+    "Eight problems, eight formulas",
+    "Discovery: Claude; planning and review: GPT-6 Pro",
+    "Verified against simulations only"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46805", "date": "December 30, 2026" }
+  },
+  {
+   "id": "gluon-sign-reversal",
+   "kicker": "Particle physics",
+   "suptitle": "Strong force",
+   "title": "Two collisions far apart should ignore each other. The first correction flips the sign",
+   "standfirst": "Three physicists calculate how two groups of gluons still influence one another. A simplified theory often used as a guide gets the direction wrong.",
+   "body": [
+    "At very high energy, gluons, the particles that carry the strong force, can scatter in two groups flying far apart. To a first approximation, each group behaves as though the other did not exist.",
+    "Alex Prygarin and two colleagues have calculated the first correction to that independence. It fades quickly as the distance grows, and depends on each group through a single quantity, however many gluons it contains.",
+    "The surprise is in the comparison. Physicists often work with a more symmetrical cousin of the real theory, because it is easier to calculate. An extra term, absent from that cousin, turns out to be larger in the real theory and reverses the sign of part of the result. Earlier exact results for six gluons gave only the simpler theory's value.",
+    "The authors used GPT-6.3 Astra, GPT-6.2 Sol and Claude Opus 5.6 to write code, to carry out and check parts of the derivation and to edit the text. They say they verified it all. The numerical checks are published with the paper."
+   ],
+   "why": "Shortcuts through a simpler theory are common in physics. Here is a precise place where the shortcut points the wrong way.",
+   "facts": [
+    "Theory: two-loop calculation in quantum chromodynamics",
+    "Holds with up to seven massless kinds of quark",
+    "AI role: code, parts of the derivation, checks and editing"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46098", "date": "December 30, 2026" }
+  },
+  {
+   "id": "torn-stars-llm",
+   "kicker": "Astronomy",
+   "suptitle": "Stars torn apart",
+   "title": "An AI looks at the flash and says whether a black hole has just swallowed a star",
+   "standfirst": "Telescopes find far more candidates than astronomers can check. A chatbot with a few examples makes a first selection.",
+   "body": [
+    "When a star strays too close to a giant black hole, it is torn apart and shines for months. Exploding stars can look much the same. The only sure test is to split the light with a large telescope, and time on those is scarce.",
+    "A team working with China's Wide Field Survey Telescope gives a language model the images and the changing brightness of each candidate, with a few examples. It is asked to rule out clear misfits and to keep doubtful cases for a closer look.",
+    "On data from an American survey, it kept 84.2% of the real events, counting those it was unsure of, and let few impostors through. In a trial on the Chinese survey, it found every confirmed case with at least 27 observations.",
+    "The authors call their 84.2% figure optimistic, since it includes low-confidence answers. The advantage is that no large training set is needed, which matters for a new telescope that has none yet."
+   ],
+   "why": "New surveys will produce more alerts than people can read. A filter that can explain its choices and be adjusted in plain language is useful even if it is imperfect.",
+   "facts": [
+    "Real events kept: 84.2%, including unsure answers",
+    "Data: Zwicky Transient Facility and WFST",
+    "No dedicated training, only examples in the prompt"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46463", "date": "December 30, 2026" }
+  }
+ ]
+}

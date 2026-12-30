@@ -1,0 +1,98 @@
+{
+ "stories": [
+  {
+   "id": "gemini-code-theft",
+   "lead": true,
+   "brief": "Google confirms the Christmas theft of Gemini 4 code",
+   "kicker": "Google",
+   "suptitle": "Christmas break-in",
+   "title": "Somebody stole code from two of Google's best AI models. Google will not say how much",
+   "standfirst": "An intruder used an employee credential to reach a test environment on December 24 and 25. The open question is whether the models themselves left with the code.",
+   "body": [
+    "Google disclosed on Tuesday that an attacker got into a standalone cloud environment used to test its Gemini models over Christmas Eve and Christmas Day, and left with copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. The way in was a vulnerability involving an employee's credential. Google says its teams then cut off the access.",
+    "The company reports no sign of tampering, of an insider, or of access to customer, user or training data. It has seen no indication that other models were reached, including unreleased ones. Its parent, Alphabet, told the US markets regulator that the incident is material. According to the Financial Times, as relayed by several outlets, Google alerted the FBI, which will neither confirm nor deny an investigation.",
+    "What Google has not said is whether the thief took the weights, the billions of learned numbers that are, in practice, the model. With them, someone could run Gemini without Google's safeguards. Helen Toner, a former OpenAI board member, has asked the company to clarify the point. Bill Howe, of the University of Washington, told Al Jazeera that the code alone is probably not very special, that weights would be a bigger worry, and that they would amount to terabytes of data.",
+    "A person familiar with the incident told the FT that rebuilding either model from the stolen code would be hard. Nobody has been publicly identified as the attacker. A former FBI cyber official, Cynthia Kaiser, named China and Russia as the likeliest destinations for the code, which is an opinion and not a finding of the investigation.",
+    "The head of the security firm Semgrep, Isaac Evans, told The Guardian this is the first publicly known code theft from a leading AI company. Evans added that Google may simply be better than others at noticing. Within hours, three AI safety researchers published an analysis arguing that stolen know-how, even without weights, could let Chinese developers catch up in months. They call their own estimate quite speculative."
+   ],
+   "why": "The labs' safeguards only work while the models stay on their servers. This is the first public test of that assumption at a frontier lab, and the key fact is still missing.",
+   "facts": [
+    "Dates of the intrusion: December 24 and 25, 2026",
+    "Models concerned: versions of Gemini 4 Hydrogen and Gemini 4 Carbon",
+    "Way in: a vulnerability involving an employee credential",
+    "Not disclosed: whether weights were copied, how much was taken, and by whom"
+   ],
+   "source": { "name": "Google", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/", "date": "December 29, 2026" },
+   "extra_sources": [
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas" },
+    { "name": "Ynet (on the FT report)", "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg" },
+    { "name": "LessWrong", "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead" }
+   ]
+  },
+  {
+   "id": "umber-finch-apology",
+   "brief": "Anthropic apologizes for the hidden check in Claude's apps",
+   "kicker": "Anthropic",
+   "suptitle": "Umber Finch, continued",
+   "title": "Anthropic apologizes for its hidden device check, and finds the same thing in its phone apps",
+   "standfirst": "The company says the test touched fewer than one personal account in ten, and that it is deleting what it collected.",
+   "body": [
+    "Two days after switching off Umber Finch, the module hidden in Claude's desktop app, Anthropic has explained itself. Addy Osmani, who works on Claude Code, apologized on X and accepted that the company should have told users about it. In a support article, Anthropic says similar code sat in its iPhone and Android apps. That has been disabled too.",
+    "The desktop test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. Team, Enterprise and API accounts were left out, as was Claude Code in the terminal. A personal account used on a work computer could still have been included.",
+    "The module gathered machine identifiers and serial numbers, hardware details, the state of disk encryption and antivirus, VPN or proxy use, time zone, language and country. Anthropic says most identifiers were scrambled on the device before being sent, and that conversations, documents and typing were not read.",
+    "Its stated reason is fraud: fake accounts opened in bulk and resold to banned users or to people in countries where Claude is not offered. It concedes that the code went further than the test needed and could have reached data it did not collect. The data is being deleted, except where the law requires keeping it."
+   ],
+   "why": "If you use Claude Desktop, updating removes the dormant code. A leftover Umber Finch file does not by itself mean your data was collected.",
+   "facts": [
+    "Test period: December 15 to 27, 2026",
+    "Share of personal accounts: under 10%, according to Anthropic",
+    "Discovered by an outside developer, not announced by the company"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/", "date": "December 29, 2026" },
+   "extra_sources": [
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/" }
+   ]
+  },
+  {
+   "id": "ui-tars-npm",
+   "kicker": "ByteDance",
+   "suptitle": "Fixed, but not delivered",
+   "title": "The fix for this AI agent has existed since July. Those who install it still get the hole",
+   "standfirst": "ByteDance corrected UI-TARS on GitHub, never sent the correction to the place developers download it from, then archived the project. Attackers have noticed.",
+   "body": [
+    "UI-TARS is an open-source agent that operates a computer by looking at the screen and clicking. It has 40,000 stars on GitHub. Some of its companion servers, when started in web mode, listen to the whole network and ask for no password. Anyone who can reach one can run commands on the machine.",
+    "The flaw, CVE-2026-81735, carries the maximum severity score. Researchers at Pluto Security reported it in June, and ByteDance fixed the source code on July 1. The packages on npm, where most developers get the software, were not updated. On December 28, asking for the latest version still installed the vulnerable one.",
+    "To add to the confusion, the corrected code and the faulty package have the same version number, 1.2.4. The firm VulnCheck detected exploitation attempts and added the flaw to its list of exploited vulnerabilities on December 26. A second problem, which can let a malicious page command a server on the same machine, was still open in both places on December 28.",
+    "The researchers say ByteDance never answered them. The project was archived on November 9."
+   ],
+   "why": "Anyone running these servers should switch them to local (stdio) mode, or remove them, and change any keys the machine could reach.",
+   "facts": [
+    "CVE-2026-81735, maximum severity",
+    "Fixed in source: July 1. Fixed on npm: not as of December 28",
+    "Exploitation attempts detected by VulnCheck"
+   ],
+   "source": { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/", "date": "December 29, 2026" }
+  },
+  {
+   "id": "agent-disinformation",
+   "kicker": "Alan Turing Institute",
+   "suptitle": "Influence campaigns",
+   "title": "The recruiter who asked for your passport was an AI agent",
+   "standfirst": "British researchers warn that whole disinformation campaigns could be handed to agents. Two recent cases show how much already has been.",
+   "body": [
+    "An influence campaign could soon be delegated from end to end, says Sam Stockwell, of the Alan Turing Institute in London. Agents could work out which stories suit which audience, choose when to post, and vary their style to avoid looking like bots.",
+    "The Guardian sets this beside two cases published by Anthropic. In September, the company described Iranian opposition activists who used a Claude agent to hold live political conversations on Telegram while posing as a real dissident. People still managed the operation closely.",
+    "The second, revealed this month, is a scheme that offered jobs as drivers, plumbers and technicians to people in countries including Zimbabwe, the Democratic Republic of the Congo and Ecuador. The real aim was to send them to the Russian front. An agent posing as a human recruiter collected contact and passport details before passing them on. More than 60 people were processed for visas, and at least 15 were recorded as arriving in Russia.",
+    "Another technique aims at the chatbots. Alliance4Europe, a nonprofit, says false stories are published quickly so that chatbots find them before reliable reporting exists. In one test, chatbots recognized a fake as a fake, but one answer in five still linked to Kremlin-affiliated sites."
+   ],
+   "why": "The automated part is the part that talks to people. A fluent, patient recruiter in your messages is no longer evidence of a person.",
+   "facts": [
+    "Recruits processed for Russian visas: more than 60",
+    "Recorded as arriving in Russia: at least 15; as enlisted: one",
+    "Source of both cases: Anthropic's own reports on misuse of Claude"
+   ],
+   "source": { "name": "The Guardian", "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation", "date": "December 30, 2026" }
+  }
+ ]
+}

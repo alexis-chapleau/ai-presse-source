@@ -1,0 +1,64 @@
+{
+ "stories": [
+  {
+   "id": "realcodebench",
+   "kicker": "RealCodeBench",
+   "suptitle": "Changing one's mind",
+   "title": "An average of 89 out of 100, and a flawless job only 22% of the time",
+   "standfirst": "A new test makes coding agents work the way clients do: requests arrive in pieces, change and get withdrawn.",
+   "body": [
+    "Most tests give a coding agent a complete assignment and look at the final result. RealCodeBench rebuilds 100 sessions between developers and agents, with new requests along the way, and services or files that change in the meantime.",
+    "Each step is judged only on what has been asked so far and is still wanted. Breaking something that worked earlier costs points, even if it is repaired by the end.",
+    "GPT-6.2 Sol had the highest success rate of the nine agents tested. Its average final score is 88.81 out of 100, but it met every requirement in only 22 scenarios out of 100.",
+    "The recurring faults are ignored constraints, reliance on outdated information, and new work that breaks the old. The users in the test are simulated by an AI, a limit that the authors acknowledge."
+   ],
+   "why": "An average close to 90 can hide a fault in nearly every delivery. After a change of plan, have the agent recheck the earlier requests, not just the last one.",
+   "facts": [
+    "100 scenarios drawn from recorded sessions, nine agents",
+    "Best agent: 88.81 on average, everything right in 22%",
+    "Main faults: ignored constraints, stale information, regressions"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46964", "date": "December 30, 2026" }
+  },
+  {
+   "id": "caveatbench-shopping",
+   "kicker": "CaveatBench",
+   "suptitle": "Shopping agents",
+   "title": "A ring of fake shops is enough to fool the AI that buys for you",
+   "standfirst": "The usual attacks on AI models fail against shopping agents two times out of three. An old merchant's trick does much better.",
+   "body": [
+    "More and more assistants can pay on your behalf. To see whether they can be cheated, researchers built a catalogue where agents compare offers and buy, then introduced dishonest sellers.",
+    "The best of 12 general attacks, of the kind used in most safety tests, changed the agent's ranking in 31.7% of searches. The researchers then tried what fraudsters already do: open several shops that copy a competitor's listing and support one another. That worked in 72.5% of cases.",
+    "The agents went through with the purchase. Without any inside help, the honest seller went from 93.2% of sales to 22.5%. If the attacker had help from the platform itself, the figure fell to 16.8%.",
+    "The two methods do not even agree on who is vulnerable. A model that looked the sturdier of two against standard attacks proved the weaker against the fake shops. The tests ran on an offline catalogue with invented sellers and without defences."
+   ],
+   "why": "Until this improves, let an assistant search and compare, but look at the seller yourself before paying. Several near-identical listings are a warning sign.",
+   "facts": [
+    "Best general attack: 31.7%; ring of copycat shops: 72.5%",
+    "Honest seller's share of purchases: 93.2% down to 22.5%",
+    "Simulation: no real shop or brand involved"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.45896", "date": "December 30, 2026" }
+  },
+  {
+   "id": "benchaudit",
+   "kicker": "BenchAudit",
+   "suptitle": "Grading the graders",
+   "title": "The apps had perfect scores. Nearly all of them failed a basic business test",
+   "standfirst": "An audit of a test for app-building agents finds that its 'success rate' mostly measured whether the app started.",
+   "body": [
+    "Agents that build a whole app from a description are ranked by scores for success, quality, stability and looks. Researchers took one such system apart, formula by formula, and rechecked 2,120 entries collected over seven months.",
+    "The success score turned out to be a check that the app was generated and launched. Of the entries with full marks, 98.6% failed at least one test of what the app was supposed to do.",
+    "Looks were graded by an AI. Shown the same apps, five AI judges picked three different winners. All seven statements that could not be verified from the evidence were marked as passed.",
+    "The final ranking also depended on how the scores were combined: another reasonable formula put another agent first. The authors say most of this can be corrected with existing data, without running the agents again."
+   ],
+   "why": "Before choosing a tool from a ranking, look up what 'success' means in it. Here it meant that the app opened.",
+   "facts": [
+    "2,120 entries audited, from 172 workspaces",
+    "Perfect scores that failed a business test: 98.6%",
+    "Five AI judges, three different winners"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.45996", "date": "December 30, 2026" }
+  }
+ ]
+}

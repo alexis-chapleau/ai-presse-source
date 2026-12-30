@@ -1,0 +1,91 @@
+{
+ "stories": [
+  {
+   "id": "anonymous-langlands",
+   "featured": true,
+   "brief": "An anonymous proof claims a central part of the Langlands program",
+   "kicker": "Langlands program",
+   "suptitle": "Signed 'anonymous'",
+   "title": "Eighteen million lines, no name: someone claims a central piece of mathematics' grand theory",
+   "standfirst": "A file dropped on GitHub says it proves a large part of the Langlands program with AI. The first checks have found no error, and nobody has claimed it.",
+   "body": [
+    "The account is called constantterm, and the presentation note runs to a few lines, signed 'anonymous'. Behind it sit nearly 100 gigabytes of computer-checkable proof. The claim concerns the Langlands program, a web of conjectures from the 1960s linking questions about whole numbers to symmetries, often described as mathematics' grand unified theory.",
+    "The author says they have proved one of its main links, called reciprocity, for a very wide family of cases, along with several other famous statements. If it holds, it would settle a central part of the program, but not all of it.",
+    "Andrew Sutherland, of MIT, is checking the files with the help of AI and has found no errors so far. A count made on Tuesday afternoon, universal time, gave five checks passed, one still running and two stopped by a software limit. Those checks confirm that the reasoning follows. Whether the definitions say what mathematicians mean by them is a separate matter, and still open.",
+    "Then there is the author. A comment in the code mentions Levent Alpöge, a mathematician at Anthropic whose earlier AI-assisted proofs drew sharp criticism this month. An independent comparison found that two folders share a great deal of code with that earlier project, but that the folder on reciprocity shares almost none. This does not establish who wrote it. We found no statement from Alpöge or Anthropic."
+   ],
+   "why": "Many mathematicians saw this result as very far off. If the checks hold, they will have a proof of it that no one has read, from someone who has not said who they are.",
+   "facts": [
+    "About 18 million lines of code, nearly 100 gigabytes",
+    "Checks at MIT: no error found so far; review not finished",
+    "Author: unknown",
+    "Status: a claim, not an accepted proof"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/", "date": "December 29, 2026" },
+   "extra_sources": [
+    { "name": "GitHub (constantterm)", "url": "https://github.com/constantterm/gln" },
+    { "name": "Kingy AI (code comparison)", "url": "https://kingy.ai/blog/langlands-proof/" }
+   ]
+  },
+  {
+   "id": "ulam-problem-115",
+   "kicker": "Scottish Book",
+   "suptitle": "Ulam's Problem 115",
+   "title": "A question from a 1930s café notebook gets its answer: yes, from three dimensions up",
+   "standfirst": "Can space be stirred so that every point eventually passes close to everywhere? Stanisław Ulam asked. Adrian Myszkowski says it can.",
+   "body": [
+    "In the 1930s, the mathematicians of Lwów wrote down their problems in a notebook known as the Scottish Book. Number 115, by Ulam, concerns transformations that shuffle a whole space without tearing it. Can one be found that, repeated forwards and backwards for ever, brings every point as near as you like to every other place?",
+    "On a line, no. On a plane, no, as was shown in 1975. The plane with one point removed held out until the 1990s, when the answer was again no. For three dimensions and more, the question had stayed open.",
+    "The new preprint proves that such transformations exist in every dimension from three up, both for the full space and for the space without a point. It also describes which finite or countable sets of points can be left out.",
+    "According to a note at the end, AI tools helped to develop and check the proofs, to draft the text and to write a version for the Lean proof checker. The note does not say which tools, or which ideas came from them. The paper has not been reviewed."
+   ],
+   "why": "A problem that is simple to state, nearly a century old, and has an answer that changes between two and three dimensions.",
+   "facts": [
+    "Problem posed by Stanisław Ulam in the mid-1930s",
+    "Answer: no in dimensions one and two, yes from three up",
+    "Main theorems also checked in Lean"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46580", "date": "December 30, 2026" }
+  },
+  {
+   "id": "list-colouring-221",
+   "kicker": "Graph theory",
+   "suptitle": "From 34 to 2.21",
+   "title": "The mathematician asked about one problem. ChatGPT solved the one next door",
+   "standfirst": "How many colours are enough for a network when each point has its own list to choose from? The best constant has gone from 34 to 2.21.",
+   "body": [
+    "Colouring a network means giving different colours to points that are linked. In the harder version, each point has its own list of allowed colours. For networks that do not contain a certain dense pattern, how long must the lists be?",
+    "OpenAI proved earlier this year that the length grows in simple proportion to the size of the pattern. Other mathematicians then gave a figure: 34 times that size. Jiaxi Nie's paper brings it down to about 2.21, for large patterns. It cannot go below 2, according to an earlier result.",
+    "Nie was after something else, an improvement to a bound of 3 for ordinary colouring published by Sergey Norin. In that conversation, ChatGPT 6.3 Astra came up with a proof for the version with lists. It covers the ordinary case too, when the pattern is large.",
+    "Nie checked the proof and takes full responsibility for it. The main theorem has also been verified by computer in Lean."
+   ],
+   "why": "The gap between what is known to be enough and what is known to be necessary is now about 10%.",
+   "facts": [
+    "Previous constant: 34. New one: about 2.21. Lower limit: 2",
+    "Proof found by ChatGPT 6.3 Astra, checked by the author",
+    "63 pages, main theorem verified in Lean"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.45991", "date": "December 30, 2026" }
+  },
+  {
+   "id": "ramsey-twenty",
+   "kicker": "Ramsey numbers",
+   "suptitle": "20 or 21?",
+   "title": "It was 20 or 21. Two AIs that did not know about each other both say 20",
+   "standfirst": "Sven de Vries had Claude settle a small Ramsey number, then put the same question to ChatGPT without mentioning the answer.",
+   "body": [
+    "Link 20 points in every possible way and colour each link red, blue or green. Can you avoid a red loop of four, a blue loop of four and a green group of four? With 19 points, yes. With 21, no. For 20, nobody knew.",
+    "De Vries asked Claude to try with a program that tests logical formulas. It split the problem into 94,079 cases and ruled them all out by December 16. A separate checker accepted each refutation.",
+    "Then came the control. In a new session, ChatGPT was given the question without being told of the first result. It produced a different proof, which comes down to 154 configurations and takes far less computing. Claude added a third on December 23.",
+    "The paper sets out who did what, day by day, and says that the choice of problem itself followed a suggestion by Claude. The result has been formalized in Lean, with one reservation the author states plainly: part of the check relies on compiled code, not only on the program's trusted core. It has not been refereed."
+   ],
+   "why": "Asking a second AI without giving it the first one's answer is a cheap way to test a result, in mathematics or elsewhere.",
+   "facts": [
+    "Result: R(C4, C4, K4) = 20",
+    "First proof: 94,079 cases, by Claude, completed December 16",
+    "Second proof: by ChatGPT, December 18 and 19, unaware of the first"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46885", "date": "December 30, 2026" }
+  }
+ ]
+}

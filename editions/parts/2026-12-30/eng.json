@@ -1,0 +1,83 @@
+{
+ "stories": [
+  {
+   "id": "interrupted-tool-calls",
+   "kicker": "Coding agents",
+   "suptitle": "After Ctrl-C",
+   "title": "You stopped the agent. The job kept running, and the agent paid for it twice",
+   "standfirst": "Interrupt a coding agent and it often tells the model that nothing happened. A study of 15 tools finds the error almost everywhere, and a fix that is mostly a matter of wording.",
+   "body": [
+    "Picture an agent that has just ordered a paid image. You press Ctrl-C a second later. The service carries on and delivers the image, but on resuming, Claude Code tells the model that the action was rejected. In the researchers' simulation, open models connected to it treated the job as never started, and paid again or drew a substitute. Claude Opus 5.5 did not pay twice, but wrongly told the user that the image had never been made.",
+    "The authors built HarnessCheck, which interrupts agents at awkward moments, and ran it on 15 programming tools in 16 versions. In 144 of 226 scenarios, the tool misreported what it knew, usually by claiming more than it could.",
+    "Their rule fits in a sentence: keep a record of every action that was started, and say only what is known. Applied to five tools, with messages saying that the outcome is unknown and should be checked, the fix cut repeated actions from 203 in 315 runs to 11 in 314.",
+    "Some cases remain out of reach. When the work happens on a remote service that cannot be queried, no message can say how it ended."
+   ],
+   "why": "After interrupting an agent in the middle of a deployment, a payment or an email, ask it to check the real state before it goes on. If you build tools, return 'outcome unknown', not 'failed'.",
+   "facts": [
+    "15 coding tools tested, 16 versions",
+    "Misleading reports: 144 of 226 scenarios",
+    "Repeated actions after the fix: 203/315 down to 11/314"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46686", "date": "December 30, 2026" }
+  },
+  {
+   "id": "single-run-testing",
+   "kicker": "Testing",
+   "suptitle": "Before and after",
+   "title": "Nothing had changed. The test called it an improvement, or a setback, most of the time",
+   "standfirst": "Running a benchmark once before and once after a change is how many teams judge their agents. According to 28,500 conversations, it is close to a coin toss.",
+   "body": [
+    "Change a prompt, run the benchmark, compare two numbers: Tanu Kansal measured how often that routine misleads. An agent, an exact copy of it and 13 realistic variants were each run ten times on a customer service test, and most of the study was repeated with a second model.",
+    "With a threshold of two points, a single comparison declared a gain or a loss for 52% to 73% of changes that did nothing at all. A higher threshold made fewer false alarms, but missed most of the small real gains.",
+    "A total also hides local damage. When a change broke only one type of task, a test on the overall score noticed about 5% of the time, no better than chance. More runs did not help.",
+    "What worked was checking each type of task separately after each run. For the larger types, this caught big regressions planted on purpose 96% to 100% of the time. One of the changes helped one model and hurt the other."
+   ],
+   "why": "Before trusting a two-point gain, run the unchanged agent twice and see how far apart the scores are. Then track results by type of task, not just the total.",
+   "facts": [
+    "28,500 graded conversations on the retail part of τ-bench 2.0",
+    "False verdicts on do-nothing changes: 52% to 73%",
+    "Data and code published; we read the abstract, not the full paper"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.45641", "date": "December 30, 2026" }
+  },
+  {
+   "id": "ask-or-assume",
+   "kicker": "Requirements",
+   "suptitle": "Ask or assume",
+   "title": "Tell a coding agent what you want and it delivers. Its weakness is not asking",
+   "standfirst": "When a request leaves a choice open, agents usually copy whatever the code already does. That includes the cases where it matters most.",
+   "body": [
+    "Add a function that retrieves a user's profile. What should happen if the user does not exist? The request does not say, and several answers are reasonable. Researchers followed 95 such decisions through 50 tasks in 11 projects, to see which ones agents raised and which they settled quietly.",
+    "Even when the request pointed out that something was undecided, only one of the three models tested, GLM-5.3-Flash, asked about it most of the time, at 61.7%. All other combinations stayed under 40%.",
+    "The agents asked more when the code offered no precedent. They did not reliably ask more when a wrong choice would be costly. Left alone, they followed existing habits, which works when those match what the client wants and fails when they do not.",
+    "Once the question was asked, the job was almost done: two of the models then built what was requested in 98.1% and 94.2% of cases."
+   ],
+   "why": "Finish a request with one line: 'Before coding, list the choices I have not made and your default for each.' It costs a minute and targets the step where agents fail.",
+   "facts": [
+    "95 decisions, 50 tasks, 11 repositories",
+    "Models: GPT-5.5, DeepSeek-V4-Flash, GLM-5.3-Flash",
+    "Correct once clarified: 98.1% and 94.2% for the two models reported"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.46079", "date": "December 30, 2026" }
+  },
+  {
+   "id": "codex-ios-preview",
+   "kicker": "OpenAI",
+   "suptitle": "Codex Cloud",
+   "title": "Describe an iPhone app, then try it in the browser, without opening Xcode",
+   "standfirst": "Codex Cloud now shows a live preview beside the conversation. A Mac is still needed to install the finished app.",
+   "body": [
+    "OpenAI has added interactive previews of iPhone and iPad apps to Codex Cloud. You describe the app, ask to see it, press its buttons, and tell the agent what to change.",
+    "The preview runs on a computer or on the iPhone itself, through a private link opened with the account that owns the project. Nothing is installed on the phone.",
+    "It is available to ChatGPT Plus, Pro and Business subscribers who have access to Codex Cloud. Android and Apple Watch apps are not covered, and producing and signing the real app still requires a Mac with Xcode."
+   ],
+   "why": "Useful for showing an idea to a client or a colleague before committing to it. Try it with a single screen first.",
+   "facts": [
+    "Plans: ChatGPT Plus, Pro and Business",
+    "Devices: iPhone and iPad apps only",
+    "Still needed for the final build: a Mac with Xcode"
+   ],
+   "source": { "name": "The Decoder", "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/", "date": "December 29, 2026" }
+  }
+ ]
+}
