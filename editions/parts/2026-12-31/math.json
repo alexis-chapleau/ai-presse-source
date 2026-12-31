@@ -1,0 +1,84 @@
+{
+ "stories": [
+  {
+   "id": "matching-exposition",
+   "kicker": "Algorithms",
+   "suptitle": "Checked by humans",
+   "title": "Three experts rewrote an OpenAI proof line by line. It holds, and they improved it",
+   "standfirst": "Pairing up as many points of a network as possible, almost as fast as reading it: the result released in October now has a version written and checked by people.",
+   "body": [
+    "Take a group of people and a list of who gets along with whom. How do you form the largest number of pairs? The problem, called maximum matching, is a classic of computer science. On sparse networks, the best general method had not seen a decisive improvement in more than four decades.",
+    "In October, OpenAI released a manuscript produced by an internal model that solves it in almost the time it takes to read the data. The company described the batch it belonged to as being at varying stages of verification.",
+    "Julia Chuzhoy, Sanjeev Khanna and Junkai Song have now published a complete account, with every proof \"rewritten and checked by the authors\". They simplified several parts. They also removed chance from the recipe: their version always gives the right answer, where the original relied on random draws.",
+    "The key idea is a bridge. Flow methods, designed for networks that split into two camps, did not apply to the general case. The algorithm builds a two-camp network as it goes along, and lets the flows work on that. A separate manuscript posted in November, labelled as mostly AI-generated, claims a similar result."
+   ],
+   "why": "This is what digesting an AI proof looks like: specialists take it apart, understand it, and hand back something shorter and stronger. It took them less than three months.",
+   "facts": [
+    "Original: OpenAI internal model, October 2026",
+    "New: a deterministic algorithm with the same running time",
+    "The previous bound for sparse networks had stood for more than four decades"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.48720", "date": "December 31, 2026" }
+  },
+  {
+   "id": "kinyon-conjecture-loops",
+   "kicker": "Algebra",
+   "suptitle": "Kinyon's conjecture",
+   "title": "The search had reached size 4,096 without finding one. A proof says there is none to find",
+   "standfirst": "With heavy help from ChatGPT, Taifeng Yi settles a conjecture about structures in which the order of the brackets matters. A computer has checked the proof.",
+   "body": [
+    "In ordinary multiplication, (2 × 3) × 4 and 2 × (3 × 4) give the same result. In the structures called loops, that is no longer guaranteed. Some of them, known as automorphic loops, keep a strong form of symmetry all the same.",
+    "The mathematician Michael Kinyon conjectured that the basic building blocks of these loops, when they are finite, are always groups, the well-behaved structures in which brackets do not matter. Searches by computer had found no exception below size 4,096, which proves nothing about larger ones.",
+    "Taifeng Yi's preprint proves the conjecture for every size. Two famous theorems about groups, those of Lagrange and Cauchy, follow for all finite automorphic loops. The proof also manages without the classification of finite simple groups, one of the longest results in mathematics, which an earlier attempt by the same author had used.",
+    "The author states that GPT-6.3 Astra was used \"extensively\" to develop the proof, translate it into the Lean checking language and draft the text. Lean guarantees the logic. Specialists have yet to give their opinion."
+   ],
+   "why": "A search that finds nothing only suggests. A proof closes the question. Here the AI helped find the argument, and a separate program checked it.",
+   "facts": [
+    "Conjecture: every finite simple automorphic loop is a group",
+    "Previously excluded by computer: sizes below 4,096",
+    "34 pages, with a Lean 4 formalization; not yet peer-reviewed"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.48658", "date": "December 31, 2026" }
+  },
+  {
+   "id": "setintersection-refuted",
+   "kicker": "Computer science",
+   "suptitle": "A conjecture falls",
+   "title": "Researchers thought this shortcut did not exist. Two AIs helped find it",
+   "standfirst": "How much memory does it take to know, instantly, what two lists have in common? Less than was believed.",
+   "body": [
+    "Which documents contain both the word \"winter\" and the word \"tax\"? A search engine can prepare the answers in advance, at the cost of a lot of memory, or compute them on the spot, at the cost of time. A conjecture set out the best possible trade-off between the two.",
+    "A preprint by Brandon Smith says the conjecture is false. It describes a way of storing the answers that beats the predicted limit across the whole range of speeds.",
+    "The trick is to pile many answers on top of one another in a single table. When a question arrives, the method subtracts what belongs to the others, and the right answer appears.",
+    "The saving is real but tiny, and mostly of theoretical interest. The author says that the AI contribution came from GPT-6.3 Astra, working with Google's Gemini 4 Carbon. The main results were checked in Lean, but the paper states that nobody independent has reviewed the whole argument."
+   ],
+   "why": "Conjectures like this one serve as foundations: other results are proved by assuming them. When one falls, everything built on it has to be looked at again.",
+   "facts": [
+    "Refuted: the Strong SetIntersection Conjecture",
+    "Checked in Lean 4, with stated limits; no independent review yet",
+    "AI used: GPT-6.3 Astra and Gemini 4 Carbon"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.48857", "date": "December 31, 2026" }
+  },
+  {
+   "id": "students-llm-proof-feedback",
+   "kicker": "Teaching",
+   "suptitle": "A negotiable teacher",
+   "title": "Argue with the AI, and it backs down 14 times out of 23. Hold on, and the student gives in",
+   "standfirst": "First-year students discussed their proofs with a chatbot, then corrected them alone. Weak proofs improved, but nobody found an error unaided.",
+   "body": [
+    "What does a student do with a comment from a machine that may be wrong and can be talked out of it? Three researchers had first-year linear algebra students write a proof without AI, discuss it with a chatbot, and then revise it alone.",
+    "On 30 pairs of proofs, those that began with a gap in the reasoning improved, from 4.88 to 6.38 out of 9 on average. The others did not change.",
+    "The conversations are instructive. Students contested 23 comments, and the AI withdrew 14 of them, none of which was fully valid. When it held its position, students followed it in eight cases out of nine.",
+    "Two caveats temper the good news. Students acted on some comments that were mathematically wrong. And every repair to the reasoning followed a criticism from the AI: no student started one on their own."
+   ],
+   "why": "A chatbot is useful for finding where a proof is weak, less so for learning to find it yourself. A good exercise: look for the gap first, and only then ask the machine.",
+   "facts": [
+    "30 pairs of proofs assessed",
+    "Proofs that began with a gap: 4.88 to 6.38 out of 9",
+    "Repairs started by students themselves: none"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.48392", "date": "December 31, 2026" }
+  }
+ ]
+}

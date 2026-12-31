@@ -1,0 +1,100 @@
+{
+ "stories": [
+  {
+   "id": "paladin-tumour-slides",
+   "kicker": "Cancer",
+   "suptitle": "Reading the slide",
+   "title": "From the pink and purple slide of every biopsy, an AI infers what costly tests would show",
+   "standfirst": "Paladin estimates the genes and proteins of a tumour from an ordinary image. Its predictions held up in ten groups of patients.",
+   "body": [
+    "Nearly every cancer patient has a tissue slide, stained pink and purple, kept in an archive. Detailed molecular maps of a tumour say much more, but are too expensive for most patients. An AI model called Paladin tries to deduce the second from the first.",
+    "It learned from 38.9 million image fragments matched with molecular measurements. From a plain slide, it estimates mutations, gene activity and proteins, and where they are in the tissue. On nine proteins, its agreement with real measurements reached 0.75 on a scale where 1 is perfect, against 0.48 for the best rival tested.",
+    "The team then turned to survival, in ten groups totalling 1,643 patients. A risk score learned from Paladin's estimates on other cancers improved the predictions. A score learned from the image alone did not.",
+    "These are inferences, not measurements. Results on the response to treatment are described as preliminary, and the work has not been peer-reviewed. Two of the authors work for a company in the field."
+   ],
+   "why": "Hospitals hold decades of slides with the patients' outcomes known. If the method is confirmed, those archives could be used to test ideas without a single new sample.",
+   "facts": [
+    "Training: 38.9 million image fragments",
+    "Survival tested in ten groups, 1,643 patients",
+    "Agreement on nine proteins: 0.750, against 0.481 for the next best"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.47331",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "nejm-ai-review",
+   "kicker": "NEJM AI",
+   "suptitle": "Scientific publishing",
+   "title": "Short of reviewers, a medical journal gives AI a permanent seat, without a vote",
+   "standfirst": "From 2027, one outside expert will be enough at NEJM AI. Software will hunt for errors, and people will decide.",
+   "body": [
+    "Before a scientific article is published, other experts read it. They can no longer keep up. NEJM AI, a sister journal of the New England Journal of Medicine devoted to AI in medicine, is lowering the minimum number of outside reviewers from two to one and adding AI checks to every review.",
+    "The software will look for statistical mistakes, factors the authors overlooked and other problems. It is not allowed to recommend accepting or rejecting an article. Editors decide, and the editor-in-chief signs off on every acceptance.",
+    "There are safeguards. An editor must form their own opinion before turning to the AI, and must consult more than one system. Only professional tools are allowed, whose suppliers are barred by contract from keeping the manuscripts or training on them.",
+    "The journal says earlier trials led to the change, which applies to this title only. It comes days after a study suggested that AI analyses and AI reviews are making science more uniform."
+   ],
+   "why": "A machine that never tires can catch an arithmetic error a busy expert misses. It is less clear that it can replace the second expert who says that the question itself is wrong.",
+   "facts": [
+    "Minimum number of outside reviewers: two to one, from 2027",
+    "AI may not recommend a decision",
+    "Editors must assess each manuscript before consulting AI"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "date": "December 30, 2026"
+   }
+  },
+  {
+   "id": "nmr-decides",
+   "kicker": "Chemistry",
+   "suptitle": "Settling the argument",
+   "title": "The AI hesitates between two molecules. A few minutes of measurement can decide",
+   "standfirst": "Rather than asking the machine to think harder, chemists calculate which experiment would settle the question fastest.",
+   "body": [
+    "To identify a molecule, chemists read its spectrum, a kind of fingerprint. AI models do this better and better, but two close cousins can leave almost the same print. In that case, a more confident model is not better evidence.",
+    "A team including Alexej Jerschow proposes a division of labour: AI suggests the candidates, physics predicts what each would show, and the instrument decides. A classic statistical method, not an AI, picks the short experiment that best separates them, then starts again until one candidate passes 99%.",
+    "On ten ambiguous cases, the method found the right molecule in 98% of trials with a clear signal, and 85% with a noisy one, in a few minutes of measurement. It named a wrong one in 0.5% of trials at most. Without knowing which signal belongs to which atom, a common situation, success fell to between 93% and 80%.",
+    "One important limit: the follow-up measurements were simulated by computer, not made on a real instrument."
+   ],
+   "why": "It is a healthy way of working with AI in any field. When it is unsure, do not ask it to be surer: ask which test would settle the matter.",
+   "facts": [
+    "Ten ambiguous cases, with simulated follow-up experiments",
+    "Success with known signal assignment: 85% to 98%",
+    "Median time: about 0.7 to 7 minutes"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.48764",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "leukaemia-guidelines",
+   "kicker": "Medicine",
+   "suptitle": "Knowing and deciding",
+   "title": "The AI knows its leukaemia textbook. Deciding what to do for the patient is harder",
+   "standfirst": "Turning medical guidelines into a program the AI can run improves its advice. In complex cases, much is still missing.",
+   "body": [
+    "A model can recite the rules for treating acute myeloid leukaemia and still forget to apply one to the patient in front of it. Researchers in Beijing separated the two skills, with 165 questions based on medical guidelines.",
+    "They also built a tool that turns the guidelines into a chain of conditions a computer can follow: if this finding and that history, then this action. With it, the answers covered 70.6% of the points expected by the experts, against 50.2% without help and 60.6% with a simple document search.",
+    "What to do remained the weak spot. For treatment decisions, coverage was 64.2% in routine cases and 38.9% in complex ones.",
+    "Two leaks explain part of the loss. The AI misreads some of the patient's details before using the tool, and sometimes leaves the tool's correct result out of its answer. The test uses written questions, not real patients, and one of the partners is a private company, Ant Group."
+   ],
+   "why": "A good exam mark says little about a good decision. When a medical AI answers, the useful question is whether it took everything in the file into account.",
+   "facts": [
+    "Points covered: 50.2% alone, 70.6% with executable guidelines",
+    "Treatment decisions in complex cases: 38.9%",
+    "165 questions; preprint, not tested in a clinic"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.47207",
+    "date": "December 31, 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "stories": [
+  {
+   "id": "same-agent-five-runs",
+   "kicker": "Coding agents",
+   "suptitle": "Luck of the draw",
+   "title": "Your coding agent is slow. Restarting it is the wrong bet",
+   "standfirst": "The same agent on the same task often passes one time and fails the next. A study of tens of thousands of public runs looks at what helps.",
+   "body": [
+    "Run a coding agent five times on the same task and, in about one case in three, it will succeed sometimes and fail other times. Keeping the best of five attempts instead of a single one is worth 13 to 18 points of success. A preprint asks how much of that gain can be had cheaply.",
+    "Restarting is not the answer. At equal budget, no restart schedule beat letting the runs finish, on any of the data sets, even where slow runs failed more often. Only visible failures, such as a timeout, are worth retrying.",
+    "Choosing among several finished attempts without running tests is hard. Simple rules, such as the size of the change, recover at most 16% of the possible gain. Recent AI judges recover 39% to 49%, but the author warns they may have seen the tasks in training: an older judge manages 26%.",
+    "Variety helps. Five attempts by one agent cover 6 to 8 points fewer tasks than expected, because an agent tends to be all-or-nothing on a given task. One attempt each by five different agents covers what theory predicts."
+   ],
+   "why": "To try: let the run finish, retry only on a clear crash, and for a hard task ask two different agents rather than the same one twice. Do not trust a 3-point difference measured on a single run.",
+   "facts": [
+    "Unstable agent and task pairs: 28% to 36%",
+    "To detect a 3-point difference on about 100 tasks: 12 to 15 runs of each version",
+    "Data: SWE-rebench and Terminal-Bench 2.0; tool and code released"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.47484",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "price-of-proof",
+   "kicker": "Verified code",
+   "suptitle": "What a proof costs",
+   "title": "The pricier model was the cheaper one, once you count only the code that passes",
+   "standfirst": "A small study measures what it costs to get code with a mathematical guarantee. The first correction is the best money spent.",
+   "body": [
+    "Some tools can prove that a program does exactly what its specification says. AI models can now write such programs, and a pilot study asks the practical question: how much does each accepted function cost?",
+    "On the Lean tasks that both models completed, the one listed at 1.7 times its sibling's price delivered accepted functions 2.8 times more cheaply. The reason is simple: all six of its answers passed, against two for the other. The sibling was on promotion during the study, and at the rates really billed the gap shrinks to about 1.9.",
+    "Two habits pay. The first is to show the model the formal specification, not only a description in plain language. Without it, almost nothing passed in Verus or Lean, and each apparent success in Lean had quietly dropped the theorem it was supposed to prove. The second is to send the checker's errors back once: that first repair round buys acceptances 4.3 times more cheaply than rounds two to eight.",
+    "The study covers 30 tasks, seven models and three languages, for $133 of recorded spending. The author presents it as a pilot for a larger study of 870 tasks."
+   ],
+   "why": "Compare models by the cost of a result you can use, not by the price per token. And when an AI announces a proof, check that it proved what you asked.",
+   "facts": [
+    "Best acceptance rate after repairs: 80% (Claude Opus 5)",
+    "First repair round: 4.3 times cheaper per acceptance than the later ones",
+    "Only 10 tasks per language: treat as an early signal"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49132",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "mariadb-ai-contributions",
+   "opinion": true,
+   "kicker": "Open source",
+   "suptitle": "Interview",
+   "title": "MariaDB says yes to code written with AI, as long as someone answers for it",
+   "standfirst": "The open-source database has never had so many outside contributions. Its new policy asks people to stand behind what they send.",
+   "body": [
+    "Many open-source projects are drowning in mediocre code written with AI, and some refuse it outright. The MariaDB Foundation, which looks after the database born out of MySQL, is taking the other road.",
+    "\"We have never seen as many external contributions\" as in the past year, its chief executive, Anna Widenius, tells The Register. AI is part of the explanation, along with hackathons and work with the community.",
+    "A new policy sets the conditions. Contributors must stand behind their code and check where it comes from. A team does a first review, then passes complicated cases to specialists, and contributors are told how fast to expect an answer, so that they do not lose heart.",
+    "The problem is real. A Linux Foundation survey from October, quoted by The Register, found that AI saves developers hours of work but leaves the people who maintain projects with more substandard code to sort through."
+   ],
+   "why": "The rule is easy to copy in any team: the tool does not matter, but a named person must be able to explain and defend each change.",
+   "facts": [
+    "Policy: accountability and provenance rather than a ban",
+    "Review in two steps, with announced response times",
+    "MariaDB was forked from MySQL in 2009"
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+    "date": "December 30, 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "stories": [
+  {
+   "id": "cryptoarena-silent-failures",
+   "kicker": "CryptoArena",
+   "suptitle": "New benchmark",
+   "title": "The encryption code passes every test. It is still not safe",
+   "standfirst": "Nine coding agents were asked to write cryptography. Most of their programs worked, and many hid a flaw that ordinary tests do not see.",
+   "body": [
+    "The timing is apt. As governments ask the world to replace its encryption, a new benchmark measures whether AI agents can write the replacement. CryptoArena sets 62 tasks drawn from real software libraries, public standards and research papers.",
+    "At first glance, all is well: most models pass the functional tests on 80% to 90% of the tasks. When the security checks are added, complete success falls to between 30.6% and 72.6%, depending on the model.",
+    "The gap is made of what the authors call silent failures. The program encrypts and decrypts correctly, but it releases a message before checking that it is authentic, for example, or takes a slightly different time depending on the secret key.",
+    "The wording of the request makes a large difference. Without a detailed security checklist, success falls by roughly 30 to 50 points. The software around the model also counts for a lot."
+   ],
+   "why": "In cryptography, \"it works\" and \"it is safe\" are two different statements. Use proven libraries, and if an agent touches this code, give it the list of traps and have the result audited.",
+   "facts": [
+    "62 tasks, nine coding agents",
+    "Functional success: 80% to 90% for most models",
+    "Functional and secure: 30.6% to 72.6%"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.47960", "date": "December 31, 2026" }
+  },
+  {
+   "id": "chemscientistbench",
+   "brief": "AI chemists run the calculations, then misread them",
+   "kicker": "ChemScientistBench",
+   "suptitle": "New benchmark",
+   "title": "The calculations ran perfectly. They were not the ones that answer the question",
+   "standfirst": "Fourteen AI agents were given 40 open questions in chemistry and no instructions on how to proceed. The best scored 65 out of 100.",
+   "body": [
+    "Give a student a recipe and you test their technique. Give them only a question and you test their judgment. ChemScientistBench does the second with AI agents, on 40 questions of computational chemistry taken from published research and recalculated by the authors.",
+    "Average scores range from 13.5 to 64.7 out of 100. Agents whose calculations ran without errors were barely more likely to get the science right: the link between the two is weak.",
+    "The authors describe two kinds of slip. One agent calculates the energy of the starting and final products, but not the barrier between them, which is what decides how fast a reaction goes. Another gets the proportions of a mixture right, then treats them as the quantities actually trapped in the experiment, which is not the same thing.",
+    "Giving six agents a reference research plan raised their scores by about 9 points on average. Even then, some skipped essential calculations or concluded more than their results allowed."
+   ],
+   "why": "An AI that runs a hundred calculations without an error looks convincing. The question to ask is the one a thesis supervisor would: what would have shown that you were wrong?",
+   "facts": [
+    "40 open questions, 14 agents",
+    "Scores: 13.54 to 64.67 out of 100",
+    "Gain with a reference plan: 9.21 points on average"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.48285", "date": "December 31, 2026" }
+  }
+ ]
+}

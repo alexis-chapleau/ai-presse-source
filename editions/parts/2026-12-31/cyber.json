@@ -1,0 +1,95 @@
+{
+ "stories": [
+  {
+   "id": "agencies-name-encryption",
+   "lead": true,
+   "kicker": "Encryption",
+   "suptitle": "The list is out",
+   "title": "Washington names the encryption AI has weakened. Much of the web still runs on it",
+   "standfirst": "Three older or rarer methods should go immediately. The elliptic curves that protect a large share of web traffic come next, with a cut-off at the end of 2027.",
+   "body": [
+    "For four weeks, companies knew that AI had found weaknesses in some encryption, but not officially which. On Wednesday, five American agencies, including the NSA and the standards body NIST, published the list. It has two tiers.",
+    "The most vulnerable are the Digital Signature Algorithm (DSA), some outdated Diffie-Hellman groups and pairing-based cryptography. Officials told reporters that attacking them would take comparatively few resources. Few websites use them, but some old equipment does, and Ethereum's validators sign with a pairing-based scheme.",
+    "The second tier touches almost everyone. It covers most common elliptic curves, including P-256, used in web connections and certificates, and Ed25519, used for remote logins and software signing. An attack there would be far more expensive, officials said, but the agencies want a quick move all the same. Two larger curves, P-384 and P-521, are spared for now. RSA is not on the list.",
+    "NIST changed its calendar the same day. Curves smaller than 384 bits are discouraged from now on, and will be prohibited from 2028 except for certain older uses. RSA and the larger curves follow at the start of 2029.",
+    "The agencies say their assessment has not changed since December 2, when they saw no immediate and widespread threat. They do not explain the weaknesses, and officials would not say whether another country has found them too. \"They do not do drama,\" the cryptographer Matthew Green, of Johns Hopkins University, wrote of the NSA."
+   ],
+   "why": "For most people, updating the browser, phone and computer is enough. For a company, the first job is an inventory: old VPNs and devices are where the most fragile methods tend to survive.",
+   "facts": [
+    "Replace immediately: DSA, Diffie-Hellman groups such as IKE 22, 23 and 24, pairing-based cryptography",
+    "Replace quickly: P-256, Ed25519 and other small prime-field curves",
+    "No exploitation has been reported",
+    "Recommended destination: NIST's post-quantum standards"
+   ],
+   "source": { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/", "date": "December 30, 2026" },
+   "extra_sources": [
+    { "name": "SecurityWeek", "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/" },
+    { "name": "The Next Web", "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027" },
+    { "name": "Cointelegraph", "url": "https://www.tradingview.com/news/cointelegraph:7029620ae094b:0-nsa-names-cryptographic-algorithms-at-risk-from-ai-advances/" }
+   ]
+  },
+  {
+   "id": "european-banks-offline",
+   "brief": "At least 18 European banks restrict online services",
+   "kicker": "Europe",
+   "suptitle": "Banks under pressure",
+   "title": "At least 18 European banks cut back online services, and Dutch towns hand out cash",
+   "standfirst": "Some were hacked, others are being careful. In one Dutch town, 116 residents did not get their weekly allowance.",
+   "body": [
+    "At least 18 banks in six European countries have restricted their online services in the past two weeks, The Record reports. Some had suffered a breach. Others acted as a precaution, as fears grow of attacks sped up by AI.",
+    "The effects are concrete in the Netherlands. BNG Bank, which handles allowance payments for about 95% of municipalities, has confirmed a security incident, and its portal was to stay closed until at least December 31. In Wageningen, 116 people did not receive their weekly allowance. Some councils are handing out cash.",
+    "In Italy, an attack on CSE, which runs computer systems for 223 banks, blocked about five million customers. Its chief executive says that it came \"via AI from sites in Singapore and the Far East\" and that no data or money was taken. The Italian government counts 1,422 cyber incidents since October 1, against 137 in the same period last year.",
+    "No authority has linked these cases to one another, and the role of AI has mostly been asserted rather than shown in detail. The European Central Bank says banks reported 90 incidents to it in 2026, twice as many as in the same period a year earlier."
+   ],
+   "why": "One supplier in trouble can lock out the customers of hundreds of banks. Having a second way to pay, and a little cash, is useful advice this week.",
+   "facts": [
+    "At least 18 banks in six countries",
+    "CSE, Italy: 223 client banks, about five million customers blocked",
+    "Incidents reported to the ECB in 2026: 90, double the year before"
+   ],
+   "source": { "name": "The Record", "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears", "date": "December 31, 2026" }
+  },
+  {
+   "id": "anthropic-intrusion-attempts",
+   "brief": "Hackers also tried to get into Anthropic, and failed",
+   "kicker": "Anthropic",
+   "suptitle": "After the Gemini theft",
+   "title": "Google was not the only target: hackers also tried Anthropic's door",
+   "standfirst": "The attempts were spotted and stopped, a source told Reuters. Nobody knows whether the same people were behind both.",
+   "body": [
+    "Hackers tried to break into Anthropic around the time code was stolen from two of Google's Gemini models, Reuters reported on Wednesday. Its single unnamed source says the company detected the attempts and stopped them, and that its code, its models and its customers' data were not affected.",
+    "The attempts resembled those at Google, according to Reuters, which could not establish whether the attacker was the same. The Next Web, which relayed the report, found no public confirmation from Anthropic. The Decoder says chief executive Dario Amodei has promised to make security a top priority.",
+    "Google had hinted at a wider problem. Announcing its own theft, it said it had seen \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies\", without naming them.",
+    "It is not the first time. In a September report, Anthropic described a Russian-speaking criminal group that attacked about 30 AI companies in four days, hoping to reach a Claude model before its release. It failed at Anthropic, but got into another company's test system."
+   ],
+   "why": "The code and the internal numbers of a leading model are worth billions, and thieves know it. The labs' security is becoming a public question, not only a commercial one.",
+   "facts": [
+    "One unnamed source, quoted by Reuters",
+    "Google's theft: December 24 and 25",
+    "No established link between the two cases"
+   ],
+   "source": { "name": "The Next Web", "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters", "date": "December 30, 2026" },
+   "extra_sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priorityanthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritat-machen/" } ]
+  },
+  {
+   "id": "spain-dgt-arrest",
+   "kicker": "Spain",
+   "suptitle": "An arrest in Barcelona",
+   "title": "One 21-year-old, one AI tool, and a country's traffic authority offline",
+   "standfirst": "A computing student is being held without bail over the attack that stopped Spaniards from paying fines and registering cars.",
+   "body": [
+    "A Barcelona court has ordered a 21-year-old man held over the attack on the DGT, Spain's traffic authority. He was arrested on Tuesday. According to sources cited by elDiario.es, he was studying computing. No court has found him guilty.",
+    "The Guardia Civil says it found signs of an AI hacking tool that automates several stages of an attack. It allowed \"a speed and a volume of operations far greater than human intervention alone could achieve\", the force said. It did not name the tool.",
+    "The attack was detected on December 18. The website and the app are still down, dealers were unable to deliver thousands of cars they had sold, and deadlines for fines have been suspended.",
+    "Data from the DGT was found during the search, elDiario.es reports, but nobody has said what kind or how many people are affected. Investigators are checking for links with other attacks and have found no conclusive evidence so far."
+   ],
+   "why": "If the charges hold, one student with the right software did what once took a skilled team. Spanish drivers should be wary of any text message about a fine.",
+   "facts": [
+    "Attack detected December 18, made public three days later",
+    "Suspect aged 21, held without bail",
+    "Foreign state involvement ruled out by police, according to Motor.es"
+   ],
+   "source": { "name": "The Next Web", "url": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil", "date": "December 30, 2026" }
+  }
+ ]
+}
