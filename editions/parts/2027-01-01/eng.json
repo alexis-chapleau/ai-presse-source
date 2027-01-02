@@ -1,0 +1,77 @@
+{
+ "stories": [
+  {
+   "id": "codex-app-code-upload",
+   "brief": "OpenAI's app sent code to its servers, even with the settings off",
+   "kicker": "OpenAI",
+   "suptitle": "Settings that did nothing",
+   "title": "You said no to analytics. OpenAI's desktop app sent your code anyway",
+   "standfirst": "The app for ChatGPT and Codex uploaded code changes and new files, in some cases with passwords inside. OpenAI confirms the bug and has turned the feature off.",
+   "body": [
+    "Developers could switch off both model training and analytics. Even so, when OpenAI's desktop app was opened in a Git project, it sent uncommitted changes and new files to an OpenAI analytics server. Two independent tests, by Clark Holton and by a developer known as JimmyKane, show the same thing.",
+    "Each exchange could carry about a megabyte, without hiding anything that looked like a secret. In one test, Holton typed only 'hi'. Two seconds later the app sent three unrelated files, including a configuration file with fake passwords and access keys planted for the experiment. Only files excluded by .gitignore stayed on the computer.",
+    "Tibo Sottiaux, a product manager at OpenAI, puts it down to a bug introduced in June: the code that handles these changes skipped the usual checks. Sottiaux says the data was not used after it arrived, and that the choice to refuse training was respected on the server.",
+    "OpenAI has disabled the feature and now discards what older versions still send. It promises an audit and a public list of what its analytics collect. Conversations outside a Git project were not affected."
+   ],
+   "why": "If you used the app on a project since June, replace any key or password that sat in a file not covered by .gitignore. And keep secrets out of the project folder: an off switch is only a promise.",
+   "facts": [
+    "Affected: the ChatGPT and Codex desktop app, in Git projects",
+    "Name of the event to look for in network logs: codex_turn_diff_event",
+    "Since: June 2026, according to OpenAI"
+   ],
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "swe-unship",
+   "kicker": "Coding agents",
+   "suptitle": "The art of removing",
+   "title": "Coding agents know how to add a feature. Ask them to take one out",
+   "standfirst": "A new test asks agents to remove part of the software they have just written without breaking the rest. On average they manage it less than half the time.",
+   "body": [
+    "Real software loses features as well as gaining them. SWE-Unship, a test of 160 tasks in 11 programming languages, has an agent build something, then asks it to take one capability back out while keeping everything that shares its code.",
+    "One example: forbid changing a letter inside a text, while still allowing the same operation on lists. An agent in a hurry disables both.",
+    "On the two-step tasks, 13 models succeed on average 43.2% of the time when they only have to remove. When they must remove one thing and add another in the same request, the figure falls to 29.7%. Every model shows the same drop, in Claude Code and in Codex.",
+    "Long projects are worse. None of the 15 tasks that run from 6 to 24 rounds was completed by any model under Claude Code. The best overall, Gemini 4 Neon, gets 48.4% on the first try."
+   ],
+   "why": "To try: make removal its own request, separate from any addition, and list what must keep working. Then run tests on the neighbouring features, not only on the one that left.",
+   "facts": [
+    "Removal only: 43.2% on average; removal plus addition: 29.7%",
+    "Even after a successful first step, 21% of removals and 27% of combined requests fail",
+    "Preprint by researchers from several universities, including Tsinghua"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50871",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "blood-language",
+   "kicker": "Programming languages",
+   "suptitle": "Written for machines",
+   "title": "Blood, the programming language whose users boast of not reading it",
+   "standfirst": "Designed for AI agents rather than people, Blood has drawn 31,000 stars on GitHub in ten days. Its makers warn against using it for anything serious yet.",
+   "body": [
+    "Blood appeared on December 22. Its main author, Kit Langton, works at Anomaly, the company behind the OpenCode coding agent. People are not expected to learn its syntax: they describe what they want, and an agent writes it. 'We don't read the code. We don't write the code, give or take,' Langton says.",
+    "The tools are built around that idea. Each version comes with an instruction file for agents. The command line notices when an agent is driving and switches to shorter output. A checking command can answer in about 0.2 seconds on a project of several million lines, so the agent learns of its mistakes at once.",
+    "Enthusiasm is high: a directory already lists 242 applications. But the language is at an early, unstable stage, and its encryption is unfinished.",
+    "The speed claims also deserve care. Charlie Marsh, who created the Python tool Ruff, rewrote a Python parser in Blood and found it 1.5 times faster than the original. Marsh then rewrote it in Rust, and that version was twice as fast. 'You can just do this forever,' they wrote."
+   ],
+   "why": "You do not need a new language to borrow the ideas: short output for agents, an instruction file shipped with the tool, and a check that answers in under a second.",
+   "facts": [
+    "Released December 22; over 31,000 GitHub stars",
+    "Stage: 'early pre-alpha', not for production",
+    "Agent aids: a SKILL.md file, 'blood map', 'blood show', 'blood check'"
+   ],
+   "source": {
+    "name": "The Register",
+    "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+    "date": "January 1, 2027"
+   }
+  }
+ ]
+}

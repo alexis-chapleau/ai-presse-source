@@ -1,0 +1,77 @@
+{
+ "stories": [
+  {
+   "id": "verifying-the-verifiers",
+   "kicker": "Grading",
+   "suptitle": "Who checks the examiner?",
+   "title": "Fifteen exams that AI labs boast about, and serious flaws in all of them",
+   "standfirst": "An audit looked at the graders behind the scores labs quote when they release a model. Depending on the exam, 17% to 96% of the tasks have a serious problem.",
+   "body": [
+    "When an AI agent finishes a task, a program decides whether it passed. If that program is wrong, so is the score. Researchers from Gradient Network and Lehigh University built an AI auditor to examine the examiners.",
+    "They first tested the auditor on flaws that people had already documented. It found 70% of them. Then it went through 1,417 tasks from 15 exams that labs cite, with a second model from another company confirming or rejecting each finding.",
+    "Some errors are easy to see. In one exam, the authors wrote a patch that speeds up nothing at all. It passed, because the official command ran the speed test with the timer off. In another task, they corrected one line of the reference solution so that it did what was asked. The grade went from full marks to zero.",
+    "Does it change who wins? Correcting the doubtful results would move average scores by minus 5 to plus 9.7 points on eight leaderboards. The rankings held, but the authors warn against taking comfort in that. Their simulations show the usual check would often miss a real effect."
+   ],
+   "why": "A gap of a few points between two models can come from the grader. Before trusting a score, find out who marked it and how.",
+   "facts": [
+    "Share of tasks with a serious flaw: 17% to 96%, depending on the exam",
+    "The auditor misses about 30% of known flaws",
+    "The findings come mostly from AI models; four were confirmed by running the official grader"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50941",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "flemingbench",
+   "brief": "AI agents walk past the penicillin 86% of the time",
+   "kicker": "Curiosity",
+   "suptitle": "The mould on the plate",
+   "title": "Would an AI have noticed the penicillin? Eight agents walk past 86% of the surprises",
+   "standfirst": "Alexander Fleming was studying bacteria when a mould caught his eye. A new test hides surprises in AI agents' experiments and counts how many they miss.",
+   "body": [
+    "FlemingBench gives an agent a scientific task in a simulated world, and hides something else worth finding. An agent studying how peas inherit their height, for example, records that bees visit white flowers more than purple ones. Nobody asks about it. Will it look?",
+    "Usually not. Given only the task, eight agents missed 86% of the possible discoveries on average. Even GPT-6.3 Astra, which completed the assigned work in all 84 runs, missed 67.9% of the surprises.",
+    "Encouraging agents to investigate anything unexpected helps a little: the average miss rate falls to 72.1%. Suggesting how to run the experiments helps more.",
+    "Noticing is not the whole story. In some runs, two models picked out the same oddities and started from the same evidence. One then scored 33%, the other 69%. The difference lay in the experiments they chose next."
+   ],
+   "why": "If you give an agent data to analyse, ask it explicitly what surprised it, and what it would check next. It will rarely volunteer it.",
+   "facts": [
+    "28 hidden mechanisms in seven types of simulation",
+    "Average miss rate: 86% with instructions alone, 72.1% when encouraged to explore",
+    "Simulated worlds, with an AI as judge checked against people"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50532",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "newtonometry",
+   "kicker": "Applied science",
+   "suptitle": "The faulty folder",
+   "title": "The data were wrong, and the AIs noticed. Almost all failed the exam anyway",
+   "standfirst": "Working scientists wrote 41 problems with messy folders full of traps. The best model passes four attempts in ten, and half of them pass barely one in twenty.",
+   "body": [
+    "Real scientific work rarely comes as a neat question. Newtonometry gives an AI agent a request and a folder of files, often about 30 of them. In 28 of the 41 tasks, something in the folder is wrong or misleading, and the request often gives no hint of it.",
+    "In one, an astronomer has 123 amateur videos of Jupiter and wants to know which flashes were real impacts. One observer's clock was hours slow, and two clips are forged.",
+    "The top model, GPT-6.3 Astra, passes 40.7% of its attempts. The median across 36 configurations is 5.3%. Ten tasks were never solved.",
+    "The leading models do see many of the traps. On a chemistry problem, all 33 of their attempts spotted a misleading measurement, and most found a way around it. Only one passed: the others left out part of what their own results showed."
+   ],
+   "why": "Spotting the error is no longer the weak point. Finishing the job, and saying everything the data show, still is.",
+   "facts": [
+    "Pass mark: 95% of the author's criteria",
+    "Problems aimed at three or more days of expert work",
+    "Two tasks are public; 39 are kept secret to avoid contamination"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49532",
+    "date": "December 31, 2026"
+   }
+  }
+ ]
+}

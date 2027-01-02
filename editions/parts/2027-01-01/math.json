@@ -1,0 +1,78 @@
+{
+ "stories": [
+  {
+   "id": "rubik-27-moves",
+   "featured": true,
+   "brief": "How many random turns to mix a Rubik's Cube? 27",
+   "kicker": "Rubik's Cube",
+   "suptitle": "Three, nine, twenty-seven",
+   "title": "How many random turns does it take to mix a Rubik's Cube? Twenty-seven",
+   "standfirst": "After 26 turns, the cube still remembers a little of where it started. At 27 it crosses the usual threshold. A mathematician settled it working with GPT-6.3 Astra.",
+   "body": [
+    "Take a solved Rubik's Cube and turn its faces at random. When can it be called well mixed? There are about 43 quintillion arrangements, so nobody can check them all.",
+    "Mathematicians use a standard threshold: the distance between the real distribution and a perfectly random one must fall below a quarter. An earlier study by the same author and colleagues had shown that at least 26 moves were needed.",
+    "Yanlin Qu now shows that 26 are not enough and 27 are. At 26, the distance is estimated to be at least 0.273. At 27, it is at most about 0.236. These bounds come from simulations that run on a laptop. They are statistical estimates, not an absolute proof, but Qu puts the chance of error below one in ten trillion.",
+    "Another result is exact: in the long run, each turn removes one ninth of the remaining order. The work was done 'in collaboration with GPT-6.3 Astra', and key steps were checked with the Lean proof assistant."
+   ],
+   "why": "A question any child could ask, answered with advanced mathematics, an AI and a laptop. The neat series 3, 9, 27 gives the paper its title.",
+   "facts": [
+    "A turn here means a quarter, half or three-quarter turn of one face",
+    "Threshold crossed: 27 random moves",
+    "Checked in Lean: part of the exact result and the two inequalities behind the simulations"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50472",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "rayan-langlands-chatgpt",
+   "kicker": "University of Saskatchewan",
+   "suptitle": "Geometric Langlands",
+   "title": "A Canadian mathematician questions ChatGPT, and 125 pages on the Langlands programme come out",
+   "standfirst": "Two specialists expected an identity to hold more widely than they could prove. Steven Rayan says it does, for a new family of cases, and sets out who did what.",
+   "body": [
+    "The geometric Langlands programme links two distant areas of mathematics. Within it, Dennis Gaitsgory and Sam Raskin proved that two ways of counting the same object agree, under certain conditions. They expected those conditions to be unnecessary.",
+    "Steven Rayan, of the University of Saskatchewan, announces a proof for a whole family that the earlier theorem did not fully cover, the 'central quotients of SLn'. The paper runs to 125 pages and has not been reviewed by other specialists.",
+    "Its final section describes the work in detail. ChatGPT proposed arguments and formulas. Rayan questioned them, asked where they stopped being valid, and called for further derivations. Several directions came from the mathematician, including the use of techniques from number theory to sharpen the results. Anthropic's Claude was then used for a review.",
+    "Some arguments were verified with the Lean proof assistant, in six files. The geometric heart of the proof was not, as the paper itself says."
+   ],
+   "why": "Saying which ideas came from the person and which from the machine is still rare. It lets readers decide where to look first for a mistake.",
+   "facts": [
+    "125 pages, one human author",
+    "103 statements checked in Lean, covering only part of the argument",
+    "Status: preprint, not yet checked by experts"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.51055",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "set-kaplan-27",
+   "kicker": "Card games",
+   "suptitle": "The game of SET",
+   "title": "More properties on the cards, no more winning sets: an AI prover writes the proof",
+   "standfirst": "Does a richer deck of SET cards allow more winning combinations? Not with 27 cards or fewer, according to a proof written and checked by computer.",
+   "body": [
+    "In the card game SET, each card has properties such as colour, shape and number. Three cards form a set when each property is either the same on all three or different on all three. Players look for as many as they can.",
+    "Imagine a deck with more properties. Could a well-chosen group of cards then contain more sets? In 2012, Kaplan conjectured that it could not, as long as the smaller deck has room for the cards.",
+    "Three researchers prove it for groups of up to 27 cards, whatever the number of properties. Their argument reduces large decks to small ones, step by step, then settles the smallest cases by counting.",
+    "The formal proof, verified by the Lean proof assistant, was produced with AIProver, a tool that combines open software with commercial AI models. Beyond 27 cards, the question remains open."
+   ],
+   "why": "A modest result, but solid: the computer checked each step, and the statement is simple enough for a player to understand.",
+   "facts": [
+    "Proved: up to 27 cards, any number of properties",
+    "It also confirms a conjecture by one of the authors, Justin Stevens, for 17 to 27 cards",
+    "18 pages, with the Lean proof attached"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49715",
+    "date": "December 31, 2026"
+   }
+  }
+ ]
+}

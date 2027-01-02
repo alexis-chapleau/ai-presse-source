@@ -1,0 +1,76 @@
+{
+ "stories": [
+  {
+   "id": "maxwell-final-exam",
+   "kicker": "Optics",
+   "suptitle": "Maxwell's Final Exam",
+   "title": "An AI designs a better optical fibre. Then the checks begin",
+   "standfirst": "Ten AI systems took on 40 research problems about light. The best solved 24 and improved on a published design. But nearly half of the apparent successes did not survive verification.",
+   "body": [
+    "Physicists turned 40 published studies, across eight areas of optics, into open problems for AI agents. Each answer was then recalculated independently.",
+    "GPT-6.2 Astra came first with 60%. On one problem it went beyond the published work: it proposed a new structure for a photonic-crystal fibre that, in simulation, cuts the light lost by a factor of 9.2 without enlarging its outer layer. So far it exists only as a calculation.",
+    "The others are well behind. Claude Fable 5.2 and Claude Opus 5.5 reach 37.5%, and half of the systems stay at 7.5% or less.",
+    "The most useful finding is about trust. Among the answers that appeared to meet their main target, 47.9% failed independent verification. Agents are good at adjusting a known system (45% success) and much weaker at building the physical model in the first place (15.7%)."
+   ],
+   "why": "When an agent's result meets the target, it still has about one chance in two of failing a proper check. Plan time for that check.",
+   "facts": [
+    "40 problems drawn from 4,000 papers, across eight areas of optics",
+    "Best system: 24 out of 40",
+    "All the work is theoretical or simulated"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50918",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "simulator-evolved-by-swarm",
+   "kicker": "Simulation",
+   "suptitle": "Learning by rewriting",
+   "title": "A swarm of AI agents rewrites the laws in a physics simulator until it matches the real world",
+   "standfirst": "Instead of training a neural network, two researchers let agents correct a simulator's code by comparing it with videos of real robots.",
+   "body": [
+    "A video model can predict the next image without being able to explain why. A physics simulator contains explicit laws, but it does not learn. Lunjun Zhang and Jimmy Ba wanted both.",
+    "Their agents watch the start of a robot video, rebuild the scene in three dimensions and predict what the robot's movements will do. Where the prediction and the real video differ, they rewrite the simulator's code, including its physics.",
+    "After nearly 10,000 hours of agent work, the simulator predicts new videos better than Cosmos 3 Super, a large Nvidia video model. In one example, the objects end up in the bag as they did in reality. In the video model's blurry version, they stay on the table.",
+    "The agents also built new physics solvers. The simulator does better than two well-known ones, MuJoCo and Newton, on 16 of 20 published laboratory experiments."
+   ],
+   "why": "The result is code that a scientist can read, test and prove wrong, which a neural network's billions of numbers do not allow.",
+   "facts": [
+    "Training: nearly 10,000 agent hours",
+    "Better on 16 of 20 published experiments",
+    "Preprint; the comparison partly relies on an AI judge"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.51061",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "smart-moire",
+   "kicker": "Quantum materials",
+   "suptitle": "Guard rails that work",
+   "title": "With mandatory checks, AI agents go through 50 materials and single one out",
+   "standfirst": "A calculation can run perfectly and answer the wrong question. Physicists forced their agents to prove each step, and success rose from 76% to 94%.",
+   "body": [
+    "Stack two atom-thin sheets, twist one slightly, and electrons can behave in strange ways. To find the best combinations, physicists must adapt their calculations to each material, and check every time that they still make sense.",
+    "Their system, SMART, gives AI agents written specifications and tested tools. Above all, it stops them at fixed points: the agent must pass physical and numerical checks, and keep a record, before going on.",
+    "Over 900 attempts with seven AI models, the success rate went from 76% to 94%. The share of records a machine could verify rose from 28% to 93%.",
+    "The team then let it loose on 50 materials and 5,884 settings. One stood out: two sheets of tin diselenide twisted by 3.5 degrees. The calculations suggest conditions that could favour a rare state of matter. At 3.75 degrees, the effect is already spoiled."
+   ],
+   "why": "The gain came from compulsory checks rather than a more powerful model. For the material, a laboratory now has to have its say.",
+   "facts": [
+    "Success rate: 76% without the framework, 94% with it",
+    "Candidate: twisted SnSe2, at 3.5 degrees",
+    "One weak spot: fewer successes on a seventh, broader problem than with a lighter version of the system"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49673",
+    "date": "December 31, 2026"
+   }
+  }
+ ]
+}
