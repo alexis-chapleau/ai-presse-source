@@ -1,0 +1,76 @@
+{
+ "stories": [
+  {
+   "id": "llada3-live-speech",
+   "kicker": "Ant Group",
+   "suptitle": "Open voice model",
+   "title": "This voice assistant keeps listening while it talks, so you can cut it off",
+   "standfirst": "Ant Group releases LLaDA3.0-Live, a free speech model for Chinese, English and nine dialects that can hand longer jobs to another AI.",
+   "body": [
+    "Most voice assistants take turns: you speak, then they do. LLaDA3.0-Live takes in sound all the time, in slices of 400 milliseconds. It can carry on when you just say 'mm-hm', stop when you interrupt, or change direction when you change your mind.",
+    "It is small. The part that thinks has 7.9 billion parameters, of which 1.3 billion work at any moment. To answer faster, it drafts several words at once and then checks them. Its authors say it averages 2.63 pieces of text per step instead of one.",
+    "The voice can vary in pitch, speed, volume, emotion and dialect, including Cantonese and Southern Min. The model can also delegate tasks to a larger AI. Ant describes its desktop version as a research prototype.",
+    "The authors report 94.3 out of 100 on a test of conversation flow. All the figures come from them. The weights are on Hugging Face under the Apache 2.0 licence, although one of the code folders carries no licence file of its own."
+   ],
+   "why": "Being able to interrupt is what makes a spoken conversation feel natural. Here it comes in a model small enough for others to adapt.",
+   "facts": [
+    "7.9 billion parameters, 1.3 billion active",
+    "Chinese, English and nine dialects",
+    "Self-reported score: 94.3 on Conversational Dynamics"
+   ],
+   "source": {
+    "name": "Pandaily",
+    "url": "https://pandaily.com/ant-group-llada3-live-full-duplex-speech-model-open-source",
+    "date": "January 2, 2027"
+   }
+  },
+  {
+   "id": "skycua-fast-slow",
+   "kicker": "Alibaba",
+   "suptitle": "Computer use",
+   "title": "An AI that clicks by reflex and thinks only when it has doubts",
+   "standfirst": "Alibaba's SkyCUA operates a computer about four times faster than the model it is built on, and finishes more tasks, according to its authors.",
+   "body": [
+    "AI agents that use a computer usually reason before every click. That is slow, and a moving target may be gone by the time they decide. Switching the reasoning off is no answer: in the authors' tests, the success rate on web tasks then fell from 54% to 41%.",
+    "SkyCUA combines both. A fast mode predicts the next click in one pass, without writing out its reasons. When the system is unsure, or stops making progress, a slow mode takes over for one step and can leave a short plan behind.",
+    "On a set of desktop tasks, the 27-billion-parameter model succeeded 65.6% of the time, against 57.6% for the model underneath it. Computing time per task fell from 307 seconds to 76.",
+    "The code, the model and the training data are free under the Apache 2.0 licence. The results come from the team itself, which includes researchers from Shanghai Jiao Tong University and the Chinese Academy of Sciences."
+   ],
+   "why": "Speed is one of the main reasons people give up on agents that use a computer for them. Saving thought for the hard moments is a simple idea that others can copy.",
+   "facts": [
+    "Desktop tasks (OSWorld-50): 65.62%, up from 57.62%",
+    "Web tasks (WebArena-282): 62.77%, up from 54.26%",
+    "Built on Qwen3.8-27B; licence: Apache 2.0"
+   ],
+   "source": {
+    "name": "Pandaily",
+    "url": "https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "trellis-3",
+   "kicker": "Microsoft",
+   "suptitle": "3D modelling",
+   "title": "Redo the handle, leave the cup alone: Microsoft's TRELLIS.3 edits 3D objects piece by piece",
+   "standfirst": "The new model makes a whole object, repairs a part or adds detail with the same operation. An AI agent can chain the steps.",
+   "body": [
+    "Tools that turn a picture into a 3D object usually redo everything at once. TRELLIS.3 works on a region you choose. Select the handle of a cup, and the model rebuilds only the handle so that it joins the cup neatly. The rest does not move.",
+    "Making an object from nothing, editing one part, sharpening the surface or producing a separate piece all become the same request: fill this region, given these references. The references can be photos, close-ups, text or a cloud of 3D points.",
+    "Because each result can be read directly by the next step, an agent can look at the object, decide what to change, and call the model again. The project page shows several such chains.",
+    "The model has 3.88 billion parameters. The page reached 807 points on the forum Hacker News on Friday. We have not seen independent tests."
+   ],
+   "why": "For anyone who designs or prints objects, being able to correct one part without losing the rest is what separates a demo from a tool.",
+   "facts": [
+    "3.88 billion parameters",
+    "One model for creating, editing, refining and separating parts",
+    "Can be driven by a person or by an AI agent"
+   ],
+   "source": {
+    "name": "Microsoft (GitHub)",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "date": "January 1, 2027"
+   }
+  }
+ ]
+}

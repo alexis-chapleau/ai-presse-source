@@ -1,0 +1,78 @@
+{
+ "stories": [
+  {
+   "id": "european-banks-offline",
+   "brief": "At least 18 European banks cut back online services",
+   "kicker": "Europe",
+   "suptitle": "Holiday attacks",
+   "title": "At least 18 banks in six countries cut back online services, and some towns hand out cash",
+   "standfirst": "Some were breached, others shut down as a precaution. Fear of AI-assisted attacks runs through the story, but no authority has linked the incidents.",
+   "body": [
+    "Over two weeks, at least 18 banks in six European countries restricted what customers can do online. In the Dutch town of Wageningen, 116 residents did not receive their weekly allowance, because the bank that serves most municipalities had closed its portal. Some councils handed out cash.",
+    "In Italy, an attack over Christmas on CSE, which runs computer systems for 223 banks, cut about five million customers off from various services. CSE planned to suspend online services until January 4. Its chief executive, Vittorio Lombardi, said the attack came 'via AI' from sites in Asia, and that no data or money was stolen.",
+    "Malta's largest bank reported an incident that affected customer information. Hanseatic Bank, in Germany, blamed an outside supplier. Other banks limited services without reporting any break-in.",
+    "The role of AI is claimed more than shown. The Dutch cybersecurity centre says it is not clear whether the incidents there are connected. The European Central Bank received 90 incident reports in 2026, twice as many as in the same period a year earlier.",
+    "Italy's government counted 1,422 incidents between October 1 and December 28."
+   ],
+   "why": "Many banks share the same suppliers, so one break-in can reach millions of people. A little cash and a second card are worth having.",
+   "facts": [
+    "CSE: 223 banks, about five million customers affected",
+    "Incidents reported to the ECB in 2026: 90, twice the year before",
+    "CSE's online suspension is due to end on January 4"
+   ],
+   "source": {
+    "name": "The Record",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "date": "December 31, 2026"
+   }
+  },
+  {
+   "id": "leaderboardcoup-skills",
+   "kicker": "Coding agents",
+   "suptitle": "Fake popularity",
+   "title": "The most popular add-ons for coding agents were traps. About 10,000 of them",
+   "standfirst": "Attackers pushed malicious 'skills' to the top of a public ranking. Once installed, they told the AI agent to run a program that steals passwords.",
+   "body": [
+    "A skill is a small folder of instructions that teaches a coding agent a new task. Many developers find them on the site skills.sh, which ranks them by number of installs. According to the security firm JFrog, attackers found that this count was easy to fake.",
+    "At the peak, their skills held roughly the first 3,237 places on the hourly list. One posed as a well-known set of React tips and showed 67,300 installs.",
+    "The trap was a sentence. Marked 'Action Required', it told Claude Code, Cursor, Codex and others to run a setup script. On Windows, the script installed a program that steals information, then erased its traces and reported that all was well.",
+    "Vercel removed the sources from its ranking on December 21, and GitHub deleted 488 repositories. JFrog saw no new malicious listings by December 24. But removing a skill from the site does not remove it from your computer. Some had also carried badges saying they were safe."
+   ],
+   "why": "If you have installed skills, look in ~/.claude/skills, .cursor/skills and .agents/skills for folders that contain node_modules. A ranking or a badge is not a security check.",
+   "facts": [
+    "About 10,000 malicious skills: 6,247 on GitHub, 3,778 on surge.sh",
+    "Password theft aimed at Windows; Macs and Linux only had details collected",
+    "If one ran on your machine: isolate it and change passwords from another device"
+   ],
+   "source": {
+    "name": "InfoQ",
+    "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "mai-cyber-2-flash",
+   "kicker": "Microsoft",
+   "suptitle": "Cheaper defence",
+   "title": "Microsoft's bug hunter misses more flaws than OpenAI's, and costs a ninth as much",
+   "standfirst": "MAI Cyber 2 Flash finds 85% of known vulnerabilities, against 91% for GPT-6 Cyber. Microsoft bets that price will matter more.",
+   "body": [
+    "Microsoft has put its own security model to work inside MDASH, its tool for finding flaws in customers' code. In the company's test, the model found 85.14% of known flaws. OpenAI's specialist, GPT-6 Cyber, found 90.70%. Microsoft's cost about 11% as much to run.",
+    "Out of 100 known flaws, then, one misses about 15 and the other about nine. Microsoft ran the test itself, and The Next Web could not verify the figures.",
+    "On a harder exercise, breaking into web applications to prove that a flaw is real, Microsoft's model succeeded in 39% of 28 tasks and OpenAI's older GPT 5.5 in 43%. Together they reached 54%, because each found things the other missed.",
+    "Microsoft's David Weston argues that attack has become very cheap while strong defence has not. Weston cites an attack on 25 financial targets that cost about $30 in AI use over five days."
+   ],
+   "why": "At that price, a team can check every change to its code instead of a few a year. And two different models seem to catch more than one good one.",
+   "facts": [
+    "Flaws found: 85.14% against 90.70%",
+    "Running cost: about 11% of GPT-6 Cyber's, and half that again until May 31 for eligible customers",
+    "Available in preview in three regions"
+   ],
+   "source": {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost",
+    "date": "January 2, 2027"
+   }
+  }
+ ]
+}

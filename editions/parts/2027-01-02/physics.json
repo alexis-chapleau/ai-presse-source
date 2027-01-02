@@ -1,0 +1,101 @@
+{
+ "stories": [
+  {
+   "id": "cosmic-censorship-claim",
+   "lead": true,
+   "kicker": "OpenAI",
+   "suptitle": "Hawking's last bet",
+   "title": "An AI says black holes do not always hide the worst. If it is right, Hawking loses his bet",
+   "standfirst": "OpenAI publishes what it presents as a proof that gravity alone can create a singularity visible from afar. A computer has checked the main results. No outside physicist has confirmed them yet.",
+   "body": [
+    "When gravity crushes things without limit, Einstein's equations stop working. That point is called a singularity. In 1969, Roger Penrose proposed that nature always hides such places inside black holes, where nobody outside can see them. The idea is known as cosmic censorship.",
+    "On December 31, OpenAI added six papers to its public mathematics collection that say otherwise. They were written by an unnamed internal model. The papers describe gravitational waves converging in empty space, with no star and no matter. The waves squeeze together until gravity grows beyond any limit, no black hole forms, and the light from that region reaches distant observers.",
+    "The result touches a famous wager. In 1997, Stephen Hawking bet John Preskill and Kip Thorne that this could not happen under ordinary conditions. Hawking had already lost a first bet to a freak case that needed perfect tuning, so the new one excluded flukes. OpenAI's model claims its example survives small changes to the starting conditions.",
+    "Preskill reacted on New Year's Day: 'I'm not completely sure, but (if correct)' the result 'seems to settle in our favor' the bet. Hawking died in 2018.",
+    "Caution is in order. OpenAI says the proof assistant Lean verified the joint failure of both forms of Penrose's idea. That shows the proof follows from the statement as it was coded, not that the statement captures what physicists mean. The paper also uses a particular definition of 'small changes', which specialists may dispute. And it says nothing about whether such a collapse happens in the real universe."
+   ],
+   "why": "If it holds, Einstein's theory can no longer always predict the future from the present, and an AI will have settled a question that physicists have argued over for 57 years. The checking starts now.",
+   "facts": [
+    "Six papers, family 390 in OpenAI's collection, added December 31",
+    "First bet: 1991, conceded by Hawking in 1997. Second bet: February 5, 1997, still open",
+    "Checked by Lean according to OpenAI; no independent expert review so far",
+    "OpenAI describes its manuscripts as 'raw research data'"
+   ],
+   "source": {
+    "name": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math",
+    "date": "December 31, 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "OfficeChai",
+     "url": "https://officechai.com/ai/an-openai-model-may-have-settled-a-30-year-old-bet-between-stephen-hawking-john-preskill-and-kip-thorne/"
+    },
+    {
+     "name": "Maths Spelled Out",
+     "url": "https://www.matweb.cz/en/cosmic-censorship/"
+    },
+    {
+     "name": "Interesting Engineering (Yahoo)",
+     "url": "https://www.yahoo.com/news/science/articles/openai-takes-cosmic-censorship-navier-024213832.html"
+    }
+   ],
+   "image": {
+    "url": "https://officechai.com/wp-content/uploads/2027/01/kip_john_stephen.jpg",
+    "credit": "OFFICECHAI"
+   }
+  },
+  {
+   "id": "kelvin-waves-premise",
+   "featured": true,
+   "brief": "ChatGPT finds the error both camps had accepted",
+   "kicker": "Superfluids",
+   "suptitle": "The AI disagreed",
+   "title": "They asked ChatGPT to find their rivals' mistake. It found one they had all made",
+   "standfirst": "Physicists had argued for more than fifteen years about how waves die out in a superfluid. The AI traced the quarrel to an assumption that neither side had questioned.",
+   "body": [
+    "Near absolute zero, some liquids flow without friction. Their turbulence has to fade in another way: through tiny corkscrew ripples, called Kelvin waves, that run along whirlpools and pass energy to ever shorter wavelengths. Two camps disagreed on how that energy moves. One relied on a symmetry argument, the other on a direct calculation.",
+    "The two predictions, 17/5 and 11/3, differ by less than 10%. Neither simulations nor a recent experiment in water could decide between them.",
+    "The authors of the new paper belong to the first camp. Confident in their position, they asked ChatGPT to examine the problem, 'expecting it to identify an error' in the rival calculation. 'To our surprise', they write, it pointed instead to the starting formula that everyone used. The usual way of handling very small distances in that formula broke a symmetry and created a false twisting force.",
+    "ChatGPT then proposed a repair. The authors suggested another and had it compare the two, and asked Claude to verify the findings. With the corrected formula, the contradiction disappears and the first camp's 17/5 prediction stands.",
+    "So the authors' original conclusion survives, but the formula beneath it did not. They say they checked the key steps themselves. The paper is a preprint, and the other camp has not yet replied in print. Experiments still have to confirm the prediction."
+   ],
+   "why": "The AI did not side with the people asking. It questioned the premise, which is what you would hope for from a good colleague.",
+   "facts": [
+    "Dispute: more than fifteen years old",
+    "Predicted exponents: 17/5 against 11/3",
+    "Tools: ChatGPT (GPT-6.2) and Claude Opus 5.6, cross-checked against each other",
+    "The supplement was written by Claude under the authors' guidance"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49576",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "plasma-echoes-codex",
+   "kicker": "Plasmas",
+   "suptitle": "Echoes",
+   "title": "A plasma seems to have calmed down. Much later, the disturbance comes back at full strength",
+   "standfirst": "With proofs obtained from OpenAI's Codex, mathematicians build cases where a tiny nudge to a stable plasma ends up rearranging it.",
+   "body": [
+    "Disturb a hot gas of charged particles very slightly and the electric ripple fades, even without friction. Lev Landau predicted this in 1946, and experiments confirmed it in 1964. How far the prediction holds once the full equations are taken into account has been debated ever since.",
+    "The new paper builds examples where the calm is misleading. Ripples that seem to have vanished leave traces in the particles' speeds. Those traces can meet again and produce an echo. By chaining echoes, the authors make the electric field return to its maximum strength after a long quiet interval.",
+    "In other examples, groups of particles end up trapped by the waves they created and bounce back and forth many times. All of this can start from disturbances as small as one likes, within the type of smoothness studied.",
+    "The abstract says plainly that 'the proofs were obtained with Codex Astra 6.3'. The authors have also published a version for the proof assistant Lean. The work concerns a simplified one-dimensional model, not a fusion reactor, and is a preprint."
+   ],
+   "why": "'It faded, so it is over' is not always true for plasmas, at least on paper. AI is now supplying long proofs in an area that used to take specialists years.",
+   "facts": [
+    "Landau's prediction: 1946. First clear measurement: 1964",
+    "Model: one-dimensional Vlasov–Poisson equation",
+    "Proofs: Codex Astra 6.3, with a Lean 4 version online"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50091",
+    "date": "January 1, 2027"
+   }
+  }
+ ]
+}

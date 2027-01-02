@@ -1,0 +1,65 @@
+{
+ "stories": [
+  {
+   "id": "el-nino-three-simulations",
+   "brief": "For El Niño, three good simulations match all 21",
+   "kicker": "Climate",
+   "suptitle": "Less is enough",
+   "title": "To predict El Niño, an AI needs three good simulations, not twenty-one",
+   "standfirst": "More data is supposed to make AI better. For this forecast, almost everything useful came from a handful of climate models.",
+   "body": [
+    "El Niño, the periodic warming of the Pacific, upsets weather around the world. Real observations are few, so the AIs that predict it learn mainly from simulated climates. The usual approach is to feed them as many as possible.",
+    "A team measured what each of 21 simulations contributed once the AI faced the real ocean. The result was very uneven. Trained on the three best alone, the AI forecast as well as with all 21, even many months ahead and across spring, when predictions usually fall apart.",
+    "The reverse test is the most telling. Without those three, training on the other 18 could not recover the long-range skill.",
+    "Why these three? They reproduce more faithfully how heat builds up under the surface before El Niño appears. The AI had picked out the simulations with the better physics without being told. We read only the summary of this preprint."
+   ],
+   "why": "It is a warning for all of scientific AI: adding mediocre data costs computing time and may teach nothing. Choosing well can replace piling up.",
+   "facts": [
+    "21 simulations compared, 3 enough",
+    "The remaining 18 cannot make up for the loss",
+    "Possible use: choosing which simulations to run next"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.49687", "date": "January 1, 2027" }
+  },
+  {
+   "id": "cellexam",
+   "kicker": "Biology",
+   "suptitle": "Book smart",
+   "title": "AI knows the biology textbook. It barely looks at the cell in front of it",
+   "standfirst": "Ten language models took an exam on real cells. In most parts of it, a simple statistical method did better.",
+   "body": [
+    "Scientists can now measure which genes are active in a single cell. It is tempting to give that list to a chatbot and ask what kind of cell it is, or how it will react to a drug. CellExam tests the idea with 6,803 questions drawn from 18 public datasets on humans and mice.",
+    "The best models beat chance in all five types of task. But a linear model, one of the simplest tools in statistics, came ahead of every one of them in 9 of the 13 parts.",
+    "The reason is revealing. The chatbots answer from the names of the genes and hardly use the measured amounts. That works when the textbook has the answer, for example to name a common type of cell. It fails when everything depends on the state of this particular cell.",
+    "Their knowledge is still worth something. To identify cells, it replaces hundreds of labelled examples. To predict which genes a treatment will change, it replaces about two."
+   ],
+   "why": "If a chatbot interprets your data, change the numbers and ask again. If the answer stays the same, it was not reading them.",
+   "facts": [
+    "6,803 questions, 18 datasets, 10 language models",
+    "Simple model ahead in 9 of 13 parts",
+    "Questions and answers are public"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.49864", "date": "January 1, 2027" }
+  },
+  {
+   "id": "eeg-agent-skills",
+   "kicker": "Brain waves",
+   "suptitle": "Recipes for agents",
+   "title": "Give a small AI a tested recipe, and it reads brain recordings almost without error",
+   "standfirst": "With a library of ready-made steps, an inexpensive model got the expected result in 299 sessions out of 300. Without it, 272.",
+   "body": [
+    "An AI can write a program to analyse brain waves in minutes. The trouble is that a wrong time window or a mislabelled event gives a result that looks perfectly normal. Nobody notices.",
+    "Dengzhe Hou's answer is a library of tested steps. The researcher approves a plan. The agent then assembles the steps into a script that others can run again, and writes the description of the method.",
+    "Claude Haiku 5.5, a small model, was tried on familiar kinds of tasks with new recordings. It went from 272 correct sessions out of 300 to 299. The calculations also matched those of an independent toolbox once the filter settings were aligned.",
+    "The author limits the claim to the tasks that were specified. The scientific decisions, including which question to ask, stay with the researcher. We read only the summary of this preprint."
+   ],
+   "why": "The lesson applies outside the lab: for a repeated analysis, give the AI your checked procedure instead of letting it invent one each time.",
+   "facts": [
+    "With the library: 299 of 300. Without: 272 of 300",
+    "Model tested: Claude Haiku 5.5",
+    "The library is open"
+   ],
+   "source": { "name": "arXiv", "url": "https://arxiv.org/abs/2612.50781", "date": "January 1, 2027" }
+  }
+ ]
+}

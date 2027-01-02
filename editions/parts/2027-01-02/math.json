@@ -1,0 +1,87 @@
+{
+ "stories": [
+  {
+   "id": "openai-55-manuscripts",
+   "kicker": "OpenAI",
+   "suptitle": "New Year's Eve delivery",
+   "title": "Fifty-five papers in one evening: OpenAI's AI claims fluids can blow up on their own, and much more",
+   "standfirst": "The batch goes well beyond black holes. It revisits the Navier–Stokes problem and claims a large part of mathematics' grand unification. Nobody outside has checked it.",
+   "body": [
+    "The papers on cosmic censorship, our lead story today, arrived with 49 others. All come from the same unnamed OpenAI model, and all were added to its public collection on December 31.",
+    "Five concern the equations that describe how water and air flow. In September, OpenAI announced a case where the flow breaks down when an outside force pushes it. The new papers claim the same thing with no force at all, and say the breakdown survives small changes.",
+    "The largest group, 39 manuscripts, claims the grand Riemann hypothesis and a major part of the Langlands programme, which links number theory to geometry and symmetry. The site 36Kr counts 19,125 pages.",
+    "Five more look at gravity between several bodies. One claims that, from six bodies on, some of them can be flung infinitely far in a finite time, and that this is not a freak event.",
+    "OpenAI presents all this as raw research data. It says about 42% of the collection's main results have been checked by computer, and that some of the others 'could have issues'."
+   ],
+   "why": "An AI can produce in one evening what would take experts years to read. Checking, not finding, is becoming the slow part of mathematics.",
+   "facts": [
+    "55 manuscripts added on December 31",
+    "39 on number theory, 6 on gravity, 5 on fluids, 5 on bodies in motion",
+    "Main results checked in Lean across the collection: about 42%"
+   ],
+   "source": {
+    "name": "Interesting Engineering (Yahoo)",
+    "url": "https://www.yahoo.com/news/science/articles/openai-takes-cosmic-censorship-navier-024213832.html",
+    "date": "January 1, 2027"
+   },
+   "extra_sources": [
+    {
+     "name": "OpenAI (GitHub), history",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "name": "36Kr",
+     "url": "https://eu.36kr.com/en/p/4137097086166792"
+    }
+   ]
+  },
+  {
+   "id": "binary-search-claude",
+   "kicker": "Algorithms",
+   "suptitle": "Guess the number",
+   "title": "One of the oldest tricks in computing gets better when you have a hunch, and Claude shows by how much",
+   "standfirst": "To find a name in a sorted list, you open it in the middle. With a rough idea of where to look, you can do better. The best possible method is now nearly pinned down.",
+   "body": [
+    "Binary search is what you do in the number-guessing game: cut the range in half, again and again. For a list of a million names, twenty questions are enough. But what if a program already has a hunch about the answer, and the hunch may be wrong?",
+    "A 2024 method handled this, but it could take several times more questions than necessary. The new one is simpler. Blur the hunch a little, to allow for errors of any size, then always ask the question that splits the remaining odds in half.",
+    "The paper also shows that no method can do much better. The gap between what it achieves and what is possible has become very small.",
+    "Bob Dong, the sole author, posed the problem. Claude developed 'the algorithm, the lower bound, and their proofs', according to the statement at the end. Dong says every proof was verified by hand and takes responsibility for the result. It is a preprint."
+   ],
+   "why": "Databases and search tools increasingly use AI to guess where to look. A rule this short could actually end up in software.",
+   "facts": [
+    "Earlier guarantee (2024): up to four times the theoretical minimum for part of the cost, eight for the rest",
+    "New guarantee: the minimum plus a very small extra term",
+    "Models: Claude Opus 5.6 and Fable 5.2"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49837",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "informath-lean-english",
+   "kicker": "Proof assistants",
+   "suptitle": "Back into plain language",
+   "title": "The computer says the proof is right. This tool tells you what it actually proved",
+   "standfirst": "A Swedish-built translator turns computer-checked mathematics back into sentences, without using AI to do the translating. It has been tried on two famous proofs.",
+   "body": [
+    "When an AI proves a theorem, a program such as Lean can confirm every step. One doubt remains: was the right theorem written down? To find out, you have to read code that few mathematicians know.",
+    "Aarne Ranta's system, Informath, rewrites that code in ordinary mathematical language. It follows fixed rules rather than asking a chatbot, so it cannot smooth over a gap. Each word can be traced to the exact piece of code it came from.",
+    "Claude Code helped build the dictionary, which covers 71% of the terms in Lean's main library and 90% of their uses. Software checks the grammar of each entry. A person must still judge whether the meaning is right.",
+    "As a demonstration, Ranta translated OpenAI's Navier–Stokes proof and Anthropic's proof of the Riemann hypothesis. The exercise makes them readable. It does not certify them."
+   ],
+   "why": "With claims like today's lead story, the key question is whether the coded statement means what we think it means. Tools like this let more people check.",
+   "facts": [
+    "29,193 terms translated, 71% of the library",
+    "Dictionary built with Claude Code, translation done by fixed rules",
+    "Tried on the Navier–Stokes and Riemann proofs"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50513",
+    "date": "January 1, 2027"
+   }
+  }
+ ]
+}

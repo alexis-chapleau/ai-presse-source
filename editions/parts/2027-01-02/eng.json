@@ -1,0 +1,101 @@
+{
+ "stories": [
+  {
+   "id": "swe-steer-recovery",
+   "kicker": "Coding agents",
+   "suptitle": "After the failure",
+   "title": "The agent failed. Asking it to 'try again' rarely works; telling it what you saw does",
+   "standfirst": "Researchers handed 13 models the broken projects left by an earlier attempt. A short description of the symptoms raised every score by 27 to 44 points.",
+   "body": [
+    "Most tests give a coding agent a clean project. Real life is messier: the first attempt stops halfway, with broken builds and a long log that explains why it should have worked. SWE-Steer starts there, from 82 genuine failures by OpenAI's GPT-6.1 Sol.",
+    "Each model first had to find the fault alone. In the tool Claude Code, between 5% and 39% of attempts succeeded. GPT-6.1 Sol repaired only 9.5% of its own failures.",
+    "Then the agents got a few sentences about what was going wrong, without the cause. Success rose to between 44.5% and 66%. They also used up to 57% fewer tokens, and rarely broke something that worked.",
+    "The authors point out limits. All the failures come from one model, so they may share its habits. About 40% of the tasks are graded with the help of an AI."
+   ],
+   "why": "Before you relaunch an agent, run the program yourself and write down what you see: 'I click Save, reload, and the note is gone.' Those two minutes are worth more than a bigger model.",
+   "facts": [
+    "164 tasks, 13 models, 13,940 attempts",
+    "Gain from feedback: 27.4 to 43.8 points",
+    "Best overall: Gemini 4 Neon, 52.3% on the first try"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50907",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "spire-rust-verification",
+   "kicker": "Formal proof",
+   "suptitle": "Software that proves itself",
+   "title": "Agents set out to prove that nine programs work, and find more than 200 bugs on the way",
+   "standfirst": "Spire, from a team of systems researchers, makes AI agents define what should be proved, not just prove it. It costs far more than letting them run free.",
+   "body": [
+    "A proof that software is correct is only as good as the statement being proved. Left alone, an agent can satisfy the checker with a statement so weak that it means little. Spire adds automatic checks at each stage: what is promised, which assumptions are trusted, and whether the proof is sturdy.",
+    "The team ran it on nine real systems written in Rust, seven of which nobody had ever verified. The agents worked without human help during the run. They found more than 200 unknown bugs, flaws in two projects that experts had already verified, and 19 errors in Verus, the checking tool itself. Its developers have confirmed six.",
+    "With Claude Opus, Spire covered more than 96% of the code in every project, including three programs that isolate AI agents from the rest of a computer.",
+    "The price is steep. A typical run with Opus took 22 hours and cost $1,639, against $256 for the simple version. With Gemini 4 Neon it was $327."
+   ],
+   "why": "If agents write code faster than you can read it, a proof is one way to trust it. Start by reading the promise, not the proof: that is where the cheating hides.",
+   "facts": [
+    "More than 200 previously unknown bugs in nine systems",
+    "Typical cost: $1,639 (Opus) or $327 (Neon)",
+    "Most expensive run: about $7,400, 49.8 hours, 237 agents"
+   ],
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49650",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "willison-2026-review",
+   "kicker": "Simon Willison",
+   "suptitle": "Year in review",
+   "title": "If you can imagine it, AI can build it: a programmer sums up 2026",
+   "standfirst": "Simon Willison's annual review says the newest models have changed the question from 'can it be done?' to 'what do I want?'",
+   "opinion": true,
+   "body": [
+    "Simon Willison has written a review of AI every year since 2023. This one describes a trade transformed 'almost beyond recognition'. Saying that AI wrote 95% of your code, Willison notes, no longer surprises anyone.",
+    "Willison sorts models into classes. The newest, which the review calls 'imagination-class', are Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon. If you can imagine a piece of software and it is possible to build, they can build it.",
+    "An example: would the mountains of the Brecon Beacons, in Wales, fit inside the Grand Canyon? One badly typed request and a few follow-ups gave Willison a 3D model built on real elevation data, with a view from the bottom of the canyon. It was better than what the author had in mind.",
+    "The review also covers what went wrong: rogue agents, a flood of security holes, and programmers who mourn the puzzles they used to be paid to solve. The open question, for Willison, is how to check code that no one has read."
+   ],
+   "why": "Take one project you dropped because it was too much work, describe it in two sentences, and see how far a current model gets.",
+   "facts": [
+    "Fourth annual review in the series",
+    "'Agent' as defined here: a model that uses tools in a loop to reach a goal",
+    "Open models: three to six months behind, by Willison's estimate"
+   ],
+   "source": {
+    "name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "date": "January 1, 2027"
+   }
+  },
+  {
+   "id": "sun3-linux-claude",
+   "kicker": "Retro",
+   "suptitle": "Old machines",
+   "title": "With Claude's help, a developer gets Linux running again on 1980s computers",
+   "standfirst": "Daniel Palmer wanted to start one virtual Sun-3 workstation. The repairs went on to cover old Macs and even Palm Pilots.",
+   "body": [
+    "The Motorola 68000 family of chips powered the first Macintosh, the Amiga, the Sega Genesis and many workstations. Linux still supports it in theory. In practice, the code for the less popular machines had gone years without care.",
+    "Palmer, who works on the Linux kernel, set out to start a virtual Sun-3 in an emulator. With the developer guiding and Claude doing much of the writing, the work spread to other machines. Palmer is now 'pretty sure' the code 'can boot Linux on anything with an m68k CPU'.",
+    "Another developer tried it on a real Sun 3/60, and the kernel started. Palmer has since moved from the emulator to a programmable card costing about $100, which can imitate any of these computers.",
+    "The changes were described on the kernel's mailing list. The article does not say how much of the work has been accepted into Linux."
+   ],
+   "why": "Forgotten code is a good job for an agent: the hardware manuals exist, an emulator gives a clear yes or no, and nobody else has the time.",
+   "facts": [
+    "Tested on a real Sun 3/60: the kernel starts",
+    "Also works with several processors at once",
+    "Test hardware: a PCIe card at about $100"
+   ],
+   "source": {
+    "name": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+    "date": "January 2, 2027"
+   }
+  }
+ ]
+}
